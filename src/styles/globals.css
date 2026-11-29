@@ -2901,3 +2901,68 @@ details.q .ans p {
     transition: none !important;
   }
 }
+
+/* --------------------------------------------------------------------------
+   PRINT & PDF EXPORT STYLES
+   Hide interactive navigation chrome and stamp clean study attribution.
+   -------------------------------------------------------------------------- */
+@media print {
+  .navbar,
+  .toc,
+  .toc-backdrop,
+  .mobile-toc-fab,
+  .nav-back-link,
+  .rev,
+  .notes-footer-nav,
+  .footer {
+    display: none !important;
+  }
+
+  body {
+    background: #fff !important;
+    color: #111 !important;
+  }
+
+  .shell {
+    display: block !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .notes-main {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .notes-main::before {
+    content: "BetterKTUNotes · Personal Study Copy · https://ratherpixelate.github.io/better-ktu-notes/";
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 9pt;
+    color: #555;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 6pt;
+    margin-bottom: 14pt;
+  }
+
+  .notes-main::after {
+    content: "© 2026 BetterKTUNotes · All Rights Reserved · Personal Study Only";
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 9pt;
+    color: #555;
+    border-top: 1px solid #ddd;
+    padding-top: 6pt;
+    margin-top: 18pt;
+  }
+
+  .note,
+  .table-wrap,
+  pre,
+  svg,
+  details.q {
+    break-inside: avoid;
+  }
+}

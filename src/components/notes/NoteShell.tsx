@@ -83,12 +83,42 @@ export function NoteShell({
       router.push(cleanUrl);
     };
 
+    // Append subtle source attribution for bulk prose (>120 chars) outside code blocks
+    const handleCopy = (e: ClipboardEvent) => {
+      const selection = window.getSelection();
+      if (!selection || selection.isCollapsed) return;
+
+      const selectedText = selection.toString();
+      if (selectedText.trim().length <= 120) return;
+
+      const anchorEl =
+        selection.anchorNode instanceof Element
+          ? selection.anchorNode
+          : selection.anchorNode?.parentElement;
+      const focusEl =
+        selection.focusNode instanceof Element
+          ? selection.focusNode
+          : selection.focusNode?.parentElement;
+
+      if (anchorEl?.closest('pre, code') || focusEl?.closest('pre, code')) {
+        return;
+      }
+
+      if (e.clipboardData) {
+        e.preventDefault();
+        const attribution = `\n\n— Source: BetterKTUNotes (${window.location.href}) · Personal Study Only`;
+        e.clipboardData.setData('text/plain', selectedText + attribution);
+      }
+    };
+
     main.addEventListener('change', handleChange);
     main.addEventListener('click', handleLinkClick);
+    main.addEventListener('copy', handleCopy);
 
     return () => {
       main.removeEventListener('change', handleChange);
       main.removeEventListener('click', handleLinkClick);
+      main.removeEventListener('copy', handleCopy);
     };
   }, [router]);
 

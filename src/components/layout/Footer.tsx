@@ -102,7 +102,7 @@ export function Footer() {
             Unofficial student-curated academic study resource. Syllabus items and PYQ classifications reference APJ Abdul Kalam Technological University curriculum documents.
           </p>
           <p className="colophon-copy">
-            Zero Tracking · Client-Side Storage · 2026 BetterKTUNotes
+            © 2026 BetterKTUNotes · All Rights Reserved · Personal Study Only
           </p>
         </div>
       </div>

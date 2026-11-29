@@ -67,6 +67,9 @@ export const metadata: Metadata = {
       { url: `${basePath}/apple-touch-icon.png`, sizes: '180x180', type: 'image/png' },
     ],
   },
+  other: {
+    copyright: '© 2026 BetterKTUNotes. All Rights Reserved.',
+  },
 };
 
 export default function RootLayout({
@@ -98,6 +101,11 @@ export default function RootLayout({
               description:
                 'Syllabus-aligned revision notes and exam study material for APJ Abdul Kalam Technological University (KTU) 2024 Scheme Semester 3.',
               publisher: {
+                '@type': 'Organization',
+                name: 'BetterKTUNotes',
+              },
+              copyrightYear: 2026,
+              copyrightHolder: {
                 '@type': 'Organization',
                 name: 'BetterKTUNotes',
               },

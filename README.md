@@ -81,4 +81,10 @@ npx playwright test
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on adding new modules and submitting changes.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on reporting errors and suggesting improvements.
+
+## License
+
+**All Rights Reserved** — © 2026 BetterKTUNotes (`ratherpixelate`). See [LICENSE](LICENSE) for full terms.
+
+The notes and site source are public for personal, non-commercial exam preparation. Copying, scraping, mirroring, or republishing any content or code without prior written permission is not permitted.
