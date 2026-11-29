@@ -99,7 +99,7 @@
       "Added",
       "Numerical"
     ],
-    "keywords": "IEEE floating point revised Added Numerical Added Your notes only \"float: IEEE standard\". This section entirely mine, from standard format. Sign Exponent Fraction Bias Single (32-bit) Double (64-bit) 1023 value (\u22121)^s 2^(E bias) stored true"
+    "keywords": "IEEE floating point revised Added Numerical Added Your notes only \"float: IEEE standard\". This section entirely mine, from standard format. Sign Exponent Fraction Bias Single (32-bit) Double (64-bit) 1023 value (−1)^s 2^(E bias) stored true"
   },
   {
     "id": "t-formats",
@@ -204,7 +204,7 @@
       "Added",
       "Revise the night before"
     ],
-    "keywords": "One-page cheat sheet revised Added Revise night before Number ranges bits) Unsigned: Sign-mag, comp: \u22121), zeros comp: zero comp invert Addresses bits locations Byte addressable, 32-bit words: Data width word length Load leaves memory unchanged,"
+    "keywords": "One-page cheat sheet revised Added Revise night before Number ranges bits) Unsigned: Sign-mag, comp: −1), zeros comp: zero comp invert Addresses bits locations Byte addressable, 32-bit words: Data width word length Load leaves memory unchanged,"
   },
   {
     "id": "t-single",
@@ -430,7 +430,7 @@
       "Important",
       "Key Concept"
     ],
-    "keywords": "Cache performance: AMAT revised Numerical Important Key Concept AMAT = Hit time + Miss rate \u00d7 Miss penalty Two levels: AMAT = Hit time(L1) + Miss rate(L1) \u00d7 [ Hit time(L2) + Miss rate(L2) \u00d7 Miss penalty(L2) ] Local miss rate = misses in a"
+    "keywords": "Cache performance: AMAT revised Numerical Important Key Concept AMAT = Hit time + Miss rate × Miss penalty Two levels: AMAT = Hit time(L1) + Miss rate(L1) × [ Hit time(L2) + Miss rate(L2) × Miss penalty(L2) ] Local miss rate = misses in a"
   },
   {
     "id": "t-opt",
@@ -479,7 +479,7 @@
       "Draw",
       "Important"
     ],
-    "keywords": "DRAM access protocol and commands revised Explain Numerical Draw Important Access sequence ACTIVATE (RAS) \u2192 READ / WRITE (CAS) \u2192 PRECHARGE Command What it does Timing ACTIVATE (ACT, uses RAS) Row address goes on the address bus, RAS is asserted. The row is copied from"
+    "keywords": "DRAM access protocol and commands revised Explain Numerical Draw Important Access sequence ACTIVATE (RAS) → READ / WRITE (CAS) → PRECHARGE Command What it does Timing ACTIVATE (ACT, uses RAS) Row address goes on the address bus, RAS is asserted. The row is copied from"
   },
   {
     "id": "t-ctrl",
@@ -525,7 +525,7 @@
     "chips": [
       "Revise the night before"
     ],
-    "keywords": "One-page cheat sheet Revise the night before Cache address Address = tag | index | offset Sets = C / (B \u00d7 E) offset = log2 B, index = log2 sets, tag = rest Total bits per line = data + tag + valid (+"
+    "keywords": "One-page cheat sheet Revise the night before Cache address Address = tag | index | offset Sets = C / (B × E) offset = log2 B, index = log2 sets, tag = rest Total bits per line = data + tag + valid (+"
   },
   {
     "id": "t-qa",
@@ -824,7 +824,7 @@
       "Added",
       "Revise the night before"
     ],
-    "keywords": "One-page cheat sheet revised Added Revise night before Growth order &lt; &lt; &lt; &lt; &lt; &lt; Drop constants lower-order terms Notations c\u00b7g, worst case, upper bound best case, lower bound c\u2081\u00b7g c\u2082\u00b7g, average case, tight"
+    "keywords": "One-page cheat sheet revised Added Revise night before Growth order &lt; &lt; &lt; &lt; &lt; &lt; Drop constants lower-order terms Notations c·g, worst case, upper bound best case, lower bound c₁·g c₂·g, average case, tight"
   },
   {
     "id": "t-qa",
@@ -1026,7 +1026,7 @@
       "Numerical",
       "Added"
     ],
-    "keywords": "Functional dependencies revised Define Numerical Added Functional dependency X \u2192 Y holds in R if, whenever two tuples have the same value for X, they must have the same value for Y. That is, for any t1, t2 in any state r(R): t1[X] = t2[X] implies t1[Y] = t2[Y]. We say X functionally determines Y. An"
+    "keywords": "Functional dependencies revised Define Numerical Added Functional dependency X → Y holds in R if, whenever two tuples have the same value for X, they must have the same value for Y. That is, for any t1, t2 in any state r(R): t1[X] = t2[X] implies t1[Y] = t2[Y]. We say X functionally determines Y. An"
   },
   {
     "id": "t-nf",
@@ -1052,7 +1052,7 @@
       "Added",
       "Check"
     ],
-    "keywords": "Decomposition: lossless join, dependency preservation, algorithms revised Define Algorithm Added Check Decomposition splits the universal relation R into D = {R 1 , \u2026, R n }, using the FDs. A good decomposition has three properties. Property Meaning Needed? Attribute preservation Every attribute of "
+    "keywords": "Decomposition: lossless join, dependency preservation, algorithms revised Define Algorithm Added Check Decomposition splits the universal relation R into D = {R 1 , …, R n }, using the FDs. A good decomposition has three properties. Property Meaning Needed? Attribute preservation Every attribute of "
   },
   {
     "id": "t-mvd",
@@ -1063,7 +1063,7 @@
       "Define",
       "Added"
     ],
-    "keywords": "Multivalued dependencies, 4NF, join dependencies, 5NF revised Define Added Multivalued dependency X \u2192\u2192 Y holds in R if, whenever two tuples t1 and t2 have t1[X] = t2[X], there also exist tuples t3 and t4 with: t3[X] = t4[X] = t1[X]; t3[Y] = t1[Y] and t4[Y] = t2[Y]; t3[Z] = t2[Z] and t4[Z] = t1[Z], w"
+    "keywords": "Multivalued dependencies, 4NF, join dependencies, 5NF revised Define Added Multivalued dependency X →→ Y holds in R if, whenever two tuples t1 and t2 have t1[X] = t2[X], there also exist tuples t3 and t4 with: t3[X] = t4[X] = t1[X]; t3[Y] = t1[Y] and t4[Y] = t2[Y]; t3[Z] = t2[Z] and t4[Z] = t1[Z], w"
   },
   {
     "id": "t-ddl2",
@@ -1086,7 +1086,7 @@
       "Explain",
       "Check"
     ],
-    "keywords": "SELECT: basic queries revised Write SQL Explain Check SELECT block SELECT <attribute list> FROM <table list> WHERE <condition>. It corresponds to relational algebra select, project and join , but SQL's SELECT is not algebra's \u03c3. SQL tables are multisets (bags) : duplicate rows are allowed. A relatio"
+    "keywords": "SELECT: basic queries revised Write SQL Explain Check SELECT block SELECT <attribute list> FROM <table list> WHERE <condition>. It corresponds to relational algebra select, project and join , but SQL's SELECT is not algebra's σ. SQL tables are multisets (bags) : duplicate rows are allowed. A relatio"
   },
   {
     "id": "t-join",
@@ -1098,7 +1098,7 @@
       "Differentiate",
       "Check"
     ],
-    "keywords": "Joins and nested queries revised Write SQL Differentiate Check Joined tables in FROM SQL2 lets you write the join in the FROM clause, so join conditions are separate from selection conditions. Join Result JOIN \u2026 ON (inner, theta) Only pairs of rows that satisfy the condition NATURAL JOIN Inner join "
+    "keywords": "Joins and nested queries revised Write SQL Differentiate Check Joined tables in FROM SQL2 lets you write the join in the FROM clause, so join conditions are separate from selection conditions. Join Result JOIN … ON (inner, theta) Only pairs of rows that satisfy the condition NATURAL JOIN Inner join "
   },
   {
     "id": "t-agg",
@@ -1122,7 +1122,7 @@
       "Check",
       "Added"
     ],
-    "keywords": "INSERT, UPDATE, DELETE and views revised Write SQL Check Added CRUD SQL Create INSERT (and CREATE TABLE for structures) Read SELECT Update UPDATE \u2026 SET \u2026 WHERE Delete DELETE FROM \u2026 WHERE CRUD demo on the sample data Each statement was run in order, and the row count and a check query are real output"
+    "keywords": "INSERT, UPDATE, DELETE and views revised Write SQL Check Added CRUD SQL Create INSERT (and CREATE TABLE for structures) Read SELECT Update UPDATE … SET … WHERE Delete DELETE FROM … WHERE CRUD demo on the sample data Each statement was run in order, and the row count and a check query are real output"
   },
   {
     "id": "t-sheet",
@@ -1130,7 +1130,7 @@
     "badge": "DBMS M2",
     "url": "/notes/dbms-module-2/#t-sheet",
     "chips": [],
-    "keywords": "One-page cheat sheet FD rules Reflexive: Y \u2286 X gives X\u2192Y Augmentation: X\u2192Y gives XZ\u2192YZ Transitive: X\u2192Y, Y\u2192Z give X\u2192Z Union, decomposition, pseudotransitivity X\u2192Y implied iff Y \u2286 X\u207a Closure X\u207a Start with X Add RHS of any FD whose LHS is inside Repeat until nothing is added Candidate keys Never on a R"
+    "keywords": "One-page cheat sheet FD rules Reflexive: Y ⊆ X gives X→Y Augmentation: X→Y gives XZ→YZ Transitive: X→Y, Y→Z give X→Z Union, decomposition, pseudotransitivity X→Y implied iff Y ⊆ X⁺ Closure X⁺ Start with X Add RHS of any FD whose LHS is inside Repeat until nothing is added Candidate keys Never on a R"
   },
   {
     "id": "t-qa",
@@ -1440,7 +1440,7 @@
       "Define",
       "Likely exam"
     ],
-    "keywords": "Binary addition and subtraction revised Numerical Define Likely exam Addition rule Result 0 + 0 0 0 + 1 or 1 + 0 1 1 + 1 0 carry 1 1 + 1 + 1 (with carry in) 1 carry 1 Subtraction rule Result 0 \u2212 0, 1 \u2212 1, 1 \u2212 0 0, 0, 1 0 \u2212 1 1 with borrow 1 from the next bit Numerical 1011 + 0110 = 10001 (11 + 6 = 1"
+    "keywords": "Binary addition and subtraction revised Numerical Define Likely exam Addition rule Result 0 + 0 0 0 + 1 or 1 + 0 1 1 + 1 0 carry 1 1 + 1 + 1 (with carry in) 1 carry 1 Subtraction rule Result 0 − 0, 1 − 1, 1 − 0 0, 0, 1 0 − 1 1 with borrow 1 from the next bit Numerical 1011 + 0110 = 10001 (11 + 6 = 1"
   },
   {
     "id": "t-signed",
@@ -1453,7 +1453,7 @@
       "Numerical",
       "Likely exam"
     ],
-    "keywords": "Signed numbers revised Define Differentiate Numerical Likely exam Unsigned : all n bits are magnitude. Range 0 to 2 n \u2212 1. Signed : the most significant bit (MSB) is the sign. 0 means positive, 1 means negative. Positive numbers look the same in all three methods below. Method How to write a negativ"
+    "keywords": "Signed numbers revised Define Differentiate Numerical Likely exam Unsigned : all n bits are magnitude. Range 0 to 2 n − 1. Signed : the most significant bit (MSB) is the sign. 0 means positive, 1 means negative. Positive numbers look the same in all three methods below. Method How to write a negativ"
   },
   {
     "id": "t-fixed",
@@ -1478,7 +1478,7 @@
       "Draw",
       "Likely exam"
     ],
-    "keywords": "Floating-point numbers revised Define Numerical Draw Likely exam Floating point A number stored as sign, exponent and mantissa , so the point \"floats\". Value = (\u22121) s \u00d7 1.mantissa \u00d7 2 (exponent \u2212 bias) . It gives a huge range at the cost of rounding. IEEE 754 single precision (32 bits) 1 sign (bit 3"
+    "keywords": "Floating-point numbers revised Define Numerical Draw Likely exam Floating point A number stored as sign, exponent and mantissa , so the point \"floats\". Value = (−1) s × 1.mantissa × 2 (exponent − bias) . It gives a huge range at the cost of rounding. IEEE 754 single precision (32 bits) 1 sign (bit 3"
   },
   {
     "id": "t-gates",
@@ -1504,7 +1504,7 @@
       "Draw",
       "Likely exam"
     ],
-    "keywords": "Logic levels, DC specifications and noise margins revised Define Numerical Draw Likely exam Digital circuit operation Logic levels are voltage ranges , not exact voltages. Every logic family (TTL, CMOS, \u2026) specifies input DC specifications , output DC specifications and noise margins so that switchi"
+    "keywords": "Logic levels, DC specifications and noise margins revised Define Numerical Draw Likely exam Digital circuit operation Logic levels are voltage ranges , not exact voltages. Every logic family (TTL, CMOS, …) specifies input DC specifications , output DC specifications and noise margins so that switchi"
   },
   {
     "id": "t-loads",
@@ -1553,7 +1553,7 @@
     "chips": [
       "Revise the night before"
     ],
-    "keywords": "One-page cheat sheet Revise the night before Grouping Binary to hex: groups of 4 Binary to octal: groups of 3 Decimal to binary: \u00f72, read remainders up; fraction \u00d72, read down Signed 1's: invert all bits 2's: invert, add 1 2's range \u22122^(n\u22121) to 2^(n\u22121)\u22121 1's sub: carry = add back, no carry = negativ"
+    "keywords": "One-page cheat sheet Revise the night before Grouping Binary to hex: groups of 4 Binary to octal: groups of 3 Decimal to binary: ÷2, read remainders up; fraction ×2, read down Signed 1's: invert all bits 2's: invert, add 1 2's range −2^(n−1) to 2^(n−1)−1 1's sub: carry = add back, no carry = negativ"
   },
   {
     "id": "t-qa",
@@ -1575,7 +1575,7 @@
       "Differentiate",
       "Likely exam"
     ],
-    "keywords": "Boolean algebra: operations, axioms, theorems revised Define Differentiate Likely exam Boolean algebra An algebra whose variables take only two values, 0 and 1 . Every function is built from three basic operations: AND (\u00b7), OR (+) and NOT (\u2032 or a bar). NAND, NOR, XOR and XNOR are derived from them. "
+    "keywords": "Boolean algebra: operations, axioms, theorems revised Define Differentiate Likely exam Boolean algebra An algebra whose variables take only two values, 0 and 1 . Every function is built from three basic operations: AND (·), OR (+) and NOT (′ or a bar). NAND, NOR, XOR and XNOR are derived from them. "
   },
   {
     "id": "t-can",
@@ -1698,7 +1698,7 @@
     "chips": [
       "Revise the night before"
     ],
-    "keywords": "One-page cheat sheet Revise the night before Laws Identity, Null, Idempotent, Complement Absorption A+AB = A Combining AB+AB' = A A+A'B = A+B Consensus AB+A'C+BC = AB+A'C De Morgan: (A+B)' = A'B', (AB)' = A'+B' Dual: swap + and \u00b7, 0 and 1 Canonical forms Minterm: AND term, bit 1 = A, bit 0 = A' Maxt"
+    "keywords": "One-page cheat sheet Revise the night before Laws Identity, Null, Idempotent, Complement Absorption A+AB = A Combining AB+AB' = A A+A'B = A+B Consensus AB+A'C+BC = AB+A'C De Morgan: (A+B)' = A'B', (AB)' = A'+B' Dual: swap + and ·, 0 and 1 Canonical forms Minterm: AND term, bit 1 = A, bit 0 = A' Maxt"
   },
   {
     "id": "t-qa",
@@ -1759,7 +1759,7 @@
       "Numerical",
       "Likely exam"
     ],
-    "keywords": "Multiplexers (MUX) revised Define Draw Numerical Likely exam Multiplexer Selects one of 2 n data inputs using n select lines and sends it to a single output. It is a data selector. MUX Select lines Output 2:1 S Y = S'\u00b7I0 + S\u00b7I1 4:1 S1, S0 Y = S1'S0'\u00b7I0 + S1'S0\u00b7I1 + S1S0'\u00b7I2 + S1S0\u00b7I3 8:1 S2, S1, S0 "
+    "keywords": "Multiplexers (MUX) revised Define Draw Numerical Likely exam Multiplexer Selects one of 2 n data inputs using n select lines and sends it to a single output. It is a data selector. MUX Select lines Output 2:1 S Y = S'·I0 + S·I1 4:1 S1, S0 Y = S1'S0'·I0 + S1'S0·I1 + S1S0'·I2 + S1S0·I3 8:1 S2, S1, S0 "
   },
   {
     "id": "t-demux",
@@ -1772,7 +1772,7 @@
       "Differentiate",
       "Likely exam"
     ],
-    "keywords": "Demultiplexers (DEMUX) revised Define Draw Differentiate Likely exam Demultiplexer Takes one input D and sends it to one of several outputs chosen by the select lines. The reverse of a multiplexer. S1 S0 Y0 Y1 Y2 Y3 0 0 D 0 0 0 0 1 0 D 0 0 1 0 0 0 D 0 1 1 0 0 0 D Y0 = D\u00b7S1'S0'   Y1 = D\u00b7S1'S0   Y2 = "
+    "keywords": "Demultiplexers (DEMUX) revised Define Draw Differentiate Likely exam Demultiplexer Takes one input D and sends it to one of several outputs chosen by the select lines. The reverse of a multiplexer. S1 S0 Y0 Y1 Y2 Y3 0 0 D 0 0 0 0 1 0 D 0 0 1 0 0 0 D 0 1 1 0 0 0 D Y0 = D·S1'S0'   Y1 = D·S1'S0   Y2 = "
   },
   {
     "id": "t-add",
@@ -1785,7 +1785,7 @@
       "Numerical",
       "Likely exam"
     ],
-    "keywords": "Arithmetic circuits: adders and subtractors revised Define Draw Numerical Likely exam Half adder and half subtractor (2 inputs) A B S C (carry) D Bout (borrow) 0 0 0 0 0 0 0 1 1 0 1 1 1 0 1 0 1 0 1 1 0 1 0 0 Half adder:       S = A \u2295 B,   C = A\u00b7B Half subtractor: D = A \u2295 B,   Bout = A'\u00b7B Full adder "
+    "keywords": "Arithmetic circuits: adders and subtractors revised Define Draw Numerical Likely exam Half adder and half subtractor (2 inputs) A B S C (carry) D Bout (borrow) 0 0 0 0 0 0 0 1 1 0 1 1 1 0 1 0 1 0 1 1 0 1 0 0 Half adder:       S = A ⊕ B,   C = A·B Half subtractor: D = A ⊕ B,   Bout = A'·B Full adder "
   },
   {
     "id": "t-comp",
@@ -1931,7 +1931,7 @@
       "Numerical",
       "Past paper"
     ],
-    "keywords": "Selection sort revised Define Algorithm Numerical Past paper Selection sort In each pass, select the smallest element of the unsorted part and swap it into the next position of the sorted part. Algorithm: SelectionSort (a, n) Start. Repeat steps 3 to 6 for i = 0 to n \u2212 2. Set min = i. Repeat step 5 for j ="
+    "keywords": "Selection sort revised Define Algorithm Numerical Past paper Selection sort In each pass, select the smallest element of the unsorted part and swap it into the next position of the sorted part. Algorithm: SelectionSort (a, n) Start. Repeat steps 3 to 6 for i = 0 to n − 2. Set min = i. Repeat step 5 for j ="
   },
   {
     "id": "t-ins",
@@ -1994,7 +1994,7 @@
       "Differentiate",
       "Likely exam"
     ],
-    "keywords": "Comparing the sorting algorithms revised Differentiate Likely exam Sort Best Average Worst Extra space Stable Idea Bubble O(n)* O(n\u00b2) O(n\u00b2) O(1) Yes swap adjacent pairs Selection O(n\u00b2) O(n\u00b2) O(n\u00b2) O(1) No pick the minimum Insertion O(n) O(n\u00b2) O(n\u00b2) O(1) Yes insert into sorted part Merge O(n log n) O(n log n) O(n log n) O(n) Yes divide, merge Quick O(n"
+    "keywords": "Comparing the sorting algorithms revised Differentiate Likely exam Sort Best Average Worst Extra space Stable Idea Bubble O(n)* O(n²) O(n²) O(1) Yes swap adjacent pairs Selection O(n²) O(n²) O(n²) O(1) No pick the minimum Insertion O(n) O(n²) O(n²) O(1) Yes insert into sorted part Merge O(n log n) O(n log n) O(n log n) O(n) Yes divide, merge Quick O(n"
   },
   {
     "id": "t-hash",
@@ -2006,7 +2006,7 @@
       "Short note",
       "Past paper"
     ],
-    "keywords": "Hashing and hash tables revised Define Short note Past paper Hashing A technique that converts a key into an array index directly using a hash function , so that a record can be stored and found without searching. The array is the hash table . index = h(key), 0 \u2264 h(key) \u2264 m \u2212 1 (m = size of the"
+    "keywords": "Hashing and hash tables revised Define Short note Past paper Hashing A technique that converts a key into an array index directly using a hash function , so that a record can be stored and found without searching. The array is the hash table . index = h(key), 0 ≤ h(key) ≤ m − 1 (m = size of the"
   },
   {
     "id": "t-hf",
@@ -2019,7 +2019,7 @@
       "Likely exam",
       "Past paper"
     ],
-    "keywords": "Hash functions revised Define Numerical Likely exam Past paper Method Formula Note Division h(k) = k mod m m should be a prime, not close to a power of 2 Multiplication h(k) = \u230am \u00d7 frac(k \u00d7 A)\u230b 0 < A < 1, about 0.6180339887 Mid-square square k, take the middle r digits table size 10 r Folding split k"
+    "keywords": "Hash functions revised Define Numerical Likely exam Past paper Method Formula Note Division h(k) = k mod m m should be a prime, not close to a power of 2 Multiplication h(k) = ⌊m × frac(k × A)⌋ 0 < A < 1, about 0.6180339887 Mid-square square k, take the middle r digits table size 10 r Folding split k"
   },
   {
     "id": "t-lp",
@@ -2071,7 +2071,7 @@
       "Numerical",
       "Likely exam"
     ],
-    "keywords": "Load factor and rehashing revised Define Numerical Likely exam Load factor \u03b1 = n / m, where n is the number of keys stored and m is the table size. It measures how full the table is. Open addressing : \u03b1 can never exceed 1. Keep it below about 0.5 to 0.7. Chaining : \u03b1 is the average list length"
+    "keywords": "Load factor and rehashing revised Define Numerical Likely exam Load factor α = n / m, where n is the number of keys stored and m is the table size. It measures how full the table is. Open addressing : α can never exceed 1. Keep it below about 0.5 to 0.7. Chaining : α is the average list length"
   },
   {
     "id": "t-sheet",
@@ -2081,7 +2081,7 @@
     "chips": [
       "Revise the night before"
     ],
-    "keywords": "One-page cheat sheet revised Revise the night before Searching Linear: O(n), any order Binary: O(log n), sorted only mid = (low + high) / 2 key < a[mid]: high = mid \u2212 1, else low = mid + 1 Simple sorts (O(n\u00b2)) Bubble: swap adjacent, flag gives best O(n), stable Selection: pick min, always n(n\u22121)/2 comparisons, not stable Insertion: insert"
+    "keywords": "One-page cheat sheet revised Revise the night before Searching Linear: O(n), any order Binary: O(log n), sorted only mid = (low + high) / 2 key < a[mid]: high = mid − 1, else low = mid + 1 Simple sorts (O(n²)) Bubble: swap adjacent, flag gives best O(n), stable Selection: pick min, always n(n−1)/2 comparisons, not stable Insertion: insert"
   },
   {
     "id": "t-qa",
@@ -2092,5 +2092,376 @@
       "Revise the night before"
     ],
     "keywords": "Likely questions with answer outlines revised Revise the night before Questions with a month tag appeared in KTU papers. The rest follow the syllabus and typical question patterns. Perform selection sort on 45, 23, 50, 32, 17. (3) Nov 2025 Pass 1: 17 23 50 32 45. Pass 2: 17 23 50 32 45. Pass 3: 17 23 32 50"
+  },
+  {
+    "id": "t-pyq",
+    "title": "What the past papers asked",
+    "badge": "DS M3",
+    "url": "/notes/ds-module-3/#t-pyq",
+    "chips": [
+      "Past paper",
+      "Read first"
+    ],
+    "keywords": "What the past papers asked revised Past paper Read first Module 3 is about a third of the paper. Part A has two 3-mark questions (Q5 and Q6) and Part B has two 9-mark questions (Q13 and Q14), of which you answer one. Slot S3 November 2025 S3 May 2026 Part A, Q5 (3) Three advantages of doubly linked lists over singly li"
+  },
+  {
+    "id": "t-ll",
+    "title": "Linked list, array vs linked list",
+    "badge": "DS M3",
+    "url": "/notes/ds-module-3/#t-ll",
+    "chips": [
+      "Define",
+      "Differentiate",
+      "Past paper"
+    ],
+    "keywords": "Linked list, array vs linked list revised Define Differentiate Past paper Linked list A linear data structure made of nodes . Each node holds data and a pointer to the next node . The nodes are not stored one after another in memory, so the pointers are what keep the list in order. A pointer called head holds the addre"
+  },
+  {
+    "id": "t-dma",
+    "title": "Dynamic memory management",
+    "badge": "DS M3",
+    "url": "/notes/ds-module-3/#t-dma",
+    "chips": [
+      "Define",
+      "Likely exam"
+    ],
+    "keywords": "Dynamic memory management revised Define Likely exam Dynamic memory allocation Getting memory at run time from the heap as needed, and giving it back when it is no longer needed. A linked list node is created this way. The functions are in <stdlib.h> . Function Purpose Notes malloc(size) Allocates size bytes and return"
+  },
+  {
+    "id": "t-types",
+    "title": "Representation and classification",
+    "badge": "DS M3",
+    "url": "/notes/ds-module-3/#t-types",
+    "chips": [
+      "Define",
+      "Differentiate",
+      "Draw",
+      "Past paper"
+    ],
+    "keywords": "Representation and classification revised Define Differentiate Draw Past paper A list is represented in memory by nodes created with malloc and a head pointer (the list is empty when head == NULL ). The type of list depends on the pointers each node carries. Type Node Last node Key property Singly linked list data, nex"
+  },
+  {
+    "id": "t-trav",
+    "title": "Traversal, search and count",
+    "badge": "DS M3",
+    "url": "/notes/ds-module-3/#t-trav",
+    "chips": [
+      "Algorithm",
+      "Draw",
+      "Past paper"
+    ],
+    "keywords": "Traversal, search and count revised Algorithm Draw Past paper Traversal Visiting every node once, starting at head and following next until NULL is reached. Algorithm: Traverse (head) Start. Set ptr = head. While ptr is not NULL, repeat steps 4 and 5. Print ptr→data. Set ptr = ptr→next. Stop. Searching with node traver"
+  },
+  {
+    "id": "t-ins",
+    "title": "Insertion in a singly linked list",
+    "badge": "DS M3",
+    "url": "/notes/ds-module-3/#t-ins",
+    "chips": [
+      "Algorithm",
+      "Draw",
+      "Numerical"
+    ],
+    "keywords": "Insertion in a singly linked list revised Algorithm Draw Numerical Create the new node first, then change pointers. Link the new node to the rest of the list before you change the earlier pointer , or the rest of the list is lost. Insert at the front: InsertFront (head, item) Create a new node and store item in new→dat"
+  },
+  {
+    "id": "t-del",
+    "title": "Deletion in a singly linked list",
+    "badge": "DS M3",
+    "url": "/notes/ds-module-3/#t-del",
+    "chips": [
+      "Algorithm",
+      "Draw",
+      "Numerical"
+    ],
+    "keywords": "Deletion in a singly linked list revised Algorithm Draw Numerical Bypass the node with pointer changes, then free it. Always keep a temporary pointer to the node, so it can be freed after the links change. Delete the first node: DeleteFront (head) If head is NULL, print \"List empty (underflow)\" and stop. Set temp = hea"
+  },
+  {
+    "id": "t-poly",
+    "title": "Application: polynomial addition",
+    "badge": "DS M3",
+    "url": "/notes/ds-module-3/#t-poly",
+    "chips": [
+      "Algorithm",
+      "Numerical",
+      "Past paper"
+    ],
+    "keywords": "Application: polynomial addition revised Algorithm Numerical Past paper Polynomial as a linked list Each term is a node with three fields: coefficient , exponent and next . Terms are kept in decreasing order of exponent . Only non-zero terms are stored, so a sparse polynomial like 5x 100 + 2 needs just two nodes. Node "
+  },
+  {
+    "id": "t-dll",
+    "title": "Doubly linked list",
+    "badge": "DS M3",
+    "url": "/notes/ds-module-3/#t-dll",
+    "chips": [
+      "Define",
+      "Draw",
+      "Algorithm",
+      "Past paper",
+      "Likely exam"
+    ],
+    "keywords": "Doubly linked list revised Define Draw Algorithm Past paper Likely exam Doubly linked list Each node has two pointers : prev (the node before) and next (the node after). The list can be traversed forwards and backwards . The first node has prev = NULL and the last node has next = NULL. Doubly linked list: head points t"
+  },
+  {
+    "id": "t-circ",
+    "title": "Circular linked list",
+    "badge": "DS M3",
+    "url": "/notes/ds-module-3/#t-circ",
+    "chips": [
+      "Define",
+      "Draw",
+      "Algorithm",
+      "Past paper",
+      "Likely exam"
+    ],
+    "keywords": "Circular linked list revised Define Draw Algorithm Past paper Likely exam Circular linked list A linked list in which the last node points back to the first node instead of NULL, so the nodes form a ring. There is no NULL end, and every node can be reached from every other node. It can be singly or doubly linked. The s"
+  },
+  {
+    "id": "t-stk",
+    "title": "Stack using a linked list",
+    "badge": "DS M3",
+    "url": "/notes/ds-module-3/#t-stk",
+    "chips": [
+      "Define",
+      "Draw",
+      "Algorithm",
+      "Past paper"
+    ],
+    "keywords": "Stack using a linked list revised Define Draw Algorithm Past paper Stack as a linked list The top of the stack is the head of the list. PUSH inserts at the front and POP deletes from the front , so both are O(1). The stack follows LIFO. Stack using a singly linked list. top points to the newest node. PUSH (top, item) C"
+  },
+  {
+    "id": "t-que",
+    "title": "Queue using a linked list",
+    "badge": "DS M3",
+    "url": "/notes/ds-module-3/#t-que",
+    "chips": [
+      "Define",
+      "Draw",
+      "Algorithm",
+      "Past paper"
+    ],
+    "keywords": "Queue using a linked list revised Define Draw Algorithm Past paper Queue as a linked list Two pointers are kept: front (the first node, where DELETE happens) and rear (the last node, where INSERT happens). Both operations are O(1). The queue follows FIFO. Queue using a singly linked list. Queue declaration Insertion: E"
+  },
+  {
+    "id": "t-sheet",
+    "title": "One-page cheat sheet",
+    "badge": "DS M3",
+    "url": "/notes/ds-module-3/#t-sheet",
+    "chips": [
+      "Revise the night before"
+    ],
+    "keywords": "One-page cheat sheet Revise the night before Basics Node = data + pointer(s). head = first node. Last next = NULL. Dynamic size, O(1) insert and delete at a known place, O(n) access. malloc (garbage), calloc (zero), realloc, free Singly list Front: new→next = head; head = new After P: new→next = P→next, then P→next = n"
+  },
+  {
+    "id": "t-qa",
+    "title": "Likely questions with answer outlines",
+    "badge": "DS M3",
+    "url": "/notes/ds-module-3/#t-qa",
+    "chips": [
+      "Revise the night before"
+    ],
+    "keywords": "Likely questions with answer outlines Revise the night before Questions with a month tag appeared in KTU papers. The rest follow the syllabus and typical question patterns. Summarize three advantages of doubly linked lists over singly linked lists. (3) Nov 2025 Two-way traversal; delete a given node in O(1) without fin"
+  },
+  {
+    "id": "t-pyq",
+    "title": "What the past papers asked",
+    "badge": "DS M4",
+    "url": "/notes/ds-module-4/#t-pyq",
+    "chips": [
+      "Past paper",
+      "Read first"
+    ],
+    "keywords": "What the past papers asked revised Past paper Read first Module 4 has two 3-mark Part A questions (Q7 and Q8) and two 9-mark Part B questions (Q15 and Q16), of which you answer one. Almost all of it is do it on a given tree or graph , so practise the traces. Slot S3 November 2025 S3 May 2026 Part A, Q7 (3) Describe DFS"
+  },
+  {
+    "id": "t-tt",
+    "title": "Tree terminology",
+    "badge": "DS M4",
+    "url": "/notes/ds-module-4/#t-tt",
+    "chips": [
+      "Define",
+      "Draw"
+    ],
+    "keywords": "Tree terminology revised Define Draw Tree A non-linear data structure that stores data in a hierarchy . It is a finite set of one or more nodes with one special node called the root . The remaining nodes are split into disjoint sets, and each set is itself a tree (a subtree of the root). Tree with levels marked. Term M"
+  },
+  {
+    "id": "t-bt",
+    "title": "Binary trees: properties and types",
+    "badge": "DS M4",
+    "url": "/notes/ds-module-4/#t-bt",
+    "chips": [
+      "Define",
+      "Differentiate",
+      "Draw",
+      "Past paper"
+    ],
+    "keywords": "Binary trees: properties and types revised Define Differentiate Draw Past paper Binary tree A tree in which every node has at most two children , called the left child and the right child . A binary tree may be empty. (A general tree is never empty and a node can have any number of children.) Properties The maximum num"
+  },
+  {
+    "id": "t-rep",
+    "title": "Representation of binary trees",
+    "badge": "DS M4",
+    "url": "/notes/ds-module-4/#t-rep",
+    "chips": [
+      "Define",
+      "Draw",
+      "Likely exam"
+    ],
+    "keywords": "Representation of binary trees revised Define Draw Likely exam Two ways to store a binary tree: linear (sequential) representation in an array, and linked representation using nodes and pointers. Linear (array) representation Store the nodes level by level, left to right. The root goes in the first position. Using indi"
+  },
+  {
+    "id": "t-trav",
+    "title": "Tree traversals (recursive)",
+    "badge": "DS M4",
+    "url": "/notes/ds-module-4/#t-trav",
+    "chips": [
+      "Algorithm",
+      "Numerical",
+      "Past paper",
+      "Likely exam"
+    ],
+    "keywords": "Tree traversals (recursive) revised Algorithm Numerical Past paper Likely exam Traversal Visiting every node of the tree exactly once in a fixed order. Tree traversal always starts at the root, because a node cannot be reached directly. The three depth-first orders differ in when the root is visited . Traversal Order M"
+  },
+  {
+    "id": "t-expr",
+    "title": "Expression tree",
+    "badge": "DS M4",
+    "url": "/notes/ds-module-4/#t-expr",
+    "chips": [
+      "Define",
+      "Draw",
+      "Algorithm",
+      "Past paper"
+    ],
+    "keywords": "Expression tree revised Define Draw Algorithm Past paper Expression tree A binary tree that represents an arithmetic expression. Each leaf is an operand (a variable or a number) and each internal node is an operator whose left and right subtrees are its operands. Expression trees for ((A+B)/(C−D)) and a*(b+c)−d. The tr"
+  },
+  {
+    "id": "t-bst",
+    "title": "Binary search tree",
+    "badge": "DS M4",
+    "url": "/notes/ds-module-4/#t-bst",
+    "chips": [
+      "Define",
+      "Draw",
+      "Past paper"
+    ],
+    "keywords": "Binary search tree revised Define Draw Past paper Binary search tree (BST) A binary tree in which, for every node , all values in the left subtree are smaller than the node and all values in the right subtree are larger . The rule holds for every subtree. Key properties (Nov 2025, 3 marks) Each node has at most two chi"
+  },
+  {
+    "id": "t-bstops",
+    "title": "BST operations: creation, insertion, deletion, search",
+    "badge": "DS M4",
+    "url": "/notes/ds-module-4/#t-bstops",
+    "chips": [
+      "Algorithm",
+      "Draw",
+      "Numerical",
+      "Past paper",
+      "Likely exam"
+    ],
+    "keywords": "BST operations: creation, insertion, deletion, search revised Algorithm Draw Numerical Past paper Likely exam Creation means inserting the keys one by one into an initially empty tree. Algorithm: Insert (root, key) If root is NULL, create a new node with the key and return it as the root. If key is less than root→data,"
+  },
+  {
+    "id": "t-heap",
+    "title": "Heap and heap creation",
+    "badge": "DS M4",
+    "url": "/notes/ds-module-4/#t-heap",
+    "chips": [
+      "Define",
+      "Draw",
+      "Algorithm",
+      "Numerical",
+      "Likely exam"
+    ],
+    "keywords": "Heap and heap creation revised Define Draw Algorithm Numerical Likely exam Binary heap A complete binary tree that satisfies the heap order property . In a max-heap every node is greater than or equal to its children, so the largest key is at the root. In a min-heap every node is less than or equal to its children, so "
+  },
+  {
+    "id": "t-gdef",
+    "title": "Graphs: definitions and set representation",
+    "badge": "DS M4",
+    "url": "/notes/ds-module-4/#t-gdef",
+    "chips": [
+      "Define",
+      "Draw",
+      "Past paper"
+    ],
+    "keywords": "Graphs: definitions and set representation revised Define Draw Past paper Graph A graph G = (V, E) is a set V of vertices (nodes) and a set E of edges that join pairs of vertices. A graph is a non-linear structure like a tree, but there is no root and any vertex can be joined to any other. A tree is a connected graph w"
+  },
+  {
+    "id": "t-grep",
+    "title": "Adjacency matrix and adjacency list",
+    "badge": "DS M4",
+    "url": "/notes/ds-module-4/#t-grep",
+    "chips": [
+      "Define",
+      "Draw",
+      "Numerical",
+      "Past paper",
+      "Likely exam"
+    ],
+    "keywords": "Adjacency matrix and adjacency list revised Define Draw Numerical Past paper Likely exam The syllabus asks for two representations of a graph with n vertices and e edges. Adjacency matrix Adjacency list What it is n × n array. Entry [i][j] = 1 if there is an edge from i to j (the edge weight for a weighted graph), else"
+  },
+  {
+    "id": "t-bfs",
+    "title": "Breadth first search (BFS)",
+    "badge": "DS M4",
+    "url": "/notes/ds-module-4/#t-bfs",
+    "chips": [
+      "Define",
+      "Algorithm",
+      "Numerical",
+      "Past paper",
+      "Likely exam"
+    ],
+    "keywords": "Breadth first search (BFS) revised Define Algorithm Numerical Past paper Likely exam BFS Visit the start vertex, then all its neighbours, then all their unvisited neighbours, and so on, level by level . It uses a queue (first in, first out). Algorithm: BFS (start vertex v) Mark every vertex as unvisited. Mark v as visi"
+  },
+  {
+    "id": "t-dfs",
+    "title": "Depth first search (DFS)",
+    "badge": "DS M4",
+    "url": "/notes/ds-module-4/#t-dfs",
+    "chips": [
+      "Define",
+      "Algorithm",
+      "Numerical",
+      "Past paper",
+      "Likely exam"
+    ],
+    "keywords": "Depth first search (DFS) revised Define Algorithm Numerical Past paper Likely exam DFS Go as deep as possible along one path from the start vertex, and when there is no unvisited neighbour, backtrack and try the next one. It uses a stack (last in, first out), or recursion, which uses the system stack. Algorithm: DFS (s"
+  },
+  {
+    "id": "t-dij",
+    "title": "Dijkstra: single source shortest path",
+    "badge": "DS M4",
+    "url": "/notes/ds-module-4/#t-dij",
+    "chips": [
+      "Define",
+      "Algorithm",
+      "Numerical",
+      "Draw",
+      "Past paper",
+      "Likely exam"
+    ],
+    "keywords": "Dijkstra: single source shortest path revised Define Algorithm Numerical Draw Past paper Likely exam Single source shortest path Given a weighted graph and a source vertex , find the path of minimum total weight from the source to every other vertex. Dijkstra's algorithm does this for graphs whose edge weights are non-"
+  },
+  {
+    "id": "t-sheet",
+    "title": "One-page cheat sheet",
+    "badge": "DS M4",
+    "url": "/notes/ds-module-4/#t-sheet",
+    "chips": [
+      "Revise the night before"
+    ],
+    "keywords": "One-page cheat sheet Revise the night before Tree terms Root, parent, child, sibling, leaf Degree = number of children Level and depth from root = 0, height of a leaf = 0 n nodes has n − 1 edges Binary tree Max nodes at level i = 2 i ; in height h = 2 h+1 − 1 n 0 = n 2 + 1 Full: 0 or 2 children. Complete: filled left t"
+  },
+  {
+    "id": "t-qa",
+    "title": "Likely questions with answer outlines",
+    "badge": "DS M4",
+    "url": "/notes/ds-module-4/#t-qa",
+    "chips": [
+      "Revise the night before"
+    ],
+    "keywords": "Likely questions with answer outlines Revise the night before Questions with a month tag appeared in KTU papers. The rest follow the syllabus and typical question patterns. Describe DFS graph traversal with an example. (3) Nov 2025 Definition, stack, the numbered algorithm, then the trace table for the 5-vertex graph ("
   }
 ]

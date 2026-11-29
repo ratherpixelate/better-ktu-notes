@@ -11,10 +11,10 @@ Exam-focused study notes for the **KTU 2024 Scheme, Semester 3**. Every page is 
 | Subject | Code | Modules live | Topics |
 | :--- | :--- | :---: | :---: |
 | Computer Organisation & Architecture | PCITT302 | 4 / 4 | 48 |
-| Data Structures | PCITT303 | 2 / 4 | 30 |
+| Data Structures | PCITT303 | 4 / 4 | 56 |
 | Database Management Systems | PBITT304 | 4 / 4 | 41 |
 | Digital Electronics & Logic Design | GAEST305 | 3 / 4 | 32 |
-| **Total** | | **13 / 16** | **151** |
+| **Total** | | **15 / 16** | **177** |
 
 Each module page includes:
 
@@ -29,9 +29,9 @@ Each module page includes:
 | :--- | :--- |
 | Framework | Next.js 16 (App Router, static export) |
 | Language | TypeScript, React 19 |
-| Search | Fuse.js — 176 indexed topics, `Ctrl+K` / `⌘K` |
+| Search | Fuse.js — 206 indexed topics, `Ctrl+K` / `⌘K` |
 | Styling | Hand-written CSS, no component library |
-| Testing | Playwright, 11 E2E tests |
+| Testing | Playwright, 12 E2E tests |
 | Hosting | GitHub Pages via GitHub Actions CI/CD |
 | Analytics | Cloudflare Web Analytics (cookie-free) |
 

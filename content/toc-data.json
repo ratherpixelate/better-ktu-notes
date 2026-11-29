@@ -904,5 +904,159 @@
       "title": "Likely questions",
       "group": "Revise"
     }
+  ],
+  "ds-m3": [
+    {
+      "id": "t-pyq",
+      "title": "What past papers asked",
+      "group": "Start"
+    },
+    {
+      "id": "t-ll",
+      "title": "Linked list vs array",
+      "group": "Singly linked list"
+    },
+    {
+      "id": "t-dma",
+      "title": "Dynamic memory",
+      "group": "Singly linked list"
+    },
+    {
+      "id": "t-types",
+      "title": "Representation & types",
+      "group": "Singly linked list"
+    },
+    {
+      "id": "t-trav",
+      "title": "Traversal, search & count",
+      "group": "Singly linked list"
+    },
+    {
+      "id": "t-ins",
+      "title": "Insertion in SLL",
+      "group": "Singly linked list"
+    },
+    {
+      "id": "t-del",
+      "title": "Deletion in SLL",
+      "group": "Singly linked list"
+    },
+    {
+      "id": "t-poly",
+      "title": "Polynomial addition",
+      "group": "Variants & ADTs"
+    },
+    {
+      "id": "t-dll",
+      "title": "Doubly linked list",
+      "group": "Variants & ADTs"
+    },
+    {
+      "id": "t-circ",
+      "title": "Circular linked list",
+      "group": "Variants & ADTs"
+    },
+    {
+      "id": "t-stk",
+      "title": "Stack using linked list",
+      "group": "Variants & ADTs"
+    },
+    {
+      "id": "t-que",
+      "title": "Queue using linked list",
+      "group": "Variants & ADTs"
+    },
+    {
+      "id": "t-sheet",
+      "title": "One-page cheat sheet",
+      "group": "Revise"
+    },
+    {
+      "id": "t-qa",
+      "title": "Likely questions",
+      "group": "Revise"
+    }
+  ],
+  "ds-m4": [
+    {
+      "id": "t-pyq",
+      "title": "What past papers asked",
+      "group": "Start"
+    },
+    {
+      "id": "t-tt",
+      "title": "Tree terminology",
+      "group": "Trees"
+    },
+    {
+      "id": "t-bt",
+      "title": "Binary trees & properties",
+      "group": "Trees"
+    },
+    {
+      "id": "t-rep",
+      "title": "Tree representations",
+      "group": "Trees"
+    },
+    {
+      "id": "t-trav",
+      "title": "Tree traversals",
+      "group": "Trees"
+    },
+    {
+      "id": "t-expr",
+      "title": "Expression tree",
+      "group": "Trees"
+    },
+    {
+      "id": "t-bst",
+      "title": "Binary search tree",
+      "group": "BST & Heap"
+    },
+    {
+      "id": "t-bstops",
+      "title": "BST operations",
+      "group": "BST & Heap"
+    },
+    {
+      "id": "t-heap",
+      "title": "Heap & heap creation",
+      "group": "BST & Heap"
+    },
+    {
+      "id": "t-gdef",
+      "title": "Graph definitions",
+      "group": "Graphs"
+    },
+    {
+      "id": "t-grep",
+      "title": "Adjacency matrix & list",
+      "group": "Graphs"
+    },
+    {
+      "id": "t-bfs",
+      "title": "Breadth first search (BFS)",
+      "group": "Graphs"
+    },
+    {
+      "id": "t-dfs",
+      "title": "Depth first search (DFS)",
+      "group": "Graphs"
+    },
+    {
+      "id": "t-dij",
+      "title": "Dijkstra shortest path",
+      "group": "Graphs"
+    },
+    {
+      "id": "t-sheet",
+      "title": "One-page cheat sheet",
+      "group": "Revise"
+    },
+    {
+      "id": "t-qa",
+      "title": "Likely questions",
+      "group": "Revise"
+    }
   ]
 }

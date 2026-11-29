@@ -58,7 +58,7 @@
           "num": 1,
           "slug": "module-1",
           "title": "Introduction to Data Structures, Arrays & Stacks",
-          "desc": "ADT vs CDT, asymptotic notations (Big O, \u03a9, \u0398), sparse matrices, polynomial addition, stack operations, and infix-to-postfix conversion.",
+          "desc": "ADT vs CDT, asymptotic notations (Big O, Ω, Θ), sparse matrices, polynomial addition, stack operations, and infix-to-postfix conversion.",
           "status": "active",
           "storageKey": "ds-m1-revised",
           "totalTopics": 14,
@@ -77,22 +77,22 @@
         {
           "num": 3,
           "slug": "module-3",
-          "title": "Trees, Binary Search Trees & Traversals",
-          "desc": "Binary trees, array and linked representations, tree traversals (inorder, preorder, postorder), BST insertion/deletion, and AVL basics.",
-          "status": "drafting",
+          "title": "Linked Lists",
+          "desc": "Singly, doubly, and circular linked lists, dynamic memory allocation, polynomial addition, and linked-list implementations of stacks and queues.",
+          "status": "active",
           "storageKey": "ds-m3-revised",
-          "totalTopics": 8,
-          "href": null
+          "totalTopics": 12,
+          "href": "/notes/ds-module-3/"
         },
         {
           "num": 4,
           "slug": "module-4",
-          "title": "Sorting, Searching & Hashing",
-          "desc": "Selection, insertion, quick, merge, heap, and radix sort; linear and binary search; hash functions and collision resolution.",
-          "status": "drafting",
+          "title": "Trees and Graphs",
+          "desc": "Binary trees, recursive traversals, expression trees, binary search trees (BST), heaps, graph representations, BFS, DFS, and Dijkstra's shortest path algorithm.",
+          "status": "active",
           "storageKey": "ds-m4-revised",
-          "totalTopics": 6,
-          "href": null
+          "totalTopics": 14,
+          "href": "/notes/ds-module-4/"
         }
       ],
       "category": "Program Core Course (PCC)",

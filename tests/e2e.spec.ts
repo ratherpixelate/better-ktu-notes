@@ -39,9 +39,9 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page.locator('#pbitt304')).toBeVisible();
     await expect(page.locator('#gaest305')).toBeVisible();
 
-    // Check 13 Active Modules (COA M1..M4, DS M1..M2, DBMS M1..M4, DELD M1..M3)
+    // Check 15 Active Modules (COA M1..M4, DS M1..M4, DBMS M1..M4, DELD M1..M3)
     const activeCards = page.locator('.module-card:not(.locked)');
-    await expect(activeCards).toHaveCount(13);
+    await expect(activeCards).toHaveCount(15);
 
     // Verify Active Module Card shows "0/17 completed" and NO green status dot
     const coaM1Card = activeCards.first();
@@ -515,6 +515,29 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(prevLink).toBeVisible();
     await prevLink.click();
     await expect(page).toHaveURL(/notes\/ds-module-1\/?$/);
+  });
+
+  test('12. DS Module 3 & Module 4 Notes, SVGs & Inter-Module Navigation', async ({ page }) => {
+    await page.goto('/notes/ds-module-3/');
+    await expect(page).toHaveTitle(/DS Module 3: Linked Lists/);
+    await expect(page.locator('.toc a')).toHaveCount(14);
+    await expect(page.locator('.fig svg')).toHaveCount(8);
+    await expect(page.locator('input.rev')).toHaveCount(12);
+    await expect(page.locator('#t-sheet .rev')).not.toBeAttached();
+    await expect(page.locator('#t-qa .rev')).not.toBeAttached();
+
+    // Navigate forward from DS M3 to DS M4
+    const nextLink = page.locator('.notes-footer-nav a:has-text("Next: DS Module 4")');
+    await expect(nextLink).toBeVisible();
+    await nextLink.click();
+    await expect(page).toHaveURL(/notes\/ds-module-4\/?$/);
+
+    await expect(page).toHaveTitle(/DS Module 4: Trees and Graphs/);
+    await expect(page.locator('.toc a')).toHaveCount(16);
+    await expect(page.locator('.fig svg')).toHaveCount(16);
+    await expect(page.locator('input.rev')).toHaveCount(14);
+    await expect(page.locator('#t-sheet .rev')).not.toBeAttached();
+    await expect(page.locator('#t-qa .rev')).not.toBeAttached();
   });
 
 });

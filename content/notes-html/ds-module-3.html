@@ -1,0 +1,602 @@
+<header class="top">
+  <p class="eyebrow">PCITT303 · Data Structures</p>
+  <h1>Module 3: Linked Lists</h1>
+  <p class="lede">Syllabus coverage: singly, doubly, and circular linked lists, dynamic memory allocation, polynomial addition, and linked-list implementations of stacks and queues.</p>
+</header>
+
+<section class="topic" id="t-pyq">
+  <div class="head"><h2>What the past papers asked</h2><label class="rev" for="r-pyq"><input class="rev" type="checkbox" id="r-pyq" data-sec="t-pyq">revised</label></div>
+  <div class="chips"><span class="chip">Past paper</span><span class="chip">Read first</span></div>
+<p>Module 3 is about a third of the paper. Part A has two 3-mark questions (Q5 and Q6) and Part B has two 9-mark questions (Q13 and Q14), of which you answer one.</p>
+  <div class="wrap"><table class="wide"><thead><tr><th>Slot</th><th>S3 November 2025</th><th>S3 May 2026</th></tr></thead><tbody><tr><td>Part A, Q5 (3)</td><td>Three advantages of doubly linked lists over singly linked lists</td><td>Searching in a linked list, with node traversal shown in a figure</td></tr><tr><td>Part A, Q6 (3)</td><td>Structure of a circular linked list, with a diagram</td><td>What is a doubly linked list? Draw it. Algorithm for insertion at the front</td></tr><tr><td>Q13 a</td><td>Functions for a doubly linked list: insert at a position, display, delete at the end (5)</td><td>Define linked list. Advantages over an array (3)</td></tr><tr><td>Q13 b</td><td>C program for polynomial addition using a singly linked list (4)</td><td>Circular linked list: concept, diagram, algorithms for insertion and deletion (6)</td></tr><tr><td>Q14 a</td><td>Queue using a singly linked list: insertion, deletion, display (5)</td><td>Stack implementation using a linked list, with diagram (4)</td></tr><tr><td>Q14 b</td><td>Procedure for counting the elements of a singly linked list (4)</td><td>Doubly linked list: insert after the first node, delete the node before P (5)</td></tr></tbody></table></div>
+  <h3>What this suggests</h3>
+  <ul class="t"><li><strong>Doubly linked list operations came up in both papers</strong> (Part A and Part B). Know insert (front, position, after first), delete (end, before P) and traverse.</li><li><strong>Circular linked list</strong> was asked in Part A in November and in Part B in May. Know the diagram and insertion and deletion at both ends.</li><li><strong>Stack and queue using linked lists</strong> were each asked once. <strong>Polynomial addition</strong> and <strong>counting nodes</strong> were asked once each.</li></ul>
+  <div class="note "><p><span class="lbl">Note</span>Two papers are a small sample, so use this as a guide for what to practise first. Every question above is answered in the sections below and in the likely questions at the end.</p></div>
+
+</section>
+
+<section class="topic" id="t-ll">
+  <div class="head"><h2>Linked list, array vs linked list</h2><label class="rev" for="r-ll"><input class="rev" type="checkbox" id="r-ll" data-sec="t-ll">revised</label></div>
+  <div class="chips"><span class="chip">Define</span><span class="chip">Differentiate</span><span class="chip">Past paper</span></div>
+  <div class="note def"><p><span class="lbl">Linked list</span>A <strong>linear data structure</strong> made of <strong>nodes</strong>. Each node holds data and a <strong>pointer to the next node</strong>. The nodes are not stored one after another in memory, so the pointers are what keep the list in order. A pointer called <strong>head</strong> holds the address of the first node. The last node points to <strong>NULL</strong>.</p></div>
+  <figure class="fig"><svg viewBox="0 0 650 134" role="img" aria-labelledby="fslt fsld"><title id="fslt">Singly linked list</title><desc id="fsld">head points to the first node. Each node has a data part and a next pointer. The last next is NULL</desc><defs><marker id="fslah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="s-head" d="M0 0L10 5L0 10z"/></marker></defs><rect class="s-box2" x="20" y="38" width="64" height="30" rx="3"/><text class="s-t" x="52" y="58" text-anchor="middle">head</text><circle class="s-bus" cx="84" cy="53" r="3.5"/><path class="s-line" d="M84 53 L130 53" marker-end="url(#fslah)"/><rect class="s-box" x="130" y="35" width="50" height="36" rx="3"/><rect class="s-box" x="180" y="35" width="30" height="36" rx="3"/><text class="s-t" x="155" y="58" text-anchor="middle">10</text><circle class="s-bus" cx="195" cy="53.0" r="3.5"/><text class="s-s" x="170" y="28" text-anchor="middle">address 1000</text><path class="s-line" d="M195 53.0 L260 53" marker-end="url(#fslah)"/><rect class="s-box" x="260" y="35" width="50" height="36" rx="3"/><rect class="s-box" x="310" y="35" width="30" height="36" rx="3"/><text class="s-t" x="285" y="58" text-anchor="middle">20</text><circle class="s-bus" cx="325" cy="53.0" r="3.5"/><text class="s-s" x="300" y="28" text-anchor="middle">address 2040</text><path class="s-line" d="M325 53.0 L390 53" marker-end="url(#fslah)"/><rect class="s-box" x="390" y="35" width="50" height="36" rx="3"/><rect class="s-box" x="440" y="35" width="30" height="36" rx="3"/><text class="s-t" x="415" y="58" text-anchor="middle">30</text><text class="s-s" x="455" y="58" text-anchor="middle">∅</text><text class="s-s" x="430" y="28" text-anchor="middle">address 1536</text><text class="s-s" x="155" y="92" text-anchor="middle">data</text><text class="s-s" x="195" y="92" text-anchor="middle">next</text><path class="s-line" d="M155 80 L155 71"/><path class="s-line" d="M195 80 L195 71"/><text class="s-s" x="480" y="58" text-anchor="start">∅ = NULL</text><text class="s-s" x="20" y="122" text-anchor="start">Nodes can sit anywhere in memory. Only the next links tie them together.</text></svg><figcaption>Singly linked list. The addresses are only an example: the nodes can be anywhere in memory.</figcaption></figure>
+  <details class="q"><summary>Node declaration in C</summary><div class="ans"><pre><code>typedef struct node { int data; struct node *next; } Node;
+
+/* creating a node */
+Node *p = (Node *)malloc(sizeof(Node));
+p-&gt;data = 10;
+p-&gt;next = NULL;</code></pre></div></details>
+  <h3>Array against linked list</h3>
+  <div class="wrap"><table class="wide"><thead><tr><th>Point</th><th>Array</th><th>Linked list</th></tr></thead><tbody><tr><td>Memory</td><td>Contiguous block</td><td>Nodes scattered in memory, joined by pointers</td></tr><tr><td>Size</td><td>Fixed when declared (static)</td><td>Grows and shrinks at run time (dynamic)</td></tr><tr><td>Access to the i-th element</td><td>Direct, <strong>O(1)</strong> by index</td><td>Must walk from the head, <strong>O(n)</strong></td></tr><tr><td>Insert or delete in the middle</td><td>Shifts elements, O(n)</td><td>Only pointer changes once the position is reached; O(1) at a known node</td></tr><tr><td>Insert at the front</td><td>O(n) (shift everything)</td><td><strong>O(1)</strong></td></tr><tr><td>Memory use</td><td>No extra space per element. Unused slots are wasted if the array is too big.</td><td>One extra pointer per node. No unused slots.</td></tr><tr><td>Binary search</td><td>Possible (random access)</td><td>Not possible</td></tr><tr><td>Cache behaviour</td><td>Good (neighbouring elements)</td><td>Poor (nodes scattered)</td></tr></tbody></table></div>
+  <h3>Advantages of a linked list over an array (3 marks)</h3>
+  <ul class="t"><li><strong>Dynamic size</strong>: no need to know the size in advance and no wasted or overflowing space.</li><li><strong>Fast insertion and deletion</strong>: no shifting of elements, only pointer changes.</li><li><strong>Efficient memory use</strong>: memory is allocated only when a node is created and freed when it is deleted.</li><li>Easy to build other structures on it: stack, queue, graph adjacency lists, polynomial storage.</li></ul>
+  <div class="note "><p><span class="lbl">Disadvantages</span>Extra memory for pointers. No random access, so searching and indexing are O(n). Reading a list backwards is not possible in a singly linked list.</p></div>
+
+</section>
+
+<section class="topic" id="t-dma">
+  <div class="head"><h2>Dynamic memory management</h2><label class="rev" for="r-dma"><input class="rev" type="checkbox" id="r-dma" data-sec="t-dma">revised</label></div>
+  <div class="chips"><span class="chip">Define</span><span class="chip">Likely exam</span></div>
+  <div class="note def"><p><span class="lbl">Dynamic memory allocation</span>Getting memory <strong>at run time</strong> from the <strong>heap</strong> as needed, and giving it back when it is no longer needed. A linked list node is created this way. The functions are in <code>&lt;stdlib.h&gt;</code>.</p></div>
+  <div class="wrap"><table class="wide"><thead><tr><th>Function</th><th>Purpose</th><th>Notes</th></tr></thead><tbody><tr><td><code>malloc(size)</code></td><td>Allocates <code>size</code> bytes and returns a pointer to them</td><td>Memory is <strong>not initialised</strong> (garbage values). Returns NULL on failure.</td></tr><tr><td><code>calloc(n, size)</code></td><td>Allocates n blocks of <code>size</code> bytes each</td><td>Memory is <strong>set to zero</strong>.</td></tr><tr><td><code>realloc(ptr, newsize)</code></td><td>Changes the size of a block already allocated</td><td>May move the block. Old contents are kept up to the smaller size.</td></tr><tr><td><code>free(ptr)</code></td><td>Releases a block back to the heap</td><td>Use only on pointers from malloc, calloc or realloc, and only once.</td></tr></tbody></table></div>
+  <details class="q"><summary>Typical use</summary><div class="ans"><pre><code>Node *p = (Node *)malloc(sizeof(Node));   /* sizeof(Node) is the node size */
+if (p == NULL) {                           /* always check */
+    printf(&quot;Memory not available\n&quot;);
+    exit(1);
+}
+...
+free(p);                                   /* release when done */
+p = NULL;                                  /* avoid a dangling pointer */</code></pre></div></details>
+  <h3>Static against dynamic allocation</h3>
+  <div class="wrap"><table class="wide"><thead><tr><th>Point</th><th>Static (arrays, ordinary variables)</th><th>Dynamic (malloc and free)</th></tr></thead><tbody><tr><td>When allocated</td><td>Compile time (or on function entry for locals)</td><td>Run time</td></tr><tr><td>Size</td><td>Fixed</td><td>Can change</td></tr><tr><td>Memory area</td><td>Data segment or stack</td><td>Heap</td></tr><tr><td>Release</td><td>Automatic</td><td>Programmer calls <code>free</code></td></tr></tbody></table></div>
+  <div class="note "><p><span class="lbl">Common mistake</span><strong>Memory leak</strong>: losing the only pointer to a node without calling <code>free</code>. <strong>Dangling pointer</strong>: using a pointer after <code>free</code>. <strong>Reading <code>t→next</code> after <code>free(t)</code></strong> is also wrong: save the next pointer first.</p></div>
+
+</section>
+
+<section class="topic" id="t-types">
+  <div class="head"><h2>Representation and classification</h2><label class="rev" for="r-types"><input class="rev" type="checkbox" id="r-types" data-sec="t-types">revised</label></div>
+  <div class="chips"><span class="chip">Define</span><span class="chip">Differentiate</span><span class="chip">Draw</span><span class="chip">Past paper</span></div>
+<p>A list is represented in memory by <strong>nodes created with malloc</strong> and a <strong>head pointer</strong> (the list is empty when <code>head == NULL</code>). The type of list depends on the pointers each node carries.</p>
+  <div class="wrap"><table class="wide"><thead><tr><th>Type</th><th>Node</th><th>Last node</th><th>Key property</th></tr></thead><tbody><tr><td><strong>Singly linked list</strong></td><td>data, next</td><td>next = NULL</td><td>Moves in one direction only</td></tr><tr><td><strong>Doubly linked list</strong></td><td>prev, data, next</td><td>next = NULL (and first prev = NULL)</td><td>Moves in both directions</td></tr><tr><td><strong>Circular singly linked list</strong></td><td>data, next</td><td>next = <strong>first node</strong></td><td>No NULL. Any node leads to every other node</td></tr></tbody></table></div>
+<p>See the diagrams in <a href="#t-trav">Singly</a>, <a href="#t-dll">Doubly</a> and <a href="#t-circ">Circular</a>.</p>
+  <div class="wrap"><table class="wide"><thead><tr><th>Operation</th><th>Singly</th><th>Doubly</th><th>Circular (last pointer)</th></tr></thead><tbody><tr><td>Insert at front</td><td>O(1)</td><td>O(1)</td><td>O(1)</td></tr><tr><td>Insert at end</td><td>O(n) (O(1) with a tail pointer)</td><td>O(n) (O(1) with a tail pointer)</td><td><strong>O(1)</strong></td></tr><tr><td>Delete at front</td><td>O(1)</td><td>O(1)</td><td>O(1)</td></tr><tr><td>Delete at end</td><td>O(n)</td><td>O(n) (O(1) with a tail pointer)</td><td>O(n)</td></tr><tr><td>Delete a given node</td><td>O(n) (needs the previous node)</td><td><strong>O(1)</strong></td><td>O(n)</td></tr><tr><td>Search</td><td>O(n)</td><td>O(n)</td><td>O(n)</td></tr></tbody></table></div>
+
+</section>
+
+<section class="topic" id="t-trav">
+  <div class="head"><h2>Traversal, search and count</h2><label class="rev" for="r-trav"><input class="rev" type="checkbox" id="r-trav" data-sec="t-trav">revised</label></div>
+  <div class="chips"><span class="chip">Algorithm</span><span class="chip">Draw</span><span class="chip">Past paper</span></div>
+  <div class="note def"><p><span class="lbl">Traversal</span>Visiting every node once, starting at <code>head</code> and following <code>next</code> until NULL is reached.</p></div>
+  <p><strong>Algorithm: Traverse (head)</strong></p>
+  <ol class="t"><li>Start.</li><li>Set ptr = head.</li><li>While ptr is not NULL, repeat steps 4 and 5.</li><li>Print ptr→data.</li><li>Set ptr = ptr→next.</li><li>Stop.</li></ol>
+  <h3>Searching with node traversal (May 2026, 3 marks)</h3>
+  <p><strong>Algorithm: Search (head, key)</strong></p>
+  <ol class="t"><li>Start.</li><li>Set ptr = head and pos = 1.</li><li>While ptr is not NULL, repeat steps 4 and 5.</li><li>If ptr→data is equal to key, print "Found at position pos" and stop.</li><li>Set ptr = ptr→next and increase pos by 1.</li><li>Print "Key not found".</li><li>Stop.</li></ol>
+<p>Search for 30 in <code>10 → 20 → 30 → 40</code>:</p>
+  <div class="wrap"><table class="wide"><thead><tr><th class="c">Step</th><th class="c">ptr points to</th><th class="c">ptr→data</th><th class="c">Compare with 30</th><th class="c">Action</th></tr></thead><tbody><tr><td class="c m">1</td><td class="c m">node 1</td><td class="c m">10</td><td class="c m">10 = 30 ?</td><td class="c m">No, move on</td></tr><tr><td class="c m">2</td><td class="c m">node 2</td><td class="c m">20</td><td class="c m">20 = 30 ?</td><td class="c m">No, move on</td></tr><tr><td class="c m">3</td><td class="c m">node 3</td><td class="c m">30</td><td class="c m">30 = 30 ?</td><td class="c m"><strong>Found at position 3</strong></td></tr></tbody></table></div>
+<p>For a missing key such as 99, ptr becomes NULL after the last node and "not found" is printed. Best case O(1), worst and average case O(n). A linked list cannot use binary search, because there is no direct access to the middle.</p>
+  <h3>Counting the nodes (Nov 2025, 4 marks)</h3>
+  <p><strong>Algorithm: Count (head)</strong></p>
+  <ol class="t"><li>Start.</li><li>Set count = 0 and ptr = head.</li><li>While ptr is not NULL, repeat steps 4 and 5.</li><li>Increase count by 1.</li><li>Set ptr = ptr→next.</li><li>Print count.</li><li>Stop.</li></ol>
+<p>The loop visits each node once, so the time is O(n) and the extra space is O(1). An empty list gives 0. For the list above the answer is 4.</p>
+  <details class="q"><summary>C function (compiled and tested)</summary><div class="ans"><pre><code>void display(Node *head) {
+    for (Node *p = head; p != NULL; p = p-&gt;next)
+        printf(&quot;%d -&gt; &quot;, p-&gt;data);
+    printf(&quot;NULL\n&quot;);
+}
+
+int count(Node *head) {
+    int n = 0;
+    for (Node *p = head; p != NULL; p = p-&gt;next)
+        n++;
+    return n;
+}
+
+int search(Node *head, int key) {
+    int pos = 1;
+    for (Node *p = head; p != NULL; p = p-&gt;next, pos++)
+        if (p-&gt;data == key) return pos;
+    return 0;
+}</code></pre></div></details>
+  <div class="note "><p><span class="lbl">Common mistake</span>The loop condition is <code>ptr != NULL</code> to visit every node. Using <code>ptr-&gt;next != NULL</code> stops at the last node without processing it, and crashes on an empty list. Use <code>ptr-&gt;next != NULL</code> only when you need the <em>last</em> node (to append, for example).</p></div>
+
+</section>
+
+<section class="topic" id="t-ins">
+  <div class="head"><h2>Insertion in a singly linked list</h2><label class="rev" for="r-ins"><input class="rev" type="checkbox" id="r-ins" data-sec="t-ins">revised</label></div>
+  <div class="chips"><span class="chip">Algorithm</span><span class="chip">Draw</span><span class="chip">Numerical</span></div>
+<p>Create the new node first, then change pointers. <strong>Link the new node to the rest of the list before you change the earlier pointer</strong>, or the rest of the list is lost.</p>
+  <p><strong>Insert at the front: InsertFront (head, item)</strong></p>
+  <ol class="t"><li>Create a new node and store item in new→data.</li><li>Set new→next = head.</li><li>Set head = new.</li></ol>
+  <p><strong>Insert at the end: InsertEnd (head, item)</strong></p>
+  <ol class="t"><li>Create a new node, store item in new→data and set new→next = NULL.</li><li>If head is NULL, set head = new and stop.</li><li>Set ptr = head.</li><li>While ptr→next is not NULL, set ptr = ptr→next.</li><li>Set ptr→next = new.</li></ol>
+  <p><strong>Insert at position pos: InsertPos (head, item, pos)</strong></p>
+  <ol class="t"><li>Create a new node and store item in new→data.</li><li>If pos is 1, do "insert at the front" and stop.</li><li>Set ptr = head and move it forward pos − 2 times (stop if it becomes NULL).</li><li>If ptr is NULL, print "Position out of range" and stop.</li><li>Set new→next = ptr→next.</li><li>Set ptr→next = new.</li></ol>
+  <p><strong>Insert after the node with value key: InsertAfter (head, key, item)</strong></p>
+  <ol class="t"><li>Set ptr = head. While ptr is not NULL and ptr→data is not key, set ptr = ptr→next.</li><li>If ptr is NULL, print "Key not found" and stop.</li><li>Create a new node and store item in new→data.</li><li>Set new→next = ptr→next.</li><li>Set ptr→next = new.</li></ol>
+  <figure class="fig"><svg viewBox="0 0 560 185" role="img" aria-labelledby="fint find"><title id="fint">Insert after a node</title><desc id="find">new node 25 is inserted after node P which holds 20. Step 1 links the new node to the node after P. Step 2 links P to the new node</desc><defs><marker id="finah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="s-head" d="M0 0L10 5L0 10z"/></marker></defs><rect class="s-box" x="30" y="28" width="50" height="36" rx="3"/><rect class="s-box" x="80" y="28" width="30" height="36" rx="3"/><text class="s-t" x="55" y="51" text-anchor="middle">10</text><circle class="s-bus" cx="95" cy="46.0" r="3.5"/><rect class="s-box" x="160" y="28" width="50" height="36" rx="3"/><rect class="s-box" x="210" y="28" width="30" height="36" rx="3"/><text class="s-t" x="185" y="51" text-anchor="middle">20</text><circle class="s-bus" cx="225" cy="46.0" r="3.5"/><rect class="s-box" x="290" y="28" width="50" height="36" rx="3"/><rect class="s-box" x="340" y="28" width="30" height="36" rx="3"/><text class="s-t" x="315" y="51" text-anchor="middle">30</text><text class="s-s" x="355" y="51" text-anchor="middle">∅</text><path class="s-line" d="M95 46.0 L160 46.0" marker-end="url(#finah)"/><path class="s-dash" d="M225 46.0 L290 46.0" marker-end="url(#finah)"/><rect class="s-box2" x="160" y="120" width="50" height="36" rx="3"/><rect class="s-box2" x="210" y="120" width="30" height="36" rx="3"/><text class="s-t" x="185" y="143" text-anchor="middle">25</text><circle class="s-bus" cx="225" cy="138.0" r="3.5"/><path class="s-line" d="M225 138.0 L298 64.0" marker-end="url(#finah)"/><path class="s-line" d="M225 49.0 L225 110 L190 110 L190 120" marker-end="url(#finah)"/><text class="s-s" x="300" y="125" text-anchor="start">① new→next = P→next</text><text class="s-s" x="300" y="150" text-anchor="start">② P→next = new</text><text class="s-s" x="300" y="172" text-anchor="start">Do ① first, or the rest of the list is lost.</text><text class="s-m" x="185" y="22" text-anchor="middle">P</text></svg><figcaption>Inserting 25 after the node P that holds 20. Do step ① first.</figcaption></figure>
+  <h3>Trace (output of the tested C functions)</h3>
+  <div class="wrap"><table class="wide"><thead><tr><th class="c">Operation</th><th class="c">List after the operation</th></tr></thead><tbody><tr><td class="c m">InsertFront 30, 20, 10</td><td class="c m">10 → 20 → 30</td></tr><tr><td class="c m">InsertEnd 40</td><td class="c m">10 → 20 → 30 → 40</td></tr><tr><td class="c m">InsertPos 25 at position 3</td><td class="c m">10 → 20 → <strong>25</strong> → 30 → 40</td></tr><tr><td class="c m">InsertAfter key 40, item 50</td><td class="c m">10 → 20 → 25 → 30 → 40 → <strong>50</strong></td></tr></tbody></table></div>
+  <div class="wrap"><table class="wide"><thead><tr><th>Operation</th><th>Time</th></tr></thead><tbody><tr><td>At the front</td><td>O(1)</td></tr><tr><td>After a known node</td><td>O(1)</td></tr><tr><td>At the end, or at position k</td><td>O(n) (the walk dominates). With a tail pointer the end is O(1).</td></tr></tbody></table></div>
+  <details class="q"><summary>C function (compiled and tested)</summary><div class="ans"><pre><code>typedef struct node { int data; struct node *next; } Node;
+
+Node *new_node(int x) {
+    Node *p = (Node *)malloc(sizeof(Node));
+    p-&gt;data = x;
+    p-&gt;next = NULL;
+    return p;
+}
+
+Node *insert_front(Node *head, int x) {
+    Node *p = new_node(x);
+    p-&gt;next = head;
+    return p;
+}
+
+Node *insert_end(Node *head, int x) {
+    Node *p = new_node(x);
+    if (head == NULL) return p;
+    Node *q = head;
+    while (q-&gt;next != NULL)
+        q = q-&gt;next;
+    q-&gt;next = p;
+    return head;
+}
+
+Node *insert_pos(Node *head, int x, int pos) {
+    if (pos &lt; 1) return head;
+    if (pos == 1) return insert_front(head, x);
+    Node *q = head;
+    for (int i = 1; i &lt; pos - 1 &amp;&amp; q != NULL; i++)
+        q = q-&gt;next;
+    if (q == NULL) return head;
+    Node *p = new_node(x);
+    p-&gt;next = q-&gt;next;
+    q-&gt;next = p;
+    return head;
+}
+
+Node *insert_after(Node *head, int key, int x) {
+    Node *q = head;
+    while (q != NULL &amp;&amp; q-&gt;data != key)
+        q = q-&gt;next;
+    if (q == NULL) return head;
+    Node *p = new_node(x);
+    p-&gt;next = q-&gt;next;
+    q-&gt;next = p;
+    return head;
+}</code></pre></div></details>
+  <div class="note "><p><span class="lbl">Common mistake</span>Writing <code>ptr-&gt;next = new;</code> <em>before</em> <code>new-&gt;next = ptr-&gt;next;</code> makes the new node point to itself and loses every node after ptr. Also remember the special case of an empty list (head is NULL) when inserting at the end.</p></div>
+
+</section>
+
+<section class="topic" id="t-del">
+  <div class="head"><h2>Deletion in a singly linked list</h2><label class="rev" for="r-del"><input class="rev" type="checkbox" id="r-del" data-sec="t-del">revised</label></div>
+  <div class="chips"><span class="chip">Algorithm</span><span class="chip">Draw</span><span class="chip">Numerical</span></div>
+<p>Bypass the node with pointer changes, then <strong>free</strong> it. Always keep a temporary pointer to the node, so it can be freed after the links change.</p>
+  <p><strong>Delete the first node: DeleteFront (head)</strong></p>
+  <ol class="t"><li>If head is NULL, print "List empty (underflow)" and stop.</li><li>Set temp = head.</li><li>Set head = head→next.</li><li>Free temp.</li></ol>
+  <p><strong>Delete the last node: DeleteEnd (head)</strong></p>
+  <ol class="t"><li>If head is NULL, print "List empty (underflow)" and stop.</li><li>If head→next is NULL, free head, set head = NULL and stop.</li><li>Set ptr = head.</li><li>While ptr→next→next is not NULL, set ptr = ptr→next (ptr is now the second last node).</li><li>Free ptr→next.</li><li>Set ptr→next = NULL.</li></ol>
+  <p><strong>Delete the node with value key: DeleteKey (head, key)</strong></p>
+  <ol class="t"><li>If head is NULL, print "List empty (underflow)" and stop.</li><li>If head→data is key, set temp = head, set head = head→next, free temp and stop.</li><li>Set ptr = head.</li><li>While ptr→next is not NULL and ptr→next→data is not key, set ptr = ptr→next.</li><li>If ptr→next is NULL, print "Key not found" and stop.</li><li>Set temp = ptr→next.</li><li>Set ptr→next = temp→next.</li><li>Free temp.</li></ol>
+  <figure class="fig"><svg viewBox="0 0 560 148" role="img" aria-labelledby="fdet fded"><title id="fdet">Delete the node after P</title><desc id="fded">P holds 10. Its next pointer is changed to skip the node 20, then that node is freed</desc><defs><marker id="fdeah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="s-head" d="M0 0L10 5L0 10z"/></marker></defs><rect class="s-box" x="30" y="56" width="50" height="36" rx="3"/><rect class="s-box" x="80" y="56" width="30" height="36" rx="3"/><text class="s-t" x="55" y="79" text-anchor="middle">10</text><circle class="s-bus" cx="95" cy="74.0" r="3.5"/><rect class="s-box" x="160" y="56" width="50" height="36" rx="3"/><rect class="s-box" x="210" y="56" width="30" height="36" rx="3"/><text class="s-t" x="185" y="79" text-anchor="middle">20</text><circle class="s-bus" cx="225" cy="74.0" r="3.5"/><rect class="s-box" x="290" y="56" width="50" height="36" rx="3"/><rect class="s-box" x="340" y="56" width="30" height="36" rx="3"/><text class="s-t" x="315" y="79" text-anchor="middle">30</text><text class="s-s" x="355" y="79" text-anchor="middle">∅</text><path class="s-dash" d="M95 74.0 L160 74.0" marker-end="url(#fdeah)"/><path class="s-line" d="M225 74.0 L290 74.0" marker-end="url(#fdeah)"/><path class="s-line" d="M95 74.0 L95 24 L276 24 L276 74.0 L290 74.0" marker-end="url(#fdeah)"/><text class="s-s" x="185" y="108" text-anchor="middle">node to delete</text><text class="s-s" x="210" y="18" text-anchor="start">① P→next = P→next→next  (bypass the node)</text><text class="s-s" x="14" y="138" text-anchor="start">② free(node)  (release the memory after bypassing it)</text><text class="s-s" x="400" y="76" text-anchor="start">NULL</text><text class="s-m" x="70" y="50" text-anchor="middle">P</text></svg><figcaption>Deleting the node after P: bypass it, then free it.</figcaption></figure>
+  <h3>Trace (continuing the list from the insertion section)</h3>
+  <div class="wrap"><table class="wide"><thead><tr><th class="c">Operation</th><th class="c">List after the operation</th></tr></thead><tbody><tr><td class="c m">Start</td><td class="c m">10 → 20 → 25 → 30 → 40 → 50</td></tr><tr><td class="c m">DeleteFront</td><td class="c m">20 → 25 → 30 → 40 → 50</td></tr><tr><td class="c m">DeleteEnd</td><td class="c m">20 → 25 → 30 → 40</td></tr><tr><td class="c m">DeleteKey 30</td><td class="c m">20 → 25 → 40</td></tr><tr><td class="c m">Reverse (iterative, three pointers)</td><td class="c m">40 → 25 → 20</td></tr></tbody></table></div>
+<p>Delete at the front is O(1). Delete at the end and delete by key are O(n), because the node <em>before</em> the target has to be found by walking from the head. That is the main weakness of a singly linked list, and a doubly linked list removes it.</p>
+  <details class="q"><summary>C function (compiled and tested)</summary><div class="ans"><pre><code>Node *delete_front(Node *head) {
+    if (head == NULL) return NULL;
+    Node *t = head;
+    head = head-&gt;next;
+    free(t);
+    return head;
+}
+
+Node *delete_end(Node *head) {
+    if (head == NULL) return NULL;
+    if (head-&gt;next == NULL) { free(head); return NULL; }
+    Node *q = head;
+    while (q-&gt;next-&gt;next != NULL)
+        q = q-&gt;next;
+    free(q-&gt;next);
+    q-&gt;next = NULL;
+    return head;
+}
+
+Node *delete_key(Node *head, int key) {
+    if (head == NULL) return NULL;
+    if (head-&gt;data == key) return delete_front(head);
+    Node *q = head;
+    while (q-&gt;next != NULL &amp;&amp; q-&gt;next-&gt;data != key)
+        q = q-&gt;next;
+    if (q-&gt;next != NULL) {
+        Node *t = q-&gt;next;
+        q-&gt;next = t-&gt;next;
+        free(t);
+    }
+    return head;
+}
+
+Node *reverse(Node *head) {
+    Node *prev = NULL, *cur = head;
+    while (cur != NULL) {
+        Node *nxt = cur-&gt;next;
+        cur-&gt;next = prev;
+        prev = cur;
+        cur = nxt;
+    }
+    return prev;
+}</code></pre></div></details>
+  <div class="note "><p><span class="lbl">Common mistake</span>Calling <code>free(ptr)</code> and then reading <code>ptr-&gt;next</code>. Save what you need first. Also check for an empty list, and for a one-node list when deleting the last node.</p></div>
+
+</section>
+
+<section class="topic" id="t-poly">
+  <div class="head"><h2>Application: polynomial addition</h2><label class="rev" for="r-poly"><input class="rev" type="checkbox" id="r-poly" data-sec="t-poly">revised</label></div>
+  <div class="chips"><span class="chip">Algorithm</span><span class="chip">Numerical</span><span class="chip">Past paper</span></div>
+  <div class="note def"><p><span class="lbl">Polynomial as a linked list</span>Each <strong>term</strong> is a node with three fields: <strong>coefficient</strong>, <strong>exponent</strong> and <strong>next</strong>. Terms are kept in <strong>decreasing order of exponent</strong>. Only non-zero terms are stored, so a sparse polynomial like 5x<sup>100</sup> + 2 needs just two nodes.</p></div>
+  <details class="q"><summary>Node declaration</summary><div class="ans"><pre><code>typedef struct term { int coef, exp; struct term *next; } Term;</code></pre></div></details>
+<p>Example: <code>A = 5x³ + 3x + 2</code> is the list <code>(5,3) → (3,1) → (2,0) → NULL</code>.</p>
+  <p><strong>Algorithm: PolyAdd (A, B) giving R</strong></p>
+  <ol class="t"><li>Start. Set p = head of A, q = head of B and R = empty.</li><li>While p and q are both not NULL, repeat steps 3 to 5.</li><li>If p→exp is greater than q→exp, append (p→coef, p→exp) to R and move p to the next term.</li><li>Else if p→exp is less than q→exp, append (q→coef, q→exp) to R and move q to the next term.</li><li>Else the exponents are equal: set sum = p→coef + q→coef. If sum is not 0, append (sum, p→exp) to R. Move both p and q to the next term.</li><li>Copy the remaining terms of A (if any) to R.</li><li>Copy the remaining terms of B (if any) to R.</li><li>Stop. R is the sum.</li></ol>
+  <h3>Worked example (output of the tested program)</h3>
+<p><code>A = 5x³ + 3x + 2</code> and <code>B = 4x³ + 2x² − 3x + 6</code></p>
+  <div class="wrap"><table class="wide"><thead><tr><th class="c">Step</th><th class="c">p term</th><th class="c">q term</th><th class="c">Compare exponents</th><th class="c">Added to R</th></tr></thead><tbody><tr><td class="c m">1</td><td class="c m">5x³</td><td class="c m">4x³</td><td class="c m">3 = 3</td><td class="c m">9x³ (5 + 4)</td></tr><tr><td class="c m">2</td><td class="c m">3x</td><td class="c m">2x²</td><td class="c m">1 &lt; 2</td><td class="c m">2x² (from B)</td></tr><tr><td class="c m">3</td><td class="c m">3x</td><td class="c m">−3x</td><td class="c m">1 = 1</td><td class="c m">nothing (3 − 3 = 0, term dropped)</td></tr><tr><td class="c m">4</td><td class="c m">2</td><td class="c m">6</td><td class="c m">0 = 0</td><td class="c m">8 (2 + 6)</td></tr></tbody></table></div>
+<p><strong>R = 9x³ + 2x² + 8.</strong> The x term cancelled, so no node was created for it. Time O(m + n) for polynomials with m and n terms, because each term of each list is visited once. Extra space is the result list.</p>
+  <details class="q"><summary>C function (compiled and tested)</summary><div class="ans"><pre><code>typedef struct term { int coef, exp; struct term *next; } Term;
+
+void append_term(Term **head, Term **tail, int c, int e) {
+    Term *t = (Term *)malloc(sizeof(Term));
+    t-&gt;coef = c; t-&gt;exp = e; t-&gt;next = NULL;
+    if (*head == NULL) *head = t; else (*tail)-&gt;next = t;
+    *tail = t;
+}
+
+Term *poly_add(Term *a, Term *b) {
+    Term *r = NULL, *tail = NULL;
+    while (a != NULL &amp;&amp; b != NULL) {
+        if (a-&gt;exp &gt; b-&gt;exp) { append_term(&amp;r, &amp;tail, a-&gt;coef, a-&gt;exp); a = a-&gt;next; }
+        else if (a-&gt;exp &lt; b-&gt;exp) { append_term(&amp;r, &amp;tail, b-&gt;coef, b-&gt;exp); b = b-&gt;next; }
+        else {
+            int s = a-&gt;coef + b-&gt;coef;
+            if (s != 0) append_term(&amp;r, &amp;tail, s, a-&gt;exp);
+            a = a-&gt;next; b = b-&gt;next;
+        }
+    }
+    for (; a != NULL; a = a-&gt;next) append_term(&amp;r, &amp;tail, a-&gt;coef, a-&gt;exp);
+    for (; b != NULL; b = b-&gt;next) append_term(&amp;r, &amp;tail, b-&gt;coef, b-&gt;exp);
+    return r;
+}</code></pre></div></details>
+<p>A complete program also needs a function to read the terms and one to print the result; the exam usually accepts the two functions above plus a short main.</p>
+  <div class="note "><p><span class="lbl">Common mistake</span>Forgetting the case of equal exponents with a zero sum (a zero term must not be stored) and forgetting to copy the leftover terms of the longer polynomial.</p></div>
+
+</section>
+
+<section class="topic" id="t-dll">
+  <div class="head"><h2>Doubly linked list</h2><label class="rev" for="r-dll"><input class="rev" type="checkbox" id="r-dll" data-sec="t-dll">revised</label></div>
+  <div class="chips"><span class="chip">Define</span><span class="chip">Draw</span><span class="chip">Algorithm</span><span class="chip">Past paper</span><span class="chip">Likely exam</span></div>
+  <div class="note def"><p><span class="lbl">Doubly linked list</span>Each node has <strong>two pointers</strong>: <strong>prev</strong> (the node before) and <strong>next</strong> (the node after). The list can be traversed <strong>forwards and backwards</strong>. The first node has prev = NULL and the last node has next = NULL.</p></div>
+  <figure class="fig"><svg viewBox="0 0 650 134" role="img" aria-labelledby="fdlt fdld"><title id="fdlt">Doubly linked list</title><desc id="fdld">each node has prev, data and next. Arrows run both ways between neighbouring nodes</desc><defs><marker id="fdlah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="s-head" d="M0 0L10 5L0 10z"/></marker></defs><rect class="s-box2" x="10" y="40" width="60" height="30" rx="3"/><text class="s-t" x="40" y="60" text-anchor="middle">head</text><circle class="s-bus" cx="70" cy="55" r="3.5"/><path class="s-line" d="M70 55 L110 55" marker-end="url(#fdlah)"/><rect class="s-box" x="110" y="38" width="26" height="36" rx="3"/><rect class="s-box" x="136" y="38" width="44" height="36" rx="3"/><rect class="s-box" x="180" y="38" width="26" height="36" rx="3"/><text class="s-t" x="158" y="61" text-anchor="middle">10</text><circle class="s-bus" cx="193" cy="56" r="3.5"/><text class="s-s" x="123" y="60" text-anchor="middle">∅</text><rect class="s-box" x="250" y="38" width="26" height="36" rx="3"/><rect class="s-box" x="276" y="38" width="44" height="36" rx="3"/><rect class="s-box" x="320" y="38" width="26" height="36" rx="3"/><text class="s-t" x="298" y="61" text-anchor="middle">20</text><circle class="s-bus" cx="333" cy="56" r="3.5"/><circle class="s-bus" cx="263" cy="56" r="3.5"/><rect class="s-box" x="390" y="38" width="26" height="36" rx="3"/><rect class="s-box" x="416" y="38" width="44" height="36" rx="3"/><rect class="s-box" x="460" y="38" width="26" height="36" rx="3"/><text class="s-t" x="438" y="61" text-anchor="middle">30</text><text class="s-s" x="473" y="62" text-anchor="middle">∅</text><circle class="s-bus" cx="403" cy="56" r="3.5"/><path class="s-line" d="M193 56 L250 56" marker-end="url(#fdlah)"/><path class="s-line" d="M263 56 L206 56" marker-end="url(#fdlah)"/><path class="s-line" d="M333 56 L390 56" marker-end="url(#fdlah)"/><path class="s-line" d="M403 56 L346 56" marker-end="url(#fdlah)"/><text class="s-s" x="123" y="92" text-anchor="middle">prev</text><text class="s-s" x="158" y="92" text-anchor="middle">data</text><text class="s-s" x="193" y="92" text-anchor="middle">next</text><text class="s-s" x="20" y="122" text-anchor="start">The first node has prev = NULL. The last node has next = NULL. Each link is stored twice (next and prev).</text></svg><figcaption>Doubly linked list: head points to the first node and every link is stored in both directions.</figcaption></figure>
+  <details class="q"><summary>Node declaration</summary><div class="ans"><pre><code>typedef struct dnode { int data; struct dnode *prev, *next; } DNode;</code></pre></div></details>
+  <h3>Advantages over a singly linked list (3 marks)</h3>
+  <ul class="t"><li><strong>Two-way traversal</strong>: forwards with next, backwards with prev.</li><li><strong>Deleting a given node is O(1)</strong>: the previous node is reached through prev, so no search from the head is needed.</li><li><strong>Easy insertion before a node</strong> as well as after it.</li><li>Useful for undo and redo, browser history, text editors and deques.</li></ul>
+<p><strong>Cost:</strong> an extra pointer per node and more pointer updates for every insert and delete.</p>
+  <h3>Traversal</h3>
+  <p><strong>Forward: DisplayForward (head)</strong></p>
+  <ol class="t"><li>Set ptr = head.</li><li>While ptr is not NULL, print ptr→data and set ptr = ptr→next.</li></ol>
+  <p><strong>Backward: DisplayBackward (head)</strong></p>
+  <ol class="t"><li>If head is NULL, print "List empty" and stop.</li><li>Set ptr = head. While ptr→next is not NULL, set ptr = ptr→next (ptr is the last node).</li><li>While ptr is not NULL, print ptr→data and set ptr = ptr→prev.</li></ol>
+  <h3>Insertion</h3>
+  <p><strong>Insert at the front (May 2026, 3 marks): DInsertFront (head, item)</strong></p>
+  <ol class="t"><li>Create a new node, store item in new→data and set new→prev = NULL.</li><li>Set new→next = head.</li><li>If head is not NULL, set head→prev = new.</li><li>Set head = new.</li></ol>
+  <p><strong>Insert at position pos (Nov 2025): DInsertPos (head, item, pos)</strong></p>
+  <ol class="t"><li>Create a new node and store item in new→data.</li><li>If pos is 1, do "insert at the front" and stop.</li><li>Set ptr = head and move it forward pos − 2 times (stop if it becomes NULL).</li><li>If ptr is NULL, print "Position out of range" and stop.</li><li>Set new→next = ptr→next.</li><li>Set new→prev = ptr.</li><li>If ptr→next is not NULL, set ptr→next→prev = new.</li><li>Set ptr→next = new.</li></ol>
+  <p><strong>Insert a node after the first node (May 2026): DInsertAfterFirst (head, item)</strong></p>
+  <ol class="t"><li>Create a new node and store item in new→data.</li><li>If head is NULL, set head = new, set both pointers of new to NULL and stop.</li><li>Set new→next = head→next.</li><li>Set new→prev = head.</li><li>If head→next is not NULL, set head→next→prev = new.</li><li>Set head→next = new.</li></ol>
+  <figure class="fig"><svg viewBox="0 0 660 232" role="img" aria-labelledby="fdit fdid"><title id="fdit">Doubly linked list: insert after P</title><desc id="fdid">before and after pictures. Four pointer changes: new next, new prev, next node prev, P next</desc><defs><marker id="fdiah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="s-head" d="M0 0L10 5L0 10z"/></marker></defs><text class="s-m" x="14" y="18" text-anchor="start">Before</text><rect class="s-box" x="30" y="28" width="26" height="36" rx="3"/><rect class="s-box" x="56" y="28" width="44" height="36" rx="3"/><rect class="s-box" x="100" y="28" width="26" height="36" rx="3"/><text class="s-t" x="78" y="51" text-anchor="middle">20</text><rect class="s-box" x="350" y="28" width="26" height="36" rx="3"/><rect class="s-box" x="376" y="28" width="44" height="36" rx="3"/><rect class="s-box" x="420" y="28" width="26" height="36" rx="3"/><text class="s-t" x="398" y="51" text-anchor="middle">30</text><text class="s-m" x="78" y="22" text-anchor="middle">P</text><path class="s-dash" d="M126 46 L350 46" marker-end="url(#fdiah)"/><path class="s-dash" d="M350 46 L126 46" marker-end="url(#fdiah)"/><text class="s-m" x="14" y="108" text-anchor="start">After</text><rect class="s-box" x="30" y="120" width="26" height="36" rx="3"/><rect class="s-box" x="56" y="120" width="44" height="36" rx="3"/><rect class="s-box" x="100" y="120" width="26" height="36" rx="3"/><text class="s-t" x="78" y="143" text-anchor="middle">20</text><rect class="s-box2" x="190" y="120" width="26" height="36" rx="3"/><rect class="s-box2" x="216" y="120" width="44" height="36" rx="3"/><rect class="s-box2" x="260" y="120" width="26" height="36" rx="3"/><text class="s-t" x="238" y="143" text-anchor="middle">25</text><rect class="s-box" x="350" y="120" width="26" height="36" rx="3"/><rect class="s-box" x="376" y="120" width="44" height="36" rx="3"/><rect class="s-box" x="420" y="120" width="26" height="36" rx="3"/><text class="s-t" x="398" y="143" text-anchor="middle">30</text><path class="s-line" d="M126 138 L190 138" marker-end="url(#fdiah)"/><path class="s-line" d="M190 138 L126 138" marker-end="url(#fdiah)"/><text class="s-t" x="158.0" y="130" text-anchor="middle">④</text><text class="s-t" x="158.0" y="154" text-anchor="middle">②</text><path class="s-line" d="M286 138 L350 138" marker-end="url(#fdiah)"/><path class="s-line" d="M350 138 L286 138" marker-end="url(#fdiah)"/><text class="s-t" x="318.0" y="130" text-anchor="middle">①</text><text class="s-t" x="318.0" y="154" text-anchor="middle">③</text><text class="s-m" x="78" y="114" text-anchor="middle">P</text><text class="s-s" x="14" y="200" text-anchor="start">① new→next = P→next    ② new→prev = P    ③ P→next→prev = new    ④ P→next = new</text><text class="s-s" x="14" y="220" text-anchor="start">Do ① and ② first (they only use the new node), then ③, then ④.</text></svg><figcaption>Inserting a node after P needs four pointer changes. The dashed links are the ones replaced.</figcaption></figure>
+  <h3>Deletion</h3>
+  <p><strong>Delete the last node (Nov 2025): DDeleteEnd (head)</strong></p>
+  <ol class="t"><li>If head is NULL, print "List empty (underflow)" and stop.</li><li>Set ptr = head. While ptr→next is not NULL, set ptr = ptr→next.</li><li>If ptr→prev is NULL (only one node), set head = NULL. Otherwise set ptr→prev→next = NULL.</li><li>Free ptr.</li></ol>
+  <p><strong>Delete the node before P (May 2026): DDeleteBefore (head, P)</strong></p>
+  <ol class="t"><li>If P is NULL or P→prev is NULL, print "No node before P" and stop.</li><li>Set temp = P→prev.</li><li>If temp→prev is not NULL, set temp→prev→next = P and P→prev = temp→prev.</li><li>Otherwise temp is the first node: set head = P and P→prev = NULL.</li><li>Free temp.</li></ol>
+  <p><strong>Delete the node with value key: DDeleteKey (head, key)</strong></p>
+  <ol class="t"><li>Set ptr = head. While ptr is not NULL and ptr→data is not key, set ptr = ptr→next.</li><li>If ptr is NULL, print "Key not found" and stop.</li><li>If ptr→prev is not NULL, set ptr→prev→next = ptr→next. Otherwise set head = ptr→next.</li><li>If ptr→next is not NULL, set ptr→next→prev = ptr→prev.</li><li>Free ptr.</li></ol>
+  <h3>Trace (output of the tested C functions)</h3>
+  <div class="wrap"><table class="wide"><thead><tr><th class="c">Operation</th><th class="c">List after the operation</th></tr></thead><tbody><tr><td class="c m">Build: end 10, end 20, end 30, front 5</td><td class="c m">5 ⇄ 10 ⇄ 20 ⇄ 30</td></tr><tr><td class="c m">Insert 15 at position 3</td><td class="c m">5 ⇄ 10 ⇄ <strong>15</strong> ⇄ 20 ⇄ 30</td></tr><tr><td class="c m">Insert 7 after the first node</td><td class="c m">5 ⇄ <strong>7</strong> ⇄ 10 ⇄ 15 ⇄ 20 ⇄ 30</td></tr><tr><td class="c m">Delete the node before P (P holds 20)</td><td class="c m">5 ⇄ 7 ⇄ 10 ⇄ 20 ⇄ 30 (15 removed)</td></tr><tr><td class="c m">Delete at the end</td><td class="c m">5 ⇄ 7 ⇄ 10 ⇄ 20</td></tr><tr><td class="c m">Delete value 7</td><td class="c m">5 ⇄ 10 ⇄ 20</td></tr><tr><td class="c m">Display backwards</td><td class="c m">20, 10, 5</td></tr></tbody></table></div>
+  <details class="q"><summary>C functions (compiled and tested against an array model on 120,000 random operations)</summary><div class="ans"><pre><code>typedef struct dnode { int data; struct dnode *prev, *next; } DNode;
+
+DNode *dnew(int x) {
+    DNode *p = (DNode *)malloc(sizeof(DNode));
+    p-&gt;data = x;
+    p-&gt;prev = p-&gt;next = NULL;
+    return p;
+}
+
+DNode *d_insert_front(DNode *head, int x) {
+    DNode *p = dnew(x);
+    p-&gt;next = head;
+    if (head != NULL) head-&gt;prev = p;
+    return p;
+}
+
+DNode *d_insert_pos(DNode *head, int x, int pos) {
+    if (pos &lt; 1) return head;
+    if (pos == 1) return d_insert_front(head, x);
+    DNode *q = head;
+    for (int i = 1; i &lt; pos - 1 &amp;&amp; q != NULL; i++)
+        q = q-&gt;next;
+    if (q == NULL) return head;
+    DNode *p = dnew(x);
+    p-&gt;next = q-&gt;next;
+    p-&gt;prev = q;
+    if (q-&gt;next != NULL) q-&gt;next-&gt;prev = p;
+    q-&gt;next = p;
+    return head;
+}
+
+DNode *d_insert_after_first(DNode *head, int x) {
+    if (head == NULL) return dnew(x);
+    DNode *p = dnew(x);
+    p-&gt;next = head-&gt;next;
+    p-&gt;prev = head;
+    if (head-&gt;next != NULL) head-&gt;next-&gt;prev = p;
+    head-&gt;next = p;
+    return head;
+}
+
+void d_display(DNode *head) {
+    printf(&quot;NULL &lt;-&gt; &quot;);
+    for (DNode *p = head; p != NULL; p = p-&gt;next)
+        printf(&quot;%d &lt;-&gt; &quot;, p-&gt;data);
+    printf(&quot;NULL\n&quot;);
+}
+
+void d_display_rev(DNode *head) {
+    if (head == NULL) { printf(&quot;empty\n&quot;); return; }
+    DNode *p = head;
+    while (p-&gt;next != NULL)
+        p = p-&gt;next;
+    for (; p != NULL; p = p-&gt;prev)
+        printf(&quot;%d &quot;, p-&gt;data);
+    printf(&quot;\n&quot;);
+}
+
+DNode *d_delete_end(DNode *head) {
+    if (head == NULL) return NULL;
+    DNode *q = head;
+    while (q-&gt;next != NULL)
+        q = q-&gt;next;
+    if (q-&gt;prev == NULL) { free(q); return NULL; }
+    q-&gt;prev-&gt;next = NULL;
+    free(q);
+    return head;
+}
+
+DNode *d_delete_before(DNode *head, DNode *P) {
+    if (P == NULL || P-&gt;prev == NULL) return head;
+    DNode *t = P-&gt;prev;
+    if (t-&gt;prev != NULL) {
+        t-&gt;prev-&gt;next = P;
+        P-&gt;prev = t-&gt;prev;
+    } else {
+        head = P;
+        P-&gt;prev = NULL;
+    }
+    free(t);
+    return head;
+}
+
+DNode *d_delete_key(DNode *head, int key) {
+    DNode *q = head;
+    while (q != NULL &amp;&amp; q-&gt;data != key)
+        q = q-&gt;next;
+    if (q == NULL) return head;
+    if (q-&gt;prev != NULL) q-&gt;prev-&gt;next = q-&gt;next; else head = q-&gt;next;
+    if (q-&gt;next != NULL) q-&gt;next-&gt;prev = q-&gt;prev;
+    free(q);
+    return head;
+}
+
+int d_search(DNode *head, int key) {
+    int pos = 1;
+    for (DNode *p = head; p != NULL; p = p-&gt;next, pos++)
+        if (p-&gt;data == key) return pos;
+    return 0;
+}</code></pre></div></details>
+  <div class="note "><p><span class="lbl">Common mistake</span>Updating only the next links and forgetting prev (or the reverse). An insert in the middle changes <strong>four</strong> pointers, and an insert at an end changes fewer. Also check <code>ptr-&gt;next != NULL</code> before writing <code>ptr-&gt;next-&gt;prev</code>.</p></div>
+
+</section>
+
+<section class="topic" id="t-circ">
+  <div class="head"><h2>Circular linked list</h2><label class="rev" for="r-circ"><input class="rev" type="checkbox" id="r-circ" data-sec="t-circ">revised</label></div>
+  <div class="chips"><span class="chip">Define</span><span class="chip">Draw</span><span class="chip">Algorithm</span><span class="chip">Past paper</span><span class="chip">Likely exam</span></div>
+  <div class="note def"><p><span class="lbl">Circular linked list</span>A linked list in which the <strong>last node points back to the first node</strong> instead of NULL, so the nodes form a ring. There is no NULL end, and every node can be reached from every other node. It can be singly or doubly linked. The syllabus asks for the <strong>concept</strong> of the circular singly linked list.</p></div>
+  <figure class="fig"><svg viewBox="0 0 560 170" role="img" aria-labelledby="fclt fcld"><title id="fclt">Circular singly linked list</title><desc id="fcld">four nodes, the last node next pointer goes back to the first node, a last pointer points to the last node</desc><defs><marker id="fclah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="s-head" d="M0 0L10 5L0 10z"/></marker></defs><rect class="s-box" x="80" y="30" width="50" height="36" rx="3"/><rect class="s-box" x="130" y="30" width="30" height="36" rx="3"/><text class="s-t" x="105" y="53" text-anchor="middle">10</text><circle class="s-bus" cx="145" cy="48.0" r="3.5"/><path class="s-line" d="M145 48.0 L200 48" marker-end="url(#fclah)"/><rect class="s-box" x="200" y="30" width="50" height="36" rx="3"/><rect class="s-box" x="250" y="30" width="30" height="36" rx="3"/><text class="s-t" x="225" y="53" text-anchor="middle">20</text><circle class="s-bus" cx="265" cy="48.0" r="3.5"/><path class="s-line" d="M265 48.0 L320 48" marker-end="url(#fclah)"/><rect class="s-box" x="320" y="30" width="50" height="36" rx="3"/><rect class="s-box" x="370" y="30" width="30" height="36" rx="3"/><text class="s-t" x="345" y="53" text-anchor="middle">30</text><circle class="s-bus" cx="385" cy="48.0" r="3.5"/><path class="s-line" d="M385 48.0 L440 48" marker-end="url(#fclah)"/><rect class="s-box2" x="440" y="30" width="50" height="36" rx="3"/><rect class="s-box2" x="490" y="30" width="30" height="36" rx="3"/><text class="s-t" x="465" y="53" text-anchor="middle">40</text><circle class="s-bus" cx="505" cy="48.0" r="3.5"/><path class="s-line" d="M505 48.0 L505 100 L60 100 L60 48.0 L80 48.0" marker-end="url(#fclah)"/><rect class="s-box2" x="450" y="110" width="70" height="28" rx="3"/><text class="s-t" x="485" y="129" text-anchor="middle">last</text><path class="s-line" d="M485 110 L485 70" marker-end="url(#fclah)"/><text class="s-s" x="122" y="22" text-anchor="middle">first (= last→next)</text><text class="s-s" x="100" y="158" text-anchor="start">No NULL anywhere. The last node points back to the first.</text></svg><figcaption>Circular singly linked list with a last pointer. The first node is always last→next.</figcaption></figure>
+  <ul class="t"><li>Keep a pointer to the <strong>last</strong> node (not the first). Then both ends are reachable in O(1): the last node is <code>last</code> and the first is <code>last→next</code>.</li><li><strong>Traversal stops when you come back to the starting node</strong>, not at NULL. Use a do-while loop. A <code>while (ptr != NULL)</code> loop would run forever.</li><li><strong>Uses</strong>: round-robin CPU scheduling, a ring of players in a game, repeating playlists, circular buffers.</li></ul>
+  <h3>Operations (last is the pointer to the last node)</h3>
+  <p><strong>Insert at the front: CInsertFront (last, item)</strong></p>
+  <ol class="t"><li>Create a new node and store item in new→data.</li><li>If last is NULL, set new→next = new and last = new, and stop.</li><li>Set new→next = last→next.</li><li>Set last→next = new.</li></ol>
+  <p><strong>Insert at the end: CInsertEnd (last, item)</strong></p>
+  <ol class="t"><li>Do the steps of "insert at the front".</li><li>Set last = new (the new node becomes the last node).</li></ol>
+  <p><strong>Delete at the front: CDeleteFront (last)</strong></p>
+  <ol class="t"><li>If last is NULL, print "List empty (underflow)" and stop.</li><li>Set temp = last→next (the first node).</li><li>If temp is last (only one node), set last = NULL. Otherwise set last→next = temp→next.</li><li>Free temp.</li></ol>
+  <p><strong>Delete at the end: CDeleteEnd (last)</strong></p>
+  <ol class="t"><li>If last is NULL, print "List empty (underflow)" and stop.</li><li>If last→next is last (only one node), free last, set last = NULL and stop.</li><li>Set ptr = last→next. While ptr→next is not last, set ptr = ptr→next (ptr is the second last node).</li><li>Set ptr→next = last→next.</li><li>Free last and set last = ptr.</li></ol>
+  <p><strong>Traverse: CDisplay (last)</strong></p>
+  <ol class="t"><li>If last is NULL, print "List empty" and stop.</li><li>Set ptr = last→next.</li><li>Repeat: print ptr→data and set ptr = ptr→next, until ptr is again last→next.</li></ol>
+  <h3>Trace (output of the tested C functions)</h3>
+  <div class="wrap"><table class="wide"><thead><tr><th class="c">Operation</th><th class="c">List after the operation</th></tr></thead><tbody><tr><td class="c m">Insert at end 10, 20, 30, then at front 5</td><td class="c m">5 → 10 → 20 → 30 → (back to 5)</td></tr><tr><td class="c m">Delete at the front</td><td class="c m">10 → 20 → 30 → (back to 10)</td></tr><tr><td class="c m">Delete at the end</td><td class="c m">10 → 20 → (back to 10)</td></tr></tbody></table></div>
+  <details class="q"><summary>C function (compiled and tested)</summary><div class="ans"><pre><code>typedef struct node { int data; struct node *next; } Node;
+
+Node *c_insert_front(Node *last, int x) {
+    Node *p = new_node(x);
+    if (last == NULL) { p-&gt;next = p; return p; }
+    p-&gt;next = last-&gt;next;
+    last-&gt;next = p;
+    return last;
+}
+
+Node *c_insert_end(Node *last, int x) {
+    last = c_insert_front(last, x);
+    return last-&gt;next == last ? last : last-&gt;next;
+}
+
+Node *c_delete_front(Node *last) {
+    if (last == NULL) return NULL;
+    Node *t = last-&gt;next;
+    if (t == last) { free(t); return NULL; }
+    last-&gt;next = t-&gt;next;
+    free(t);
+    return last;
+}
+
+Node *c_delete_end(Node *last) {
+    if (last == NULL) return NULL;
+    if (last-&gt;next == last) { free(last); return NULL; }
+    Node *q = last-&gt;next;
+    while (q-&gt;next != last)
+        q = q-&gt;next;
+    q-&gt;next = last-&gt;next;
+    free(last);
+    return q;
+}
+
+void c_display(Node *last) {
+    if (last == NULL) { printf(&quot;empty\n&quot;); return; }
+    Node *p = last-&gt;next;
+    do {
+        printf(&quot;%d -&gt; &quot;, p-&gt;data);
+        p = p-&gt;next;
+    } while (p != last-&gt;next);
+    printf(&quot;(back to %d)\n&quot;, last-&gt;next-&gt;data);
+}</code></pre></div></details>
+  <div class="note "><p><span class="lbl">Note</span>With only a <code>head</code> pointer, inserting at the end needs a walk around the whole ring, O(n). That is why the last pointer is preferred. Deleting the end node is still O(n) in a circular <em>singly</em> list, because the second last node must be found.</p></div>
+
+</section>
+
+<section class="topic" id="t-stk">
+  <div class="head"><h2>Stack using a linked list</h2><label class="rev" for="r-stk"><input class="rev" type="checkbox" id="r-stk" data-sec="t-stk">revised</label></div>
+  <div class="chips"><span class="chip">Define</span><span class="chip">Draw</span><span class="chip">Algorithm</span><span class="chip">Past paper</span></div>
+  <div class="note def"><p><span class="lbl">Stack as a linked list</span>The <strong>top</strong> of the stack is the <strong>head</strong> of the list. <strong>PUSH inserts at the front</strong> and <strong>POP deletes from the front</strong>, so both are O(1). The stack follows LIFO.</p></div>
+  <figure class="fig"><svg viewBox="0 0 560 124" role="img" aria-labelledby="fstt fstd"><title id="fstt">Stack as a linked list</title><desc id="fstd">top points to the newest node, which is the head of the list</desc><defs><marker id="fstah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="s-head" d="M0 0L10 5L0 10z"/></marker></defs><rect class="s-box2" x="20" y="38" width="64" height="30" rx="3"/><text class="s-t" x="52" y="58" text-anchor="middle">top</text><circle class="s-bus" cx="84" cy="53" r="3.5"/><path class="s-line" d="M84 53 L130 53" marker-end="url(#fstah)"/><rect class="s-box2" x="130" y="35" width="50" height="36" rx="3"/><rect class="s-box2" x="180" y="35" width="30" height="36" rx="3"/><text class="s-t" x="155" y="58" text-anchor="middle">30</text><circle class="s-bus" cx="195" cy="53.0" r="3.5"/><path class="s-line" d="M195 53.0 L260 53" marker-end="url(#fstah)"/><rect class="s-box" x="260" y="35" width="50" height="36" rx="3"/><rect class="s-box" x="310" y="35" width="30" height="36" rx="3"/><text class="s-t" x="285" y="58" text-anchor="middle">20</text><circle class="s-bus" cx="325" cy="53.0" r="3.5"/><path class="s-line" d="M325 53.0 L390 53" marker-end="url(#fstah)"/><rect class="s-box" x="390" y="35" width="50" height="36" rx="3"/><rect class="s-box" x="440" y="35" width="30" height="36" rx="3"/><text class="s-t" x="415" y="58" text-anchor="middle">10</text><text class="s-s" x="455" y="58" text-anchor="middle">∅</text><text class="s-s" x="52" y="100" text-anchor="middle">PUSH and POP</text><text class="s-s" x="52" y="114" text-anchor="middle">happen here</text><path class="s-line" d="M52 88 L52 72" marker-end="url(#fstah)"/><text class="s-s" x="170" y="100" text-anchor="start">last pushed, first popped (LIFO)</text></svg><figcaption>Stack using a singly linked list. top points to the newest node.</figcaption></figure>
+  <p><strong>PUSH (top, item)</strong></p>
+  <ol class="t"><li>Create a new node and store item in new→data.</li><li>Set new→next = top.</li><li>Set top = new.</li></ol>
+  <p><strong>POP (top)</strong></p>
+  <ol class="t"><li>If top is NULL, print "Stack underflow" and stop.</li><li>Set temp = top.</li><li>Print temp→data (the popped item).</li><li>Set top = top→next.</li><li>Free temp.</li></ol>
+  <p><strong>PEEK or STATUS (top)</strong></p>
+  <ol class="t"><li>If top is NULL, print "Stack is empty".</li><li>Otherwise print top→data (the top item).</li></ol>
+<p>The stack is empty when <code>top == NULL</code>. <strong>There is no overflow check</strong> as with an array stack: the stack only fails when <code>malloc</code> returns NULL (memory is full). Display walks from top to the end.</p>
+  <div class="wrap"><table class="wide"><thead><tr><th></th><th>Array stack</th><th>Linked list stack</th></tr></thead><tbody><tr><td>Size</td><td>Fixed (MAX)</td><td>Grows as needed</td></tr><tr><td>Overflow</td><td>When top = MAX − 1</td><td>Only when memory runs out</td></tr><tr><td>Extra space</td><td>None</td><td>One pointer per element</td></tr><tr><td>PUSH and POP</td><td>O(1)</td><td>O(1)</td></tr></tbody></table></div>
+  <h3>Trace (output of the tested C functions)</h3>
+  <div class="wrap"><table class="wide"><thead><tr><th class="c">Operation</th><th class="c">Stack (top first)</th></tr></thead><tbody><tr><td class="c m">PUSH 10, 20, 30</td><td class="c m">30, 20, 10</td></tr><tr><td class="c m">PEEK</td><td class="c m">30</td></tr><tr><td class="c m">POP</td><td class="c m">returns 30, stack is 20, 10</td></tr><tr><td class="c m">POP, POP</td><td class="c m">returns 20 then 10, stack empty</td></tr><tr><td class="c m">POP again</td><td class="c m">Stack underflow</td></tr></tbody></table></div>
+  <details class="q"><summary>C function (compiled and tested)</summary><div class="ans"><pre><code>typedef struct node { int data; struct node *next; } Node;
+
+Node *push(Node *top, int x) {
+    Node *p = new_node(x);
+    p-&gt;next = top;
+    return p;
+}
+
+Node *pop(Node *top, int *out) {
+    if (top == NULL) { printf(&quot;Stack underflow\n&quot;); return NULL; }
+    Node *t = top;
+    *out = t-&gt;data;
+    top = top-&gt;next;
+    free(t);
+    return top;
+}
+
+int peek(Node *top) {
+    if (top == NULL) { printf(&quot;Stack is empty\n&quot;); return -1; }
+    return top-&gt;data;
+}</code></pre></div></details>
+
+</section>
+
+<section class="topic" id="t-que">
+  <div class="head"><h2>Queue using a linked list</h2><label class="rev" for="r-que"><input class="rev" type="checkbox" id="r-que" data-sec="t-que">revised</label></div>
+  <div class="chips"><span class="chip">Define</span><span class="chip">Draw</span><span class="chip">Algorithm</span><span class="chip">Past paper</span></div>
+  <div class="note def"><p><span class="lbl">Queue as a linked list</span>Two pointers are kept: <strong>front</strong> (the first node, where DELETE happens) and <strong>rear</strong> (the last node, where INSERT happens). Both operations are O(1). The queue follows FIFO.</p></div>
+  <figure class="fig"><svg viewBox="0 0 600 170" role="img" aria-labelledby="fqt fqd"><title id="fqt">Queue as a linked list</title><desc id="fqd">front points to the oldest node, rear points to the newest node</desc><defs><marker id="fqah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="s-head" d="M0 0L10 5L0 10z"/></marker></defs><rect class="s-box2" x="20" y="38" width="64" height="30" rx="3"/><text class="s-t" x="52" y="58" text-anchor="middle">front</text><circle class="s-bus" cx="84" cy="53" r="3.5"/><path class="s-line" d="M84 53 L130 53" marker-end="url(#fqah)"/><rect class="s-box" x="130" y="35" width="50" height="36" rx="3"/><rect class="s-box" x="180" y="35" width="30" height="36" rx="3"/><text class="s-t" x="155" y="58" text-anchor="middle">10</text><circle class="s-bus" cx="195" cy="53.0" r="3.5"/><path class="s-line" d="M195 53.0 L260 53" marker-end="url(#fqah)"/><rect class="s-box" x="260" y="35" width="50" height="36" rx="3"/><rect class="s-box" x="310" y="35" width="30" height="36" rx="3"/><text class="s-t" x="285" y="58" text-anchor="middle">20</text><circle class="s-bus" cx="325" cy="53.0" r="3.5"/><path class="s-line" d="M325 53.0 L390 53" marker-end="url(#fqah)"/><rect class="s-box" x="390" y="35" width="50" height="36" rx="3"/><rect class="s-box" x="440" y="35" width="30" height="36" rx="3"/><text class="s-t" x="415" y="58" text-anchor="middle">30</text><text class="s-s" x="455" y="58" text-anchor="middle">∅</text><rect class="s-box2" x="390" y="110" width="70" height="28" rx="3"/><text class="s-t" x="425" y="129" text-anchor="middle">rear</text><path class="s-line" d="M425 110 L425 74" marker-end="url(#fqah)"/><text class="s-s" x="52" y="100" text-anchor="middle">DEQUEUE here</text><path class="s-line" d="M52 88 L52 72" marker-end="url(#fqah)"/><text class="s-s" x="480" y="128" text-anchor="start">ENQUEUE here</text><path class="s-line" d="M476 124 L462 124" marker-end="url(#fqah)"/><text class="s-s" x="20" y="160" text-anchor="start">First in, first out (FIFO). front and rear point to the first and last nodes.</text></svg><figcaption>Queue using a singly linked list.</figcaption></figure>
+  <details class="q"><summary>Queue declaration</summary><div class="ans"><pre><code>typedef struct { Node *front, *rear; } Queue;</code></pre></div></details>
+  <p><strong>Insertion: Enqueue (item)</strong></p>
+  <ol class="t"><li>Create a new node, store item in new→data and set new→next = NULL.</li><li>If rear is NULL (queue empty), set front = new and rear = new, and stop.</li><li>Set rear→next = new.</li><li>Set rear = new.</li></ol>
+  <p><strong>Deletion: Dequeue ()</strong></p>
+  <ol class="t"><li>If front is NULL, print "Queue underflow" and stop.</li><li>Set temp = front and read the item from temp→data.</li><li>Set front = front→next.</li><li>If front is now NULL, set rear = NULL.</li><li>Free temp.</li></ol>
+  <p><strong>Display ()</strong></p>
+  <ol class="t"><li>If front is NULL, print "Queue is empty" and stop.</li><li>Set ptr = front.</li><li>While ptr is not NULL, print ptr→data and set ptr = ptr→next.</li></ol>
+  <h3>Trace (output of the tested C functions)</h3>
+  <div class="wrap"><table class="wide"><thead><tr><th class="c">Operation</th><th class="c">Queue (front first)</th><th class="c">front, rear</th></tr></thead><tbody><tr><td class="c m">Enqueue 10, 20, 30</td><td class="c m">10, 20, 30</td><td class="c m">10, 30</td></tr><tr><td class="c m">Dequeue</td><td class="c m">returns 10, queue is 20, 30</td><td class="c m">20, 30</td></tr><tr><td class="c m">Dequeue, Dequeue</td><td class="c m">queue empty</td><td class="c m">NULL, NULL</td></tr></tbody></table></div>
+  <details class="q"><summary>C function (compiled and tested)</summary><div class="ans"><pre><code>typedef struct node { int data; struct node *next; } Node;
+typedef struct { Node *front, *rear; } Queue;
+
+void enqueue(Queue *q, int x) {
+    Node *p = new_node(x);
+    if (q-&gt;rear == NULL) q-&gt;front = q-&gt;rear = p;
+    else { q-&gt;rear-&gt;next = p; q-&gt;rear = p; }
+}
+
+int dequeue(Queue *q, int *out) {
+    if (q-&gt;front == NULL) return 0;
+    Node *t = q-&gt;front;
+    *out = t-&gt;data;
+    q-&gt;front = t-&gt;next;
+    if (q-&gt;front == NULL) q-&gt;rear = NULL;
+    free(t);
+    return 1;
+}</code></pre></div></details>
+  <div class="note "><p><span class="lbl">Common mistake</span>When the <strong>last node is dequeued, set rear = NULL</strong> as well. If you forget, rear still points to a freed node, and the next enqueue writes into freed memory. Also do not use head-only insertion at the end: it is O(n), so keep rear.</p></div>
+
+</section>
+
+<section class="topic" id="t-sheet">
+  <div class="head"><h2>One-page cheat sheet</h2></div>
+  <div class="chips"><span class="chip">Revise the night before</span></div>
+  <div class="cards">
+    <div class="rc"><h4>Basics</h4><ul><li>Node = data + pointer(s). head = first node. Last next = NULL.</li><li>Dynamic size, O(1) insert and delete at a known place, O(n) access.</li><li>malloc (garbage), calloc (zero), realloc, free</li></ul></div>
+    <div class="rc"><h4>Singly list</h4><ul><li>Front: new→next = head; head = new</li><li>After P: new→next = P→next, then P→next = new</li><li>Delete after P: P→next = P→next→next, free</li><li>End insert and end delete are O(n)</li></ul></div>
+    <div class="rc"><h4>Doubly list</h4><ul><li>prev + data + next. Both directions.</li><li>Insert after P: 4 pointer changes (new→next, new→prev, P→next→prev, P→next)</li><li>Delete a given node O(1)</li><li>Guard the NULL ends</li></ul></div>
+    <div class="rc"><h4>Circular list</h4><ul><li>Last node points to first. No NULL.</li><li>Keep last; first = last→next</li><li>Insert at either end O(1)</li><li>Traverse with do-while</li></ul></div>
+    <div class="rc"><h4>Polynomial</h4><ul><li>Node: coef, exp, next. Descending exponents.</li><li>Equal exp: add coefs, skip if 0</li><li>Copy leftovers</li><li>O(m + n)</li></ul></div>
+    <div class="rc"><h4>Stack and queue</h4><ul><li>Stack: push and pop at the head, O(1), underflow if top == NULL</li><li>Queue: enqueue at rear, dequeue at front, O(1)</li><li>Dequeue last node: set rear = NULL</li></ul></div>
+    <div class="rc"><h4>Worked answers</h4><ul><li>(5x³+3x+2) + (4x³+2x²−3x+6) = 9x³ + 2x² + 8</li><li>Insert 25 at pos 3 in 10, 20, 30, 40 gives 10, 20, 25, 30, 40</li><li>DLL: delete before 20 in 5, 7, 10, 15, 20, 30 removes 15</li></ul></div>
+  </div>
+
+</section>
+
+<section class="topic" id="t-qa">
+  <div class="head"><h2>Likely questions with answer outlines</h2></div>
+  <div class="chips"><span class="chip">Revise the night before</span></div>
+  <p>Questions with a month tag appeared in KTU papers. The rest follow the syllabus and typical question patterns.</p>
+  <details class="q"><summary>Summarize three advantages of doubly linked lists over singly linked lists. (3) <span class="chip">Nov 2025</span></summary><div class="ans"><p>Two-way traversal; delete a given node in O(1) without finding the previous node; easy insertion before a node. Cost: an extra pointer per node. See <a href="#t-dll">Doubly linked list</a>.</p></div></details>
+  <details class="q"><summary>Describe the structure of a circular linked list using a diagram. (3) <span class="chip">Nov 2025</span></summary><div class="ans"><p>Last node points back to the first, no NULL, keep a last pointer so first = last→next. Draw four nodes with the return arrow. See <a href="#t-circ">Circular linked list</a>.</p></div></details>
+  <details class="q"><summary>Illustrate the searching operation in a linked list showing node traversal with a neat figure. (3) <span class="chip">May 2026</span></summary><div class="ans"><p>Algorithm Search, then the trace for key 30 in 10, 20, 30, 40 with ptr moving node by node. Best O(1), worst O(n). See <a href="#t-trav">Traversal and search</a>.</p></div></details>
+  <details class="q"><summary>What is a doubly linked list? Draw its structure. Write the algorithm for insertion at the front. (3) <span class="chip">May 2026</span></summary><div class="ans"><p>Definition with prev, data, next. Diagram as in the figure. Steps: new→prev = NULL, new→next = head, if head is not NULL then head→prev = new, head = new. See <a href="#t-dll">Doubly linked list</a>.</p></div></details>
+  <details class="q"><summary>Write functions for a doubly linked list: insert at a specified position, display, delete at the end. (5) <span class="chip">Nov 2025</span></summary><div class="ans"><p>Use DInsertPos (eight steps with the NULL check), DisplayForward and DDeleteEnd (single node case). Include the node structure. C functions are on the page. See <a href="#t-dll">Doubly linked list</a>.</p></div></details>
+  <details class="q"><summary>Write a C program for polynomial addition using a singly linked list. (4) <span class="chip">Nov 2025</span></summary><div class="ans"><p>Node (coef, exp, next), terms in decreasing exponent, merge by comparing exponents, add when equal, skip a zero sum, copy leftovers. Example gives 9x³ + 2x² + 8. See <a href="#t-poly">Polynomial addition</a>.</p></div></details>
+  <details class="q"><summary>Describe functions for queue operations using a singly linked list: insertion, deletion, display. (5) <span class="chip">Nov 2025</span></summary><div class="ans"><p>Enqueue at rear, Dequeue at front with rear = NULL when the queue becomes empty, Display from front. All O(1) except display. See <a href="#t-que">Queue using a linked list</a>.</p></div></details>
+  <details class="q"><summary>Describe the procedure for counting the number of elements in a singly linked list. (4) <span class="chip">Nov 2025</span></summary><div class="ans"><p>Set count = 0 and ptr = head, loop while ptr is not NULL, count + 1, move on, print count. O(n) time, O(1) space, an empty list gives 0. See <a href="#t-trav">Traversal, search and count</a>.</p></div></details>
+  <details class="q"><summary>Define linked list. Explain the advantages of linked list over array. (3) <span class="chip">May 2026</span></summary><div class="ans"><p>Nodes with data and next pointer, head, NULL end. Advantages: dynamic size, no shifting on insert and delete, efficient memory use. Add the comparison table. See <a href="#t-ll">Linked list</a>.</p></div></details>
+  <details class="q"><summary>What is a circular linked list? Explain the concept with a neat diagram. Write algorithms for insertion and deletion in a circular linked list. (6) <span class="chip">May 2026</span></summary><div class="ans"><p>Concept and figure, then CInsertFront, CInsertEnd, CDeleteFront and CDeleteEnd using the last pointer, with the empty and single node cases. See <a href="#t-circ">Circular linked list</a>.</p></div></details>
+  <details class="q"><summary>Explain stack implementation using a linked list with a neat diagram. (4) <span class="chip">May 2026</span></summary><div class="ans"><p>top is the head. PUSH inserts at the front, POP deletes from the front, both O(1). Underflow when top is NULL, no overflow until memory runs out. See <a href="#t-stk">Stack using a linked list</a>.</p></div></details>
+  <details class="q"><summary>Write algorithms for these doubly linked list operations: (a) insert a node after the first node, (b) delete the node before P. (5) <span class="chip">May 2026</span></summary><div class="ans"><p>(a) new→next = head→next, new→prev = head, fix head→next→prev, head→next = new. (b) temp = P→prev; relink temp→prev and P, or make P the head if temp was first; free temp. See <a href="#t-dll">Doubly linked list</a>.</p></div></details>
+  <details class="q"><summary>Write algorithms to insert a node at the beginning, at the end and after a given node in a singly linked list. (7)</summary><div class="ans"><p>Use the three algorithms and the figure. Create the node first, link new to the rest, then change the earlier pointer. See <a href="#t-ins">Insertion</a>.</p></div></details>
+  <details class="q"><summary>Write algorithms to delete the first node, the last node and a node with a given value from a singly linked list. (7)</summary><div class="ans"><p>Use the three algorithms. Keep a temp pointer, handle the empty and one-node cases, free after relinking. See <a href="#t-del">Deletion</a>.</p></div></details>
+  <details class="q"><summary>Differentiate between an array and a linked list. Explain dynamic memory allocation functions. (5)</summary><div class="ans"><p>Use the comparison table. malloc, calloc, realloc and free with one line each and a code snippet with a NULL check. See <a href="#t-ll">Linked list</a> and <a href="#t-dma">Dynamic memory</a>.</p></div></details>
+  <details class="q"><summary>Compare singly, doubly and circular linked lists. (4)</summary><div class="ans"><p>Node fields, last node, direction of traversal, time table (delete a given node, insert at end). See <a href="#t-types">Representation and classification</a>.</p></div></details>
+
+</section>
+
+<footer class="notes-footer" role="contentinfo">
+<div class="notes-footer-inner">
+<div class="notes-footer-nav">
+<a href="/">← All Subjects</a>
+<a href="/notes/ds-module-2/">← Previous: DS Module 2 (Searching, Sorting &amp; Hashing)</a>
+<a href="/notes/ds-module-4/">Next: DS Module 4 (Trees and Graphs) →</a>
+</div>
+<div class="notes-footer-meta">
+<span>PCITT303 DS · Module 3 · KTU 2024 Scheme</span>
+<p class="notes-ref">Built from the Module 3 syllabus line and two KTU question papers (S3 November 2025 and S3 May 2026), with standard data structures references (linked lists, dynamic memory in C, polynomial addition, stack and queue using lists). All C functions were compiled with gcc using address and undefined behaviour checks. The singly and doubly linked list functions were also compared with an array model on 120,000 random operations. Traces and the polynomial example were produced by running the code. Addresses and values in the figures are illustrative.</p>
+</div>
+</div>
+</footer>
