@@ -2870,6 +2870,97 @@ details.q .ans p {
 }
 
 /* --------------------------------------------------------------------------
+   LEGAL PAGES (/privacy/, /terms/)
+   -------------------------------------------------------------------------- */
+.legal-page {
+  max-width: 72ch;
+}
+
+.legal-header {
+  margin: 18px 0 36px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.legal-eyebrow {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  margin-bottom: 10px;
+}
+
+.legal-title {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4vw, 36px);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: var(--fg);
+  margin: 0 0 12px 0;
+}
+
+.legal-lead {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--fg-secondary);
+  margin: 0;
+}
+
+.legal-section {
+  margin-bottom: 30px;
+  scroll-margin-top: 84px;
+}
+
+.legal-section h2 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--fg);
+  margin: 0 0 10px 0;
+}
+
+.legal-section p,
+.legal-section li {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--fg-secondary);
+}
+
+.legal-section p {
+  margin: 0 0 12px 0;
+}
+
+.legal-section ul {
+  margin: 8px 0 14px 0;
+  padding-left: 20px;
+}
+
+.legal-section li {
+  margin-bottom: 6px;
+}
+
+.legal-section a {
+  color: var(--fg);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.legal-section code {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  padding: 2px 5px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xs);
+  color: var(--fg);
+}
+
+/* --------------------------------------------------------------------------
    ACCESSIBILITY: PREFERS REDUCED MOTION
    Respect user accessibility preference by disabling transform scaling
    and instant-finishing animations, while preserving gentle color states.

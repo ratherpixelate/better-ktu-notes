@@ -6,10 +6,6 @@ import { useTheme } from '@/hooks/useTheme';
 export function Footer() {
   const { toggleTheme } = useTheme();
 
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
   const openSearch = () => {
     window.dispatchEvent(
       new KeyboardEvent('keydown', { key: 'k', ctrlKey: true, bubbles: true })
@@ -26,45 +22,45 @@ export function Footer() {
             <span className="footer-brand-name">BetterKTUNotes</span>
           </div>
           <p className="footer-tagline">
-            Syllabus-aligned revision notes, derivations, and university PYQ patterns. Filtered to cut textbook fluff for KTU 2024 Scheme Semester 3.
+            Syllabus-aligned revision notes, derivations, and university PYQ patterns for KTU 2024 Scheme Semester 3.
           </p>
           <div className="footer-meta-tags">
             <span className="footer-pill">KTU 2024 Scheme</span>
-            <span className="footer-pill">Semester 3 IT &amp; CSE</span>
-            <span className="footer-pill">Client-Side Storage</span>
+            <span className="footer-pill">S3 IT &amp; CSE</span>
+            <span className="footer-pill">Zero Tracking</span>
           </div>
         </div>
 
-        {/* Modules Navigation Column */}
+        {/* Subjects Navigation Column */}
         <div className="footer-col">
-          <h4 className="footer-heading">Available Notes</h4>
+          <h4 className="footer-heading">Subjects</h4>
           <ul className="footer-nav-list">
-            <li><Link href="/notes/coa-module-1/">COA Module 1 · Basic Structure &amp; RISC</Link></li>
-            <li><Link href="/notes/coa-module-2/">COA Module 2 · Pipelining &amp; Hazards</Link></li>
-            <li><Link href="/notes/coa-module-3/">COA Module 3 · Memory Organization</Link></li>
-            <li><Link href="/notes/coa-module-4/">COA Module 4 · Multicore &amp; Parallel</Link></li>
-            <li><Link href="/notes/ds-module-1/">DS Module 1 · Stacks &amp; Matrices</Link></li>
-            <li><Link href="/notes/dbms-module-1/">DBMS Module 1 · ERD &amp; SQL DDL</Link></li>
-            <li><Link href="/notes/dbms-module-2/">DBMS Module 2 · Normalization &amp; SQL</Link></li>
-            <li><Link href="/notes/dbms-module-3/">DBMS Module 3 · Transactions &amp; Concurrency</Link></li>
-            <li><Link href="/notes/dbms-module-4/">DBMS Module 4 · Testing &amp; Python</Link></li>
+            <li>
+              <Link href="/#pcitt302">
+                <span className="footer-code">PCITT302</span>Computer Organisation
+              </Link>
+            </li>
+            <li>
+              <Link href="/#pcitt303">
+                <span className="footer-code">PCITT303</span>Data Structures
+              </Link>
+            </li>
+            <li>
+              <Link href="/#pbitt304">
+                <span className="footer-code">PBITT304</span>Database Management
+              </Link>
+            </li>
+            <li>
+              <Link href="/#gaest305">
+                <span className="footer-code">GAEST305</span>Digital Electronics
+              </Link>
+            </li>
           </ul>
         </div>
 
-        {/* Syllabus & Curriculum Column */}
+        {/* Resources & Utilities Column */}
         <div className="footer-col">
-          <h4 className="footer-heading">Curriculum Courses</h4>
-          <ul className="footer-nav-list">
-            <li><span className="footer-nav-static"><span className="footer-code">PCITT302</span> Computer Organisation</span></li>
-            <li><span className="footer-nav-static"><span className="footer-code">PCITT303</span> Data Structures</span></li>
-            <li><span className="footer-nav-static"><span className="footer-code">PBITT304</span> Database Management</span></li>
-            <li><span className="footer-nav-static">4 Modules per Subject</span></li>
-          </ul>
-        </div>
-
-        {/* Utilities & Shortcuts Column */}
-        <div className="footer-col">
-          <h4 className="footer-heading">Quick Actions</h4>
+          <h4 className="footer-heading">Resources</h4>
           <ul className="footer-nav-list">
             <li>
               <button className="footer-action-btn" onClick={openSearch} aria-label="Search all notes">
@@ -84,13 +80,34 @@ export function Footer() {
               </button>
             </li>
             <li>
-              <button className="footer-action-btn" onClick={scrollToTop} aria-label="Scroll back to top">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M18 15l-6-6-6 6"/>
-                </svg>
-                <span>Back to Top</span>
-              </button>
+              <a
+                href="https://github.com/ratherpixelate/better-ktu-notes"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub Repository
+              </a>
             </li>
+            <li>
+              <a
+                href="https://github.com/ratherpixelate/better-ktu-notes/issues"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Report an Error
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        {/* Legal Column */}
+        <div className="footer-col">
+          <h4 className="footer-heading">Legal</h4>
+          <ul className="footer-nav-list">
+            <li><Link href="/privacy/">Privacy Policy</Link></li>
+            <li><Link href="/terms/">Terms of Use</Link></li>
+            <li><Link href="/terms/#copyright">Copyright &amp; License</Link></li>
+            <li><Link href="/terms/#disclaimer">Academic Disclaimer</Link></li>
           </ul>
         </div>
       </div>
@@ -99,10 +116,10 @@ export function Footer() {
       <div className="footer-colophon">
         <div className="colophon-inner">
           <p className="colophon-legal">
-            Unofficial student-curated academic study resource. Syllabus items and PYQ classifications reference APJ Abdul Kalam Technological University curriculum documents.
+            Unofficial student-curated study resource. Not affiliated with APJ Abdul Kalam Technological University (KTU).
           </p>
           <p className="colophon-copy">
-            © 2026 BetterKTUNotes · All Rights Reserved · Personal Study Only
+            © 2026 BetterKTUNotes · All Rights Reserved
           </p>
         </div>
       </div>
