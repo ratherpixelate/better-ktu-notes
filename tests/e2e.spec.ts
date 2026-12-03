@@ -146,6 +146,16 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page.locator('.search-modal-backdrop')).not.toBeVisible();
     await expect(page).toHaveURL(/#t-sparse/);
     await expect(page.locator('#t-sparse')).toBeVisible();
+
+    // Test full-text body search with highlighted snippet preview
+    await page.keyboard.press('Control+k');
+    await expect(page.locator('.search-modal-backdrop')).toBeVisible();
+    await page.locator('.search-input').fill('common-cathode');
+    const bodyMatchResult = page.locator('.search-result-item').first();
+    await expect(bodyMatchResult).toContainText('Seven-segment display decoder');
+    await expect(bodyMatchResult.locator('.result-snippet')).toContainText('common-cathode');
+    await bodyMatchResult.click();
+    await expect(page).toHaveURL(/notes\/deld-module-3\//);
   });
 
   test('4. DS Module 1 Notes & SVG Graph Integrity', async ({ page }) => {
