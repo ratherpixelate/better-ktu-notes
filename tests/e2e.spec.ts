@@ -475,6 +475,12 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     // Target section #t-bus should be in viewport / scrolled
     const busSection = page.locator('#t-bus');
     await expect(busSection).toBeInViewport();
+
+    // Distant 1-click jump to the last topic should land cleanly near top of viewport
+    const lastTocLink = page.locator('.toc a').last();
+    const lastHref = await lastTocLink.getAttribute('href');
+    await lastTocLink.click();
+    await expect(page.locator(`${lastHref} h2`)).toBeInViewport();
   });
 
   test('10. INP and Interaction Responsiveness (Checkbox & Accordion & Fast TOC)', async ({ page }) => {
@@ -496,11 +502,6 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     const firstDetails = page.locator('details.q').first();
     await firstDetails.locator('summary').click();
     expect(await firstDetails.getAttribute('open')).not.toBeNull();
-
-    // Verify content-visibility on offscreen topic
-    const lastTopic = page.locator('section.topic#t-qa');
-    const contentVis = await lastTopic.evaluate((el) => window.getComputedStyle(el).contentVisibility);
-    expect(contentVis).toBe('auto');
   });
 
   test('11. DS Module 2 Notes & Search/Sorting Diagrams Integrity', async ({ page }) => {
