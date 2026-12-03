@@ -1058,5 +1058,112 @@
       "title": "Likely questions",
       "group": "Revise"
     }
+  ],
+  "deld-m4": [
+    {
+      "id": "t-seq",
+      "title": "Sequential logic, latch and flip-flop",
+      "group": "Latches and flip-flops"
+    },
+    {
+      "id": "t-sr",
+      "title": "SR latch",
+      "group": "Latches and flip-flops"
+    },
+    {
+      "id": "t-srE",
+      "title": "SR latch with enable",
+      "group": "Latches and flip-flops"
+    },
+    {
+      "id": "t-jk",
+      "title": "JK flip-flop",
+      "group": "Latches and flip-flops"
+    },
+    {
+      "id": "t-d",
+      "title": "D flip-flop",
+      "group": "Latches and flip-flops"
+    },
+    {
+      "id": "t-en",
+      "title": "Register enabled flip-flop",
+      "group": "Latches and flip-flops"
+    },
+    {
+      "id": "t-rst",
+      "title": "Resettable flip-flop",
+      "group": "Latches and flip-flops"
+    },
+    {
+      "id": "t-time",
+      "title": "Sequential timing considerations",
+      "group": "Timing and common circuits"
+    },
+    {
+      "id": "t-div",
+      "title": "Toggle flop clock divider",
+      "group": "Timing and common circuits"
+    },
+    {
+      "id": "t-rip",
+      "title": "Asynchronous ripple counter",
+      "group": "Timing and common circuits"
+    },
+    {
+      "id": "t-sh",
+      "title": "Shift registers",
+      "group": "Timing and common circuits"
+    },
+    {
+      "id": "t-fsm",
+      "title": "FSM, Moore and Mealy",
+      "group": "Finite state machines"
+    },
+    {
+      "id": "t-des",
+      "title": "FSM design and logic synthesis",
+      "group": "Finite state machines"
+    },
+    {
+      "id": "t-cnt",
+      "title": "Synchronous counters",
+      "group": "Finite state machines"
+    },
+    {
+      "id": "t-proc",
+      "title": "Procedural assignment",
+      "group": "Verilog (Part 2)"
+    },
+    {
+      "id": "t-cond",
+      "title": "Conditional constructs",
+      "group": "Verilog (Part 2)"
+    },
+    {
+      "id": "t-tb",
+      "title": "Test benches",
+      "group": "Verilog (Part 2)"
+    },
+    {
+      "id": "t-vdff",
+      "title": "Modeling a D flip-flop",
+      "group": "Verilog (Part 2)"
+    },
+    {
+      "id": "t-vfsm",
+      "title": "Modeling an FSM",
+      "group": "Verilog (Part 2)"
+    },
+    {
+      "id": "t-sheet",
+      "title": "One-page cheat sheet",
+      "group": "Revise"
+    },
+    {
+      "id": "t-qa",
+      "title": "Likely questions",
+      "group": "Revise"
+    }
   ]
 }

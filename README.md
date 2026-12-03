@@ -13,8 +13,8 @@ Exam-focused study notes for the **KTU 2024 Scheme, Semester 3**. Every page is 
 | Computer Organisation & Architecture | PCITT302 | 4 / 4 | 48 |
 | Data Structures | PCITT303 | 4 / 4 | 56 |
 | Database Management Systems | PBITT304 | 4 / 4 | 41 |
-| Digital Electronics & Logic Design | GAEST305 | 3 / 4 | 32 |
-| **Total** | | **15 / 16** | **177** |
+| Digital Electronics & Logic Design | GAEST305 | 4 / 4 | 53 |
+| **Total** | | **16 / 16** | **198** |
 
 Each module page includes:
 

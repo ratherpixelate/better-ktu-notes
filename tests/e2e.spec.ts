@@ -40,9 +40,9 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page.locator('#pbitt304')).toBeVisible();
     await expect(page.locator('#gaest305')).toBeVisible();
 
-    // Check 15 Active Modules (DELD M1..M3, COA M1..M4, DS M1..M4, DBMS M1..M4)
+    // Check 16 Active Modules (DELD M1..M4, COA M1..M4, DS M1..M4, DBMS M1..M4)
     const activeCards = page.locator('.module-card:not(.locked)');
-    await expect(activeCards).toHaveCount(15);
+    await expect(activeCards).toHaveCount(16);
 
     // Verify first Active Module Card (DELD M1) shows "0/11 completed" and NO green status dot
     const firstActiveCard = activeCards.first();
@@ -331,6 +331,14 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page).toHaveTitle(/DELD Module 3/);
     await expect(page.locator('.toc')).toBeVisible();
     await expect(page.locator('.toc a')).toHaveCount(13);
+    await expect(page.locator('.fig svg').first()).toBeVisible();
+
+    // DELD Module 4
+    await page.locator('.notes-footer-nav a:has-text("Next: DELD Module 4")').click();
+    await expect(page).toHaveURL(/notes\/deld-module-4\//);
+    await expect(page).toHaveTitle(/DELD Module 4/);
+    await expect(page.locator('.toc')).toBeVisible();
+    await expect(page.locator('.toc a')).toHaveCount(21);
     await expect(page.locator('.fig svg').first()).toBeVisible();
 
     // Click All Modules back link

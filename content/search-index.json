@@ -498,6 +498,286 @@
     "body": "The likely questions below follow the syllabus and typical KTU question patterns. Answer outlines show the points to cover, with a link back to the full section. What is a decoder? Design a 3 to 8 decoder. What is a one-hot decoder? (7) Definition, 3 to 8 truth table, D i as minterms, gate figure, one-hot meaning and uses. See Decoders . Implement a full adder using a 3 to 8 decoder and OR gates. (5) S = Σm(1,2,4,7), Cout = Σm(3,5,6,7), OR the matching outputs. See Decoders . Design a BCD to seven-segment decoder. (7) Segment figure, truth table 0 to 9, don't cares 10 to 15, K-map equations for S0 to S6. See Seven-segment decoder . Design a 4 to 2 encoder. What is a priority encoder? Design a 4 to 2 priority encoder. (7) Truth tables, A = D2 + D3, B = D1 + D3, priority table with V, B = D3 + D2'D1. See Encoders . Explain a 4:1 multiplexer with a truth table and circuit. (5) Table, expression, select lines, figure. See Multiplexers . Implement F(A,B,C) = Σm(1,2,6,7) using a 4:1 multiplexer. (7) A and B as selects, inputs C, C', 0, 1. See Multiplexers . Build an 8:1 multiplexer using 4:1 and 2:1 multiplexers. (3) Two 4:1 MUXes sharing S1 S0 and one 2:1 MUX on S2. See Multiplexers . Explain a 1:4 demultiplexer. How is it related to a decoder? (5) Table, Y equations, D as enable of a 2 to 4 decoder. See Demultiplexers . Design a half adder and a full adder. Build a full adder from two half adders. (7) Truth tables, XOR equations, figure, Cout = C1 + C2. See Adders . Design a half subtractor and a full subtractor. (7) Tables, D = A ⊕ B, Bout = A'B, full subtractor equations and two-HS construction. See Subtractors . Design a 2-bit magnitude comparator. (7) Three outputs, x = XNOR, equations, example 10 vs 01. See Comparators . Explain structural modelling and module instantiation. Write Verilog for a full adder using two half adders. (7) Instance syntax, wires, half adder module, full adder with HA1, HA2 and an OR primitive. See Hierarchy . What are gate-level primitives? Write a gate-level 2:1 multiplexer. (5) List of primitives, output first, not/and/and/or mux. See Gate-level primitives . What is a user defined primitive? Write a UDP for XOR. Differentiate combinational and sequential UDP. (7) Definition, table syntax, XOR UDP, extra state column for sequential. See UDPs . How are delays added to primitives? What are rise and fall delays? (3) and #(2,5) g (y,a,b), meaning of rise and fall, simulation only. See Delay on primitives ."
   },
   {
+    "id": "t-seq",
+    "title": "Sequential logic, latch and flip-flop",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-seq",
+    "chips": [
+      "Define",
+      "Differentiate",
+      "Likely exam"
+    ],
+    "subheadings": "Latch and flip-flop",
+    "body": "Sequential circuit A digital circuit whose output depends on the present inputs and on the past history of inputs (its stored state). It has memory . A combinational circuit has no memory: its output depends only on the present inputs. Combinational Sequential Output depends on Present inputs only Present inputs and present state Memory None Yes (latches, flip-flops) Feedback No Yes Clock Not needed Usually (synchronous) or none (asynchronous) Examples Adder, mux, decoder Counter, register, FSM Latch and flip-flop Latch Flip-flop Triggering Level sensitive . Output follows the input for as long as the enable is active (transparent). Edge triggered . Output changes only at the clock edge (rising or falling). Needs a clock Enable or control signal Clock Built from Cross-coupled NOR or NAND gates Two latches (master and slave), or edge-detecting logic Use Simple temporary storage Registers, counters, FSMs Both store one bit and have two complementary outputs, Q and Q'. A flip-flop is also called a bistable multivibrator because it has two stable states, logic 1 (set) and logic 0 (reset). In a synchronous sequential circuit all state changes happen on the clock edge. In an asynchronous one they do not."
+  },
+  {
+    "id": "t-sr",
+    "title": "SR latch",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-sr",
+    "chips": [
+      "Define",
+      "Draw",
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "How it works (NOR latch) · Trace (simulated) · NAND version",
+    "body": "SR latch The simplest memory element. Two cross-coupled NOR gates (or NAND gates) with inputs S (set) and R (reset) and complementary outputs Q and Q' . It holds its value when both inputs are inactive. SR latch with NOR gates. The output of each gate feeds the input of the other. S R Q (next) Q' (next) Action 0 0 Q (no change) Q' (no change) Hold (memory) 0 1 0 1 Reset 1 0 1 0 Set 1 1 0 0 Forbidden (invalid) Characteristic equation (S·R = 0 must hold): Q(next) = S + R'·Q How it works (NOR latch) S = 1, R = 0: the lower gate gets S = 1 so Q' = 0. The upper gate then has R = 0 and Q' = 0, so Q = 1. Set. S = 0, R = 1: the upper gate gets R = 1 so Q = 0. The lower gate has S = 0 and Q = 0, so Q' = 1. Reset. S = 0, R = 0: each gate acts as an inverter of the other gate's output, so the loop keeps the old state. Memory. This is why removing S or R after a set or reset leaves the output unchanged. S = 1, R = 1: both gates are forced to 0, so Q = Q' = 0. This breaks the rule that Q and Q' are complements, and if S and R return to 0 together the final state is unpredictable. Trace (simulated) S R Q Q' Result 0 1 0 1 reset 0 0 0 1 hold 1 0 1 0 set 0 0 1 0 hold 0 1 0 1 reset 0 0 0 1 hold 1 1 0 0 forbidden NAND version With two cross-coupled NAND gates the inputs are active low : S' = 0 sets the latch, R' = 0 resets it, S' = R' = 1 holds, and S' = R' = 0 is forbidden (both outputs become 1 ). S' R' Q Q' Action 1 1 no change no change Hold 0 1 1 0 Set 1 0 0 1 Reset 0 0 1 1 Forbidden Common mistake The forbidden row depends on the gate type. A NOR latch gives Q = Q' = 0 , a NAND latch gives Q = Q' = 1 . Write the gate type next to your truth table."
+  },
+  {
+    "id": "t-srE",
+    "title": "SR latch with enable",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-srE",
+    "chips": [
+      "Define",
+      "Draw",
+      "Differentiate",
+      "Likely exam"
+    ],
+    "subheadings": "SR latch against SR latch with enable (Q1 of the question bank)",
+    "body": "SR latch with enable (gated SR latch) An SR latch with an extra enable (E, or clock) input. The inputs S and R reach the latch only while E = 1 . While E = 0 the latch holds its state and S and R are ignored. Gated SR latch. Two AND gates controlled by E sit in front of the NOR latch. E S R Q (next) Action 0 X X Q Hold (inputs ignored) 1 0 0 Q Hold 1 0 1 0 Reset 1 1 0 1 Set 1 1 1 invalid Forbidden SR latch against SR latch with enable (Q1 of the question bank) SR latch SR latch with enable Inputs S, R S, R and E When does it respond? Always , as soon as S or R changes Only while E = 1 Control over timing None Yes, E decides when a change is allowed Gates 2 NOR (or NAND) 2 NOR plus 2 AND (or 4 NAND) Forbidden input S = R = 1 E = 1 with S = R = 1 Note It is still a latch : while E = 1 the output follows S and R, so any glitch on S or R during that time passes through. If S = R = 1 while E = 1 the outputs are both 0 for the NOR version and both 1 for the NAND version, and both are invalid. Link to the D latch Connect S = D and R = D' (one inverter). The forbidden case can never occur, and Q follows D while E = 1 and holds when E = 0. That is the D latch , the building block of the D flip-flop."
+  },
+  {
+    "id": "t-jk",
+    "title": "JK flip-flop",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-jk",
+    "chips": [
+      "Define",
+      "Draw",
+      "Differentiate",
+      "Numerical",
+      "Likely exam"
+    ],
+    "subheadings": "Race-around and the fix · Toggle flip-flop from a JK (Q6 of the question bank)",
+    "body": "JK flip-flop A clocked flip-flop with two inputs, J (set) and K (reset) . It works like an SR flip-flop, but the case J = K = 1, which is forbidden in the SR latch, is used to toggle the output. JK built from an SR latch. The outputs Q and Q' are fed back to the input gates, so J = K = 1 can never set and reset together. J K Q (next) Mode 0 0 Q No change 0 1 0 Reset 1 0 1 Set 1 1 Q' Toggle Characteristic equation: Q(next) = J·Q' + K'·Q Excitation table (what J and K must be to get a wanted change; X = don't care): Q Q(next) J K 0 0 0 X 0 1 1 X 1 0 X 1 1 1 X 0 Reasoning: to stay at 0, J = 0 and K can be anything. To go 0 to 1, J = 1 and K can be anything (set, or toggle). The same logic gives the other two rows. Race-around and the fix If a level-triggered JK has J = K = 1 and the clock stays high for longer than the propagation delay, the output toggles again and again during one pulse. This is the race-around condition . Cures: a master-slave structure, or an edge-triggered flip-flop (the output can change only at the edge). Practical JK flip-flops are edge-triggered. Toggle flip-flop from a JK (Q6 of the question bank) Tie J and K together and call the input T . Then Q(next) = T·Q' + T'·Q = T ⊕ Q . T (J = K) Q (next) Action 0 Q Hold 1 Q' Toggle on every clock edge With T = 1 permanently, Q changes on every active edge, so its frequency is half the clock frequency (see the clock divider). JK flip-flop D flip-flop Inputs J, K, clock D, clock Next state J·Q' + K'·Q D Modes Hold, set, reset, toggle Set or reset only (copy D) Toggle Yes Only with feedback D = Q' Forbidden input None None Note J and K are only the names of the two inputs. The name is credited to the engineer Eldred Nelson (Wikipedia, Flip-flop (electronics) ). A popular claim that the letters honour Jack Kilby is not supported there, so do not write it as a fact in an exam. Common mistake Race-around belongs to the level-triggered JK with J = K = 1. The SR latch has an invalid input at S = R = 1, which is a different problem. The D flip-flop avoids both because it has no input combination that can misbehave."
+  },
+  {
+    "id": "t-d",
+    "title": "D flip-flop",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-d",
+    "chips": [
+      "Define",
+      "Draw",
+      "Differentiate",
+      "Likely exam"
+    ],
+    "subheadings": "D latch against D flip-flop",
+    "body": "D flip-flop (data or delay flip-flop) A flip-flop with one data input D and a clock. At the active clock edge it copies D to Q and holds that value until the next edge. Between edges, changes on D are ignored. Master-slave D flip-flop made of two D latches. The master is open while CLK = 0, the slave while CLK = 1, so Q changes only at the rising edge. CLK D Q (next) ↑ 0 0 ↑ 1 1 not ↑ X Q (no change) Characteristic equation: Q(next) = D Excitation: to make the next state Q(next), apply D = Q(next). This is why D is the easiest flip-flop to design with. It is made from an SR flip-flop with S = D and R = D', so S = R = 1 can never occur. Rising-edge triggered flip-flops use a triangle on the clock pin. A bubble plus triangle means falling-edge triggered. Advantages: very simple to design, few components, fast. It is the standard flip-flop for registers, counters and FSMs. D latch against D flip-flop D latch D flip-flop Samples D Continuously while EN = 1 Only at the clock edge Output change Any time during EN = 1 Only just after the edge Made from One gated SR latch plus an inverter Two D latches (master and slave)"
+  },
+  {
+    "id": "t-en",
+    "title": "Register enabled flip-flop",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-en",
+    "chips": [
+      "Define",
+      "Draw",
+      "Likely exam"
+    ],
+    "subheadings": "Verilog (Q3 of the question bank)",
+    "body": "Enabled flip-flop A flip-flop with an extra enable (EN) input. The clock keeps running, but the flip-flop loads new data only when EN = 1. When EN = 0 it keeps its old value , whatever D is. D flip-flop with a 2:1 multiplexer. EN = 1 passes D. EN = 0 feeds Q back to the input, so the flip-flop reloads its own value. EN CLK D Q (next) 0 ↑ X Q (holds) 1 ↑ 0 0 1 ↑ 1 1 Why not switch the clock off instead? A gated clock can glitch and arrives later than the other clocks (skew). An enable on the data path keeps one clean clock for the whole design. Verilog (Q3 of the question bank) module enreg (input clk, rst, en, input [3:0] d, output reg [3:0] q); always @(posedge clk or posedge rst) if (rst) q <= 4&#x27;b0000; else if (en) q <= d; // no else: q keeps its value when en = 0 endmodule Uses: registers that load only on a control signal, shift registers that shift only when enabled, selective writing of memory cells, and timing control."
+  },
+  {
+    "id": "t-rst",
+    "title": "Resettable flip-flop",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-rst",
+    "chips": [
+      "Define",
+      "Differentiate",
+      "Draw",
+      "Likely exam"
+    ],
+    "subheadings": "Difference shown by simulation",
+    "body": "Resettable flip-flop A flip-flop with a reset input that forces Q to a known value (usually 0), so a circuit can be started in a defined state. Reset can be asynchronous or synchronous . Asynchronous reset acts on the flip-flop directly. Synchronous reset is ordinary logic on D. Asynchronous reset Synchronous reset Effect Q = 0 immediately , independent of the clock Q = 0 at the next active clock edge Hardware Special reset pin on the flip-flop AND gate on the D input, plain D flip-flop Verilog sensitivity list posedge clk or posedge reset posedge clk Reset pulse between edges Seen Missed Risk Releasing reset close to a clock edge can cause metastability Needs a running clock RESET CLK D Q (next) Type 1 X X 0 asynchronous 0 ↑ 0 0 normal D operation 0 ↑ 1 1 normal D operation For the synchronous type the table is: RESET = 1 and clock edge gives Q = 0, RESET = 0 and clock edge gives Q = D. An active-low reset ( nreset ) is used with negedge nreset . Difference shown by simulation A reset pulse that starts and ends between two clock edges (here at t = 42 to 44 with the next edge at 45): Time RESET Async Q Sync Q 40 0 1 1 42 1 0 1 44 0 0 1 45 (edge) 0 1 1 The asynchronous flip-flop dropped to 0 at once. The synchronous one never saw the pulse. The Verilog for both is in the D flip-flop section below."
+  },
+  {
+    "id": "t-time",
+    "title": "Sequential logic timing considerations",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-time",
+    "chips": [
+      "Define",
+      "Numerical",
+      "Draw",
+      "Likely exam"
+    ],
+    "subheadings": "Maximum clock frequency",
+    "body": "D must be stable for t_su before and t_h after the active clock edge. Q changes t_cq after the edge. Term Meaning Clock A periodic signal that synchronises all flip-flops. Period T, frequency f = 1/T. Setup time t su Minimum time before the clock edge that D must already be stable. Hold time t h Minimum time after the clock edge that D must stay stable. Clock-to-Q delay t cq Time from the clock edge until Q shows the new value. Propagation delay t pd Time for a change to travel through a gate or a block of combinational logic. Clock skew Difference in the arrival time of the same clock edge at different flip-flops. Jitter Edge-to-edge variation in the clock period. Metastability If D changes inside the setup and hold window, Q may sit between 0 and 1 for a while and settle randomly. Race condition The result depends on which of two signals arrives first. Setup or hold violations create it. Timing diagram A plot of signals against time, aligned to the clock. Maximum clock frequency Between two flip-flops the data launched at one edge must pass through the logic and be ready before the next edge (setup). Setup: T ≥ t_cq + t_pd(max logic) + t_su + t_skew f_max = 1 / T_min Hold: t_cq + t_pd(min logic) ≥ t_h + t_skew Numerical (illustrative values) t cq = 0.4 ns, t pd = 1.2 ns, t su = 0.3 ns, skew = 0.1 ns. T min = 0.4 + 1.2 + 0.3 + 0.1 = 2.0 ns , so f max = 1 / 2.0 ns = 500 MHz . Hold check with t h = 0.2 ns and a minimum logic delay of 0.1 ns: 0.4 + 0.1 = 0.5 ≥ 0.2 + 0.1 = 0.3, so hold is met. A setup violation is fixed by a slower clock or faster logic. A hold violation is not fixed by slowing the clock, because it does not involve the period. It needs more delay on the data path. Why timing matters in an FSM: a violated setup or hold time can cause a wrong state transition, a wrong output or a glitch, so the next state is unpredictable. An asynchronous input (a push button, say) is passed through two flip-flops in series (a synchroniser) so that metastability has a full clock period to settle."
+  },
+  {
+    "id": "t-div",
+    "title": "Toggle flop clock divider",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-div",
+    "chips": [
+      "Define",
+      "Draw",
+      "Numerical",
+      "Likely exam"
+    ],
+    "subheadings": "",
+    "body": "Toggle flip-flop clock divider A flip-flop that toggles on every active clock edge . Its output has half the frequency of the clock, so it divides the clock by 2. Cascading n stages divides by 2 n . D flip-flop with Q' fed back to D (a T flip-flop with T = 1). Q has half the clock frequency, Q2 a quarter. A T flip-flop toggles when T = 1 and holds when T = 0. A D flip-flop with D = Q' or a JK flip-flop with J = K = 1 does the same. One full output cycle takes two clock cycles, so f out = f clk / 2 . The duty cycle of the output is 50% even if the clock duty cycle is not. Clocking the second stage from the first stage output gives f/4, a third stage gives f/8. Example: an 8 MHz clock through three stages gives 8 / 2 3 = 1 MHz . always @(posedge clk or posedge rst) if (rst) q <= 1&#x27;b0; else q <= ~q; // toggle every rising edge: f_q = f_clk / 2"
+  },
+  {
+    "id": "t-rip",
+    "title": "Asynchronous (ripple) counter",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-rip",
+    "chips": [
+      "Define",
+      "Draw",
+      "Differentiate",
+      "Likely exam"
+    ],
+    "subheadings": "Asynchronous against synchronous counter (Q7 of the question bank)",
+    "body": "Asynchronous (ripple) counter A counter in which only the first flip-flop gets the external clock. The clock input of every other flip-flop is driven by the output of the previous one , so the flip-flops change one after another (the change ripples through). 3-bit ripple counter of toggle flip-flops (falling-edge triggered) with the timing diagram. Q0 changes at every clock pulse, Q1 at every second Q0 pulse, and so on. Clock pulse Q2 Q1 Q0 Value 0 000 0 1 001 1 2 010 2 3 011 3 4 100 4 5 101 5 6 110 6 7 111 7 8 000 0 After pulse 8 the counter returns to 000. A counter of n flip-flops has 2 n states (modulo-2 n ) and counts from 0 to 2 n − 1. The four-flip-flop version is modulo-16. Up or down: a ripple counter counts up when each stage is clocked by the falling edge of Q of the previous stage (or the rising edge of Q'). Clocking from Q' with falling-edge flip-flops counts down : 000, 111, 110, 101, ... Modulus less than 2 n : decode the wanted count with a gate and use it to clear all flip-flops. For modulo 6, decode 110 (Q2·Q1) and clear, so the states are 0 to 5. The unwanted state 110 exists only for a moment. Why errors occur at high speed: each stage adds its propagation delay, so the last bit changes after n × t pd . Intermediate wrong counts appear during that time. The clock period must be longer than the total ripple delay. Example: 4 flip-flops with t pd = 10 ns each need more than 40 ns per clock, so f max < 25 MHz . Asynchronous against synchronous counter (Q7 of the question bank) Asynchronous (ripple) Synchronous Clock Only the first flip-flop gets the clock All flip-flops get the same clock State changes One after another (ripple) All together Speed Slow, delay adds up (n × t pd ) Fast, delay is one flip-flop plus the gate Hardware Simple, fewer gates Extra gates for the T or J K inputs Glitches in decoded outputs Yes Much fewer Also called Serial counter Parallel counter"
+  },
+  {
+    "id": "t-sh",
+    "title": "Shift registers",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-sh",
+    "chips": [
+      "Define",
+      "Draw",
+      "Numerical",
+      "Likely exam"
+    ],
+    "subheadings": "Trace: shifting in 1011 (first bit 1)",
+    "body": "Shift register A group of flip-flops that store several bits and shift them by one position on each clock pulse . An n-bit register uses n flip-flops, each storing one bit. It shifts right or left . 4-bit serial-in serial-out shift register: the Q of each flip-flop is the D of the next, and all share one clock. Type Input Output How it works SISO Serial, one bit per clock Serial, from the last flip-flop Bits shift through. Delay is n clock pulses. Used as a delay line. SIPO Serial Parallel (all Q outputs) After n pulses the n bits are available together. Serial to parallel conversion. PISO Parallel, loaded together Serial A multiplexer at each D input chooses load or shift . Parallel to serial conversion. PIPO Parallel Parallel All bits are loaded at once and no shifting happens. It is a plain register. Trace: shifting in 1011 (first bit 1) Register starts at 0000. Each clock, Q0 takes the input bit and every other bit moves one place on: Clock Input Q0 Q1 Q2 Q3 0 - 0 0 0 0 1 1 1 0 0 0 2 0 0 1 0 0 3 1 1 0 1 0 4 1 1 1 0 1 After 4 pulses the first bit (1) has reached Q3, so a serial output appears 4 clock pulses after the bit entered . In a SIPO register this moment is when all four bits are read together. module shreg (input clk, rst, din, output reg [3:0] q); always @(posedge clk or posedge rst) if (rst) q <= 4&#x27;b0000; else q <= {q[2:0], din}; // shift left in this notation: din enters q[0] endmodule Common mistake Writing the shift with blocking assignments ( q[1] = q[0]; q[2] = q[1]; ) makes every bit take the new value at once. The simulated result for input 1011 is 1111, 0000, 1111, 1111 instead of 0001, 0010, 0101, 1011. Use <= for registers (see the procedural assignment section)."
+  },
+  {
+    "id": "t-fsm",
+    "title": "Finite state machines: Moore and Mealy",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-fsm",
+    "chips": [
+      "Define",
+      "Differentiate",
+      "Draw",
+      "Likely exam"
+    ],
+    "subheadings": "",
+    "body": "Finite state machine (FSM) A model of a sequential circuit that can be in one of a finite number of states at a time. A synchronous FSM changes state on the clock edge according to its present state and its inputs. It is described by a state diagram and a state table . Component Role States Distinct conditions of the system, held in flip-flops (the state register). Transitions Change from one state to another, decided by inputs and present state. Inputs External signals that cause transitions. Outputs Signals produced from the state (and possibly the inputs). Next-state logic Combinational logic that computes the next state. Output logic Combinational logic that computes the outputs. Both machines have next-state logic and a state register. They differ in what the output logic sees. Moore machine Mealy machine Output depends on Present state only Present state and present input State diagram Output written inside the state (S/z) Output written on the transition (x/z) Number of states Same or more Same or fewer Output timing Changes only after the clock edge, with the state Can change as soon as the input changes, between clock edges Glitches Output is clean (comes from flip-flops) Output can glitch if the input does 101 detector (this module) 4 states 3 states, output one clock earlier Every Moore machine has an equivalent Mealy machine and the reverse. Choose by what the application needs. Note The 101 detector in the next section gives the difference in action: for the same input stream the Mealy output is 1 in the clock cycle where the last 1 of the pattern is present, and the Moore output is 1 in the following cycle (simulated)."
+  },
+  {
+    "id": "t-des",
+    "title": "FSM design process and logic synthesis",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-des",
+    "chips": [
+      "Algorithm",
+      "Numerical",
+      "Draw",
+      "Likely exam"
+    ],
+    "subheadings": "Logic synthesis of an FSM · Example 1: Mealy detector for the sequence 101 (overlapping) · Example 2: Moore detector for 101 · Example 3: serial adder (Mealy, one flip-flop)",
+    "body": "FSM design process Word description: list inputs, outputs and what the machine must do. Choose Moore or Mealy. State diagram: draw a circle per state and an arrow per transition (labelled with the input and, for Mealy, the output). State table: list the next state and output for every present state and input. Remove duplicate (redundant) states if any. State assignment: give each state a binary code and pick the flip-flop type. n flip-flops allow up to 2 n states. Transition table: replace the state names with their codes. Flip-flop input equations: from the transition table and the excitation table of the chosen flip-flop. With D flip-flops, D = next state. Simplify with K-maps, using unused codes as don't cares. Output equations: from the output column. Draw the circuit: flip-flops, next-state gates and output gates. Logic synthesis of an FSM Logic synthesis means turning the state table into Boolean equations and then gates : (1) encode the states, (2) write the next-state and output tables as truth tables, (3) minimise each equation, (4) connect flip-flops and gates. Encoding Flip-flops for S states Logic Binary ⌈log 2 S⌉ Fewest flip-flops, more gates Gray ⌈log 2 S⌉ One bit changes per move, fewer glitches One-hot S Simplest equations, more flip-flops, fast Example 1: Mealy detector for the sequence 101 (overlapping) Input x one bit per clock. Output z = 1 when the last three bits were 1, 0, 1. Overlap allowed (1 0 1 0 1 gives two detections). Mealy state diagram. Each arrow is labelled x/z. State table. S0: nothing useful yet. S1: last bit is 1. S2: last two bits are 10. Present state x = 0: next / z x = 1: next / z S0 S0 / 0 S1 / 0 S1 S2 / 0 S1 / 0 S2 S0 / 0 S1 / 1 State assignment: S0 = 00, S1 = 01, S2 = 10, and the unused code 11 is a don't care. Flip-flops y 1 y 0 (D type). Transition table : y1 y0 x Y1 Y0 (next) z 00 0 00 0 00 1 01 0 01 0 10 0 01 1 01 0 10 0 00 0 10 1 01 1 11 0 XX X 11 1 XX X K-map results (D flip-flops): D1 = y0 · x' D0 = x z = y1 · x The circuit is two D flip-flops, one AND gate with an inverter for D1, a wire for D0 and one AND gate for the output. The equations were simulated at gate level against the state-machine model on 2000 random input bits with no mismatch. Example 2: Moore detector for 101 Moore state diagram. S3 is the state that means \"101 just seen\". Present state x = 0: next x = 1: next Output z S0 S0 S1 0 S1 S2 S1 0 S2 S0 S3 0 S3 S2 S1 1 With S0 = 00, S1 = 01, S2 = 10, S3 = 11 the equations are D1 = y0·x' + y1·y0'·x, D0 = x, z = y1·y0 . The extra state S3 is the cost of an output that depends only on the state. Example 3: serial adder (Mealy, one flip-flop) Two numbers enter least significant bit first. The state is the carry y (C = 0 or C = 1). Inputs a and b, output the sum bit. Serial adder state diagram: labels are ab / sum. y a b sum next y 0 0 0 0 0 0 0 1 1 0 0 1 0 1 0 0 1 1 0 1 1 0 0 1 0 1 0 1 0 1 1 1 0 0 1 1 1 1 1 1 D = a·b + a·y + b·y (carry out, majority) sum = a ⊕ b ⊕ y Check: 3 + 1 as 011 + 001, LSB first. Pairs (1,1): sum 0, carry 1. (1,0) with carry: sum 0, carry 1. (0,0) with carry: sum 1, carry 0. Result bits 0, 0, 1 read back as 100 = 4."
+  },
+  {
+    "id": "t-cnt",
+    "title": "Synchronous counters",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-cnt",
+    "chips": [
+      "Define",
+      "Draw",
+      "Numerical",
+      "Likely exam"
+    ],
+    "subheadings": "Design of a 3-bit synchronous up counter (Q11 of the question bank) · Modulo-6 counter (counts 0 to 5)",
+    "body": "Counter A sequential circuit that goes through a fixed sequence of states as clock pulses arrive, usually the binary (or BCD) count. In a synchronous counter every flip-flop has the same clock , so all bits change together. Counting is an FSM with no inputs except the clock. Design of a 3-bit synchronous up counter (Q11 of the question bank) Eight states, so three flip-flops. With T flip-flops, T = 1 exactly when that bit must change. Q2 Q1 Q0 Next T2 T1 T0 000 001 0 0 1 001 010 0 1 1 010 011 0 0 1 011 100 1 1 1 100 101 0 0 1 101 110 0 1 1 110 111 0 0 1 111 000 1 1 1 T0 = 1 T1 = Q0 T2 = Q0 · Q1 3-bit synchronous up counter. A bit toggles only when all lower bits are 1. The same counter with other flip-flops (all simulated): Flip-flop Inputs T T0 = 1, T1 = Q0, T2 = Q0·Q1 JK J = K = T for every stage, so J0 = K0 = 1, J1 = K1 = Q0, J2 = K2 = Q0·Q1 D D0 = Q0', D1 = Q1 ⊕ Q0, D2 = Q2 ⊕ (Q1·Q0) Modulo-6 counter (counts 0 to 5) States 000 to 101. The codes 110 and 111 never occur, so they are don't cares in the K-maps. With D flip-flops: D0 = Q0' D1 = Q1·Q0' + Q2'·Q1'·Q0 D2 = Q1·Q0 + Q2·Q0' Present Next 000 001 001 010 010 011 011 100 100 101 101 000 If noise ever puts the counter in an unused state it recovers: 110 goes to 111 and 111 goes to 100, which is back in the sequence. Count sequences of both counters were checked by simulation. Note Other forms asked for: a down counter (T1 = Q0', T2 = Q0'·Q1' for 3 bits), an up-down counter (a mode input selects), a BCD (decade) counter (modulo 10, counts 0000 to 1001). Counting properties in the syllabus: timing (clock), sequencing (the state order), counting (the number of pulses)."
+  },
+  {
+    "id": "t-proc",
+    "title": "Procedural assignment",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-proc",
+    "chips": [
+      "Define",
+      "Differentiate",
+      "Likely exam"
+    ],
+    "subheadings": "Examples (simulated)",
+    "body": "Procedural assignment An assignment made inside a procedural block ( initial or always ). It assigns to variables of type reg (or integer). The value is kept until the next assignment. Continuous assignment ( assign ) is different: it drives a wire all the time. initial runs once at time 0 (testbenches). always @(sensitivity list) runs every time the list changes. always @(*) is for combinational logic. always @(posedge clk) is for flip-flops. Blocking = Non-blocking <= Execution In order. The next statement waits until this one finishes. The right side is read now, the left side is updated at the end of the time step . Statements behave as parallel. Models Combinational logic Flip-flops and registers (sequential logic) Where always @(*) always @(posedge clk) Examples (simulated) // blocking: runs in order a = 1; b = 2; c = a + b; // c = 3 // non-blocking: right sides are all read first a <= 4&#x27;b0001; b <= 4&#x27;b0010; c <= a + b; // a and b start as x, so c = a + b is x + x = xxxx in this time step The second example prints a = 0001, b = 0010, c = xxxx . With non-blocking assignment c uses the old values of a and b , not the new ones assigned on the lines above. Code (x = 5, y = 9) Result x <= y; y <= x; x = 9, y = 5. The two values swap . x = y; y = x; x = 9, y = 9. The old x is lost. Common mistake A common wrong statement is that with <= \"c is assigned after a and b are updated\". It is not: the right-hand side is evaluated before any left-hand side changes, so c sees the old a and b. This is exactly why chained non-blocking assignments model a shift register. Use = in always @(*) blocks and <= in clocked always blocks. Do not mix = and <= for the same variable in one block, and assign each reg from only one always block. A reg is not necessarily a register: a reg assigned in always @(*) becomes plain combinational logic."
+  },
+  {
+    "id": "t-cond",
+    "title": "Conditional programming constructs",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-cond",
+    "chips": [
+      "Define",
+      "Differentiate",
+      "Likely exam"
+    ],
+    "subheadings": "case, casez, casex · 4:1 multiplexer (Q16 of the question bank)",
+    "body": "Verilog has if-else and case for choosing between actions. Both are used inside procedural blocks . For a choice on a wire in a continuous assignment use the conditional operator ? : . if (<condition>) begin ... end else if (<condition>) begin ... end // checked in order, first true wins else begin ... end case (<expression>) value1: statement; value2: begin ... end default: statement; // always give a default endcase The condition is true if it is non-zero and not x or z. The else part is optional. In combinational logic, an if without else (or a case without default ) makes the synthesiser add a latch to remember the old value. Cover every case. case, casez, casex Statement Compares x and z in the selector case Exact match, bit for bit Must match exactly casez z and ? are don't care x still must match casex x, z and ? are don't care Ignored Simulated result for a two-bit op_code with the cases 00: 16 , 01: 8 , default 0: op_code case casez casex 00 16 16 16 01 8 8 8 11 0 0 0 xx 0 0 16 zz 0 16 16 4:1 multiplexer (Q16 of the question bank) module mux4c (input [3:0] d, input [1:0] s, output y); assign y = s[1] ? (s[0] ? d[3] : d[2]) : (s[0] ? d[1] : d[0]); // conditional operator endmodule module mux4k (input [3:0] d, input [1:0] s, output reg y); always @(*) case (s) 2&#x27;b00: y = d[0]; 2&#x27;b01: y = d[1]; 2&#x27;b10: y = d[2]; 2&#x27;b11: y = d[3]; endcase endmodule Both versions were simulated for all four select values and match."
+  },
+  {
+    "id": "t-tb",
+    "title": "Test benches",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-tb",
+    "chips": [
+      "Define",
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "Test bench for a 4-bit adder · Test bench for a D flip-flop (Q17 of the question bank)",
+    "body": "Test bench A Verilog module with no ports that instantiates the design under test (DUT) , applies input values over time, and shows or checks the outputs. It is used to simulate and verify a design before hardware. Declarations: reg for the DUT inputs, wire for its outputs. Instantiation of the DUT. Clock generation: always #5 clk = ~clk; (period 10). Reset and stimulus: an initial block with delays #10 . Monitoring: $monitor prints whenever a listed signal changes, $display prints once. Control: $stop pauses the simulation, $finish ends it. Test bench for a 4-bit adder module adder (input [3:0] a, b, output [3:0] sum); assign sum = a + b; endmodule module tb_adder; reg [3:0] a, b; wire [3:0] sum; adder uut (.a(a), .b(b), .sum(sum)); // DUT initial begin $monitor(\"t=%0t a=%b b=%b sum=%b\", $time, a, b, sum); a = 0; b = 0; #10 a = 4&#x27;b0001; b = 4&#x27;b0011; #10 a = 4&#x27;b1111; b = 4&#x27;b0001; #10 a = 4&#x27;b0110; b = 4&#x27;b1010; #10 a = 4&#x27;b1010; b = 4&#x27;b1101; #10 $finish; end endmodule Time a b sum (4 bits) Value 0 0000 0000 0000 0 10 0001 0011 0100 4 20 1111 0001 0000 0 30 0110 1010 0000 0 40 1010 1101 0111 7 Common mistake The sum is only 4 bits wide, so 15 + 1, 6 + 10 and 10 + 13 do not show 16, 16 and 23. They wrap to 0, 0 and 7 (the carry is lost). Compute the expected value modulo 16, or widen the output to 5 bits. Test bench for a D flip-flop (Q17 of the question bank) module tb_dff; reg clk = 0, reset, D; wire Q; dff_async uut (.clk(clk), .reset(reset), .D(D), .Q(Q)); // module from the next sections always #5 clk = ~clk; // clock, period 10 initial begin $monitor(\"%4t clk=%b reset=%b D=%b Q=%b\", $time, clk, reset, D, Q); reset = 1; D = 0; #12 reset = 0; // release reset #3 D = 1; // Q should become 1 at the next rising edge (t = 15) #20 D = 0; // Q should become 0 at the next rising edge #20 $finish; end endmodule"
+  },
+  {
+    "id": "t-vdff",
+    "title": "Modeling a D flip-flop in Verilog",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-vdff",
+    "chips": [
+      "Likely exam",
+      "Draw"
+    ],
+    "subheadings": "",
+    "body": "A flip-flop is modelled with always @(posedge clk) and a non-blocking assignment. The output must be a reg . // 1. basic, rising-edge triggered module dff (input clk, D, output reg Q); always @(posedge clk) Q <= D; endmodule // 2. asynchronous active-high reset (Q13 of the question bank) module dff_async (input clk, reset, D, output reg Q); always @(posedge clk or posedge reset) if (reset) Q <= 1&#x27;b0; else Q <= D; endmodule // 3. synchronous reset: no reset in the sensitivity list module dff_sync (input clk, reset, D, output reg Q); always @(posedge clk) if (reset) Q <= 1&#x27;b0; else Q <= D; endmodule // 4. asynchronous active-low reset module dff_n (input clk, nreset, D, output reg Q); always @(posedge clk or negedge nreset) if (!nreset) Q <= 1&#x27;b0; else Q <= D; endmodule // 5. with enable module dff_en (input clk, reset, en, D, output reg Q); always @(posedge clk or posedge reset) if (reset) Q <= 1&#x27;b0; else if (en) Q <= D; endmodule Simulation of versions 2, 3 and 5 together (clock period 10, rising edges at 5, 15, 25, ...): Time clk reset en D async sync enable 0 0 1 1 0 0 x 0 5 1 1 1 0 0 0 0 15 1 0 1 1 1 1 1 25 1 0 0 0 0 0 1 35 1 0 1 1 1 1 1 42 0 1 1 1 0 1 0 At t = 0 the synchronous version is still x because it has not seen a clock edge. At t = 25 the enabled flip-flop holds 1 although D = 0 (EN = 0). At t = 42 only the asynchronous reset acts straight away. Note always @(posedge clk or posedge reset) with if (reset) first is the standard pattern: the reset has priority. For a latch (level sensitive) you would write always @(*) if (en) q = d; , and the synthesiser infers a latch because q must remember its value when en = 0."
+  },
+  {
+    "id": "t-vfsm",
+    "title": "Modeling an FSM in Verilog",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-vfsm",
+    "chips": [
+      "Likely exam",
+      "Draw"
+    ],
+    "subheadings": "Mealy detector for 101 (overlapping) · Moore detector for 101 · Detector for consecutive 11 (Q18 of the question bank)",
+    "body": "Use the three-part template : (1) state register, a clocked block with reset; (2) next-state logic, a combinational block with a case on the state; (3) output logic. State names are given as parameter values. Mealy detector for 101 (overlapping) module mealy101 (input clk, reset, x, output z); parameter S0 = 2&#x27;b00, S1 = 2&#x27;b01, S2 = 2&#x27;b10; reg [1:0] state, next; always @(posedge clk or posedge reset) // 1. state register if (reset) state <= S0; else state <= next; always @(*) // 2. next-state logic case (state) S0: next = x ? S1 : S0; S1: next = x ? S1 : S2; S2: next = x ? S1 : S0; default: next = S0; endcase assign z = (state == S2) & x; // 3. Mealy output: state AND input endmodule Moore detector for 101 module moore101 (input clk, reset, x, output z); parameter S0 = 2&#x27;b00, S1 = 2&#x27;b01, S2 = 2&#x27;b10, S3 = 2&#x27;b11; reg [1:0] state, next; always @(posedge clk or posedge reset) if (reset) state <= S0; else state <= next; always @(*) case (state) S0: next = x ? S1 : S0; S1: next = x ? S1 : S2; S2: next = x ? S3 : S0; S3: next = x ? S1 : S2; default: next = S0; endcase assign z = (state == S3); // Moore output: state only endmodule Detector for consecutive 11 (Q18 of the question bank) module mealy11 (input clk, reset, x, output z); parameter S0 = 1&#x27;b0, S1 = 1&#x27;b1; // S1: last bit was 1 reg state, next; always @(posedge clk or posedge reset) if (reset) state <= S0; else state <= next; always @(*) case (state) S0: next = x ? S1 : S0; S1: next = x ? S1 : S0; endcase assign z = (state == S1) & x; // 1 on every second 1 in a row endmodule Simulation with the input stream 1010110101011011 (one bit per clock): Input 1 0 1 0 1 1 0 1 0 1 0 1 1 0 1 1 Mealy 101 0 0 1 0 1 0 0 1 0 1 0 1 0 0 1 0 Moore 101 0 0 0 1 0 1 0 0 1 0 1 0 1 0 0 1 Mealy 11 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 1 The Moore output is the Mealy output delayed by one clock . The \"11\" detector outputs 1 for every pair of adjacent 1s, so 1 1 1 gives 1 on the second and the third bit. Note A simple toggling FSM (IDLE and ACTIVE that swap every clock) is a Moore machine whose output is the state itself. If every state gives the same output function of the input, the output does not depend on the state at all, so that machine is just combinational. A real Mealy machine must have outputs that differ by state, as in the detectors above."
+  },
+  {
+    "id": "t-sheet",
+    "title": "One-page cheat sheet",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-sheet",
+    "chips": [
+      "Revise the night before"
+    ],
+    "subheadings": "Latch and flip-flop · Flip-flop equations · Enable and reset · Timing · Divider and counters · Shift register · FSM · Verilog 2 · Verilog FSM template",
+    "body": "Latch and flip-flop Latch: level sensitive. Flip-flop: edge triggered. SR (NOR): 00 hold, 01 reset, 10 set, 11 forbidden (Q = Q' = 0) Gated SR: acts only when E = 1 D latch: S = D, R = D' Flip-flop equations SR: Q+ = S + R'Q JK: Q+ = JQ' + K'Q, 11 toggles D: Q+ = D T: Q+ = T ⊕ Q JK excitation: 0→0 (0,X), 0→1 (1,X), 1→0 (X,1), 1→1 (X,0) Enable and reset Enable FF: mux feeds Q back. EN = 0 holds. Async reset: immediate, posedge clk or posedge reset Sync reset: only at the clock edge Timing Setup before the edge, hold after T ≥ t_cq + t_pd + t_su + skew Hold violation is not cured by a slower clock Metastability: two-flip-flop synchroniser Divider and counters Toggle FF: f/2. n stages: f/2 n Ripple: FF clocked by previous Q, delay n × t_pd, slow Sync: common clock. T0 = 1, T1 = Q0, T2 = Q0Q1 Mod-6: clear at 110 (async) or D equations (sync) Shift register SISO, SIPO, PISO (mux load/shift), PIPO n bits in n clocks, SISO delay n clocks Verilog: q <= {q[2:0], din} FSM Moore: output from state. Mealy: from state and input. Moore needs same or more states, output one clock later Process: diagram, table, assignment, equations, circuit 101 Mealy: D1 = y0 x', D0 = x, z = y1 x Verilog 2 = blocking: combinational. <= non-blocking: clocked. case exact, casez z/? don't care, casex x/z/? don't care Incomplete if or case gives a latch Test bench: no ports, DUT, clock, stimulus, $monitor, $finish Verilog FSM template State register with reset Next-state: always @(*) with case and default Output: assign (Moore: state only, Mealy: state and x)"
+  },
+  {
+    "id": "t-qa",
+    "title": "Likely questions with answer outlines",
+    "badge": "DELD M4",
+    "url": "/notes/deld-module-4/#t-qa",
+    "chips": [
+      "Revise the night before"
+    ],
+    "subheadings": "Difference between an SR latch and an SR latch with enable. Explain with circuit diagrams. (5) · Describe the operation of a JK flip-flop. How does it differ from a D flip-flop? (5) · What is the purpose of a Register Enabled Flip-Flop? Give a Verilog example. (5) · Explain the function of a Resettable Flip-Flop. How is asynchronous reset implemented? (5) · Significance of timing considerations in sequential circuits. What are setup time and hold time? (5) · Design a toggle flip-flop using a JK flip-flop. Explain with a truth table and timing diagram. (5) · Draw and explain an asynchronous ripple counter. How is it different from a synchronous counter? (7) · What is a shift register? Explain its types with examples. (7) · What is an FSM? Differentiate Mealy and Moore with examples. (7) · Explain the FSM design process. Create an FSM to detect the sequence 101 in a serial input stream. (7) · Design and explain a 3-bit synchronous up counter using the FSM concept. (7) · Steps in logic synthesis of an FSM. Illustrate with an example. (5) · Write a Verilog code to implement a D flip-flop with asynchronous reset. (3) · Explain procedural assignments in Verilog with examples. (5) · Differentiate blocking and non-blocking assignments with examples. (5) · What are conditional programming constructs in Verilog? Write a 4:1 mux using conditional operators. (5) · Purpose of a testbench in Verilog. Write a testbench to verify a D flip-flop. (5) · Write Verilog to model an FSM that detects consecutive 11 in an input bitstream. (5) · Design a modulo-6 counter. (5) · Use a toggle flip-flop to divide a clock by 8. What is the output frequency for a 16 MHz clock? (3)",
+    "body": "The first 18 questions follow the published question bank for this module. The last two are typical extra questions. The mark values are a guide, so match them against your own previous papers. Difference between an SR latch and an SR latch with enable. Explain with circuit diagrams. (5) Draw both circuits, give both truth tables, and use the comparison table: the plain latch always responds, the gated one only when E = 1. See SR latch and SR latch with enable . Describe the operation of a JK flip-flop. How does it differ from a D flip-flop? (5) Circuit, truth table, Q+ = JQ' + K'Q, toggle mode, race-around and its cure. Then the JK and D comparison table. See JK flip-flop . What is the purpose of a Register Enabled Flip-Flop? Give a Verilog example. (5) Holds data when EN = 0, loads when EN = 1, without gating the clock. Mux diagram, table and the enreg code. See Register enabled flip-flop . Explain the function of a Resettable Flip-Flop. How is asynchronous reset implemented? (5) Forces Q to 0. Asynchronous: reset pin acts at once, posedge clk or posedge reset in Verilog. Compare with synchronous reset. See Resettable flip-flop . Significance of timing considerations in sequential circuits. What are setup time and hold time? (5) Definitions, timing diagram, T ≥ t_cq + t_pd + t_su, metastability and the effect on state transitions. See Timing . Design a toggle flip-flop using a JK flip-flop. Explain with a truth table and timing diagram. (5) J = K = T. T = 0 holds, T = 1 toggles, Q+ = T ⊕ Q. Draw Q against the clock showing half frequency. See JK flip-flop and Clock divider . Draw and explain an asynchronous ripple counter. How is it different from a synchronous counter? (7) 3-bit or 4-bit circuit, timing diagram, count table, ripple delay and f_max, then the comparison table. See Ripple counter . What is a shift register? Explain its types with examples. (7) Definition, SISO, SIPO, PISO, PIPO table with the 1011 trace and the 4-bit circuit. See Shift registers . What is an FSM? Differentiate Mealy and Moore with examples. (7) Definition and components, the two block diagrams, comparison table, and the 101 detector in both forms. See FSM and Design . Explain the FSM design process. Create an FSM to detect the sequence 101 in a serial input stream. (7) Eight steps, then the Mealy state diagram, state table, state assignment, D equations D1 = y0 x', D0 = x, z = y1 x. See FSM design . Design and explain a 3-bit synchronous up counter using the FSM concept. (7) State table, T inputs T0 = 1, T1 = Q0, T2 = Q0Q1, circuit with one common clock. See Synchronous counters . Steps in logic synthesis of an FSM. Illustrate with an example. (5) Encode states, build next-state and output truth tables, minimise, connect flip-flops and gates. Example: 101 detector or serial adder. See FSM design . Write a Verilog code to implement a D flip-flop with asynchronous reset. (3) always @(posedge clk or posedge reset) if (reset) Q <= 0; else Q <= D; inside a module with output reg Q . See Modeling a D flip-flop . Explain procedural assignments in Verilog with examples. (5) initial and always blocks, reg targets, blocking against non-blocking with the swap example. See Procedural assignment . Differentiate blocking and non-blocking assignments with examples. (5) Order of execution, which models what, the swap result (9, 5 against 9, 9) and the shift register. See Procedural assignment and Shift registers . What are conditional programming constructs in Verilog? Write a 4:1 mux using conditional operators. (5) if-else, case, casez, casex, and the nested ? : mux code. See Conditional constructs . Purpose of a testbench in Verilog. Write a testbench to verify a D flip-flop. (5) Parts of a testbench, then the tb_dff code with clock, reset, stimulus and $monitor. See Test benches . Write Verilog to model an FSM that detects consecutive 11 in an input bitstream. (5) Two-state Mealy machine, three-part template, z = (state == S1) & x. See Modeling an FSM . Design a modulo-6 counter. (5) Six states, three D flip-flops, don't cares for 110 and 111, equations D0 = Q0', D1 = Q1Q0' + Q2'Q1'Q0, D2 = Q1Q0 + Q2Q0'. See Synchronous counters . Use a toggle flip-flop to divide a clock by 8. What is the output frequency for a 16 MHz clock? (3) Three cascaded toggle stages, 2 3 = 8, so 16 MHz / 8 = 2 MHz . See Clock divider ."
+  },
+  {
     "id": "t-orgarch",
     "title": "Organization vs architecture",
     "badge": "COA M1",

@@ -158,6 +158,15 @@ const NOTES_CONFIG: Record<string, NoteConfig> = {
     totalTopics: 11,
     tocKey: 'deld-m3',
   },
+  'deld-module-4': {
+    slug: 'deld-module-4',
+    moduleCode: 'GAEST305 · Module 4',
+    title: 'DELD Module 4: Sequential Logic Design',
+    desc: 'Latches and flip-flops (SR, JK, D, T), timing considerations, clock dividers, ripple & synchronous counters, shift registers, Moore/Mealy FSMs, and Verilog Part 2.',
+    storageKey: 'deld-m4-revised',
+    totalTopics: 21,
+    tocKey: 'deld-m4',
+  },
 };
 
 export async function generateStaticParams() {

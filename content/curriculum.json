@@ -40,12 +40,12 @@
         {
           "num": 4,
           "slug": "module-4",
-          "title": "Sequential Logic & Finite State Machines",
-          "desc": "Latches, flip-flops (SR, JK, D, T), master-slave, shift registers, synchronous/asynchronous counters, and FSM design (Mealy & Moore).",
-          "status": "drafting",
+          "title": "Sequential Logic Design",
+          "desc": "Latches and flip-flops (SR, JK, D, T), timing considerations, clock dividers, ripple & synchronous counters, shift registers, Moore/Mealy FSMs, and Verilog Part 2.",
+          "status": "active",
           "storageKey": "deld-m4-revised",
-          "totalTopics": 8,
-          "href": null
+          "totalTopics": 21,
+          "href": "/notes/deld-module-4/"
         }
       ]
     },
