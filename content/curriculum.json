@@ -1,6 +1,55 @@
 {
   "subjects": [
     {
+      "code": "GAEST305",
+      "slug": "deld",
+      "name": "Digital Electronics and Logic Design",
+      "category": "Engineering Science Course (ESC)",
+      "credits": 4,
+      "modules": [
+        {
+          "num": 1,
+          "slug": "module-1",
+          "title": "Introduction to Digital Systems and Verilog",
+          "desc": "Digital abstraction, number systems & conversions, binary & signed arithmetic, fixed/floating point (IEEE 754), logic gates, logic levels & noise margins, driving loads, and Verilog HDL basics.",
+          "status": "active",
+          "storageKey": "deld-m1-revised",
+          "totalTopics": 11,
+          "href": "/notes/deld-module-1/"
+        },
+        {
+          "num": 2,
+          "slug": "module-2",
+          "title": "Combinational Logic Design and Verilog",
+          "desc": "Boolean algebra, canonical SOP/POS forms, algebraic & K-map minimization, don't care conditions, code converters, BCD addition, and Verilog continuous assignment.",
+          "status": "active",
+          "storageKey": "deld-m2-revised",
+          "totalTopics": 10,
+          "href": "/notes/deld-module-2/"
+        },
+        {
+          "num": 3,
+          "slug": "module-3",
+          "title": "MSI Logic and Digital Building Blocks",
+          "desc": "Decoders, BCD-to-7-segment, priority encoders, multiplexers, demultiplexers, adders, subtractors, comparators, structural Verilog hierarchy, gate primitives, and UDPs.",
+          "status": "active",
+          "storageKey": "deld-m3-revised",
+          "totalTopics": 11,
+          "href": "/notes/deld-module-3/"
+        },
+        {
+          "num": 4,
+          "slug": "module-4",
+          "title": "Sequential Logic & Finite State Machines",
+          "desc": "Latches, flip-flops (SR, JK, D, T), master-slave, shift registers, synchronous/asynchronous counters, and FSM design (Mealy & Moore).",
+          "status": "drafting",
+          "storageKey": "deld-m4-revised",
+          "totalTopics": 8,
+          "href": null
+        }
+      ]
+    },
+    {
       "code": "PCITT302",
       "slug": "coa",
       "name": "Computer Organisation and Architecture",
@@ -146,55 +195,6 @@
       ],
       "category": "Program Core Course (PCC)",
       "credits": 4
-    },
-    {
-      "code": "GAEST305",
-      "slug": "deld",
-      "name": "Digital Electronics and Logic Design",
-      "category": "Engineering Science Course (ESC)",
-      "credits": 4,
-      "modules": [
-        {
-          "num": 1,
-          "slug": "module-1",
-          "title": "Introduction to Digital Systems and Verilog",
-          "desc": "Digital abstraction, number systems & conversions, binary & signed arithmetic, fixed/floating point (IEEE 754), logic gates, logic levels & noise margins, driving loads, and Verilog HDL basics.",
-          "status": "active",
-          "storageKey": "deld-m1-revised",
-          "totalTopics": 11,
-          "href": "/notes/deld-module-1/"
-        },
-        {
-          "num": 2,
-          "slug": "module-2",
-          "title": "Combinational Logic Design and Verilog",
-          "desc": "Boolean algebra, canonical SOP/POS forms, algebraic & K-map minimization, don't care conditions, code converters, BCD addition, and Verilog continuous assignment.",
-          "status": "active",
-          "storageKey": "deld-m2-revised",
-          "totalTopics": 10,
-          "href": "/notes/deld-module-2/"
-        },
-        {
-          "num": 3,
-          "slug": "module-3",
-          "title": "MSI Logic and Digital Building Blocks",
-          "desc": "Decoders, BCD-to-7-segment, priority encoders, multiplexers, demultiplexers, adders, subtractors, comparators, structural Verilog hierarchy, gate primitives, and UDPs.",
-          "status": "active",
-          "storageKey": "deld-m3-revised",
-          "totalTopics": 11,
-          "href": "/notes/deld-module-3/"
-        },
-        {
-          "num": 4,
-          "slug": "module-4",
-          "title": "Sequential Logic & Finite State Machines",
-          "desc": "Latches, flip-flops (SR, JK, D, T), master-slave, shift registers, synchronous/asynchronous counters, and FSM design (Mealy & Moore).",
-          "status": "drafting",
-          "storageKey": "deld-m4-revised",
-          "totalTopics": 8,
-          "href": null
-        }
-      ]
     }
   ]
 }

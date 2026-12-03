@@ -33,20 +33,21 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page.locator('.progress-card')).toBeVisible();
     await expect(page.locator('.progress-title')).toHaveText('Your Exam Revision Progress');
 
-    // Check 4 Subjects are rendered
+    // Check 4 Subjects are rendered, with DELD (GAEST305) first
+    await expect(page.locator('.subject-block').first()).toHaveAttribute('id', 'gaest305');
     await expect(page.locator('#pcitt302')).toBeVisible();
     await expect(page.locator('#pcitt303')).toBeVisible();
     await expect(page.locator('#pbitt304')).toBeVisible();
     await expect(page.locator('#gaest305')).toBeVisible();
 
-    // Check 15 Active Modules (COA M1..M4, DS M1..M4, DBMS M1..M4, DELD M1..M3)
+    // Check 15 Active Modules (DELD M1..M3, COA M1..M4, DS M1..M4, DBMS M1..M4)
     const activeCards = page.locator('.module-card:not(.locked)');
     await expect(activeCards).toHaveCount(15);
 
-    // Verify Active Module Card shows "0/17 completed" and NO green status dot
-    const coaM1Card = activeCards.first();
-    await expect(coaM1Card.locator('.card-status')).toHaveText('0/17 completed');
-    await expect(coaM1Card.locator('.status-dot')).not.toBeAttached();
+    // Verify first Active Module Card (DELD M1) shows "0/11 completed" and NO green status dot
+    const firstActiveCard = activeCards.first();
+    await expect(firstActiveCard.locator('.card-status')).toHaveText('0/11 completed');
+    await expect(firstActiveCard.locator('.status-dot')).not.toBeAttached();
     await expect(page.locator('.module-card:not(.locked)')).not.toContainText(['Complete Syllabus']);
 
     // Check Favicon links in document head
