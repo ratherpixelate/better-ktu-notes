@@ -167,6 +167,24 @@ const NOTES_CONFIG: Record<string, NoteConfig> = {
     totalTopics: 21,
     tocKey: 'deld-m4',
   },
+  'ethics-module-1': {
+    slug: 'ethics-module-1',
+    moduleCode: 'UCHUT347 · Module 1',
+    title: 'Ethics Module 1: Ethics, Technology and Gender',
+    desc: 'Fundamentals of ethics, profession and professionalism, integrity, plagiarism, digital revolution, cybertrust, managing conflict, confidentiality, codes of ethics, and gender studies.',
+    storageKey: 'ethics-m1-revised',
+    totalTopics: 17,
+    tocKey: 'ethics-m1',
+  },
+  'ethics-module-2': {
+    slug: 'ethics-module-2',
+    moduleCode: 'UCHUT347 · Module 2',
+    title: 'Ethics Module 2: Environmental Ethics and Ecology',
+    desc: 'Environmental ethics theories, sustainable engineering, triple bottom line, LCA, ecosystems & biodiversity, and landscape & urban ecology.',
+    storageKey: 'ethics-m2-revised',
+    totalTopics: 14,
+    tocKey: 'ethics-m2',
+  },
 };
 
 export async function generateStaticParams() {

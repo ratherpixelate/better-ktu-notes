@@ -1,6 +1,35 @@
 {
   "subjects": [
     {
+      "code": "UCHUT347",
+      "slug": "ethics",
+      "name": "Engineering Ethics and Sustainable Development",
+      "category": "Mandatory / Humanities Course",
+      "credits": 2,
+      "modules": [
+        {
+          "num": 1,
+          "slug": "module-1",
+          "title": "Ethics, Technology and Gender",
+          "desc": "Fundamentals of ethics, profession and professionalism, integrity, plagiarism, digital revolution, cybertrust, managing conflict, confidentiality, codes of ethics, and gender studies.",
+          "status": "active",
+          "storageKey": "ethics-m1-revised",
+          "totalTopics": 17,
+          "href": "/notes/ethics-module-1/"
+        },
+        {
+          "num": 2,
+          "slug": "module-2",
+          "title": "Environmental Ethics and Ecology",
+          "desc": "Environmental ethics theories (anthropocentrism, biocentrism, ecocentrism), sustainable engineering, triple bottom line, LCA, ecosystems & biodiversity, and landscape & urban ecology.",
+          "status": "active",
+          "storageKey": "ethics-m2-revised",
+          "totalTopics": 14,
+          "href": "/notes/ethics-module-2/"
+        }
+      ]
+    },
+    {
       "code": "GAEST305",
       "slug": "deld",
       "name": "Digital Electronics and Logic Design",

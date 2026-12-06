@@ -33,20 +33,21 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page.locator('.progress-card')).toBeVisible();
     await expect(page.locator('.progress-title')).toHaveText('Your Exam Revision Progress');
 
-    // Check 4 Subjects are rendered, with DELD (GAEST305) first
-    await expect(page.locator('.subject-block').first()).toHaveAttribute('id', 'gaest305');
+    // Check 5 Subjects are rendered, with Ethics (UCHUT347) first
+    await expect(page.locator('.subject-block').first()).toHaveAttribute('id', 'uchut347');
+    await expect(page.locator('#uchut347')).toBeVisible();
     await expect(page.locator('#pcitt302')).toBeVisible();
     await expect(page.locator('#pcitt303')).toBeVisible();
     await expect(page.locator('#pbitt304')).toBeVisible();
     await expect(page.locator('#gaest305')).toBeVisible();
 
-    // Check 16 Active Modules (DELD M1..M4, COA M1..M4, DS M1..M4, DBMS M1..M4)
+    // Check 18 Active Modules (Ethics M1..M2, DELD M1..M4, COA M1..M4, DS M1..M4, DBMS M1..M4)
     const activeCards = page.locator('.module-card:not(.locked)');
-    await expect(activeCards).toHaveCount(16);
+    await expect(activeCards).toHaveCount(18);
 
-    // Verify first Active Module Card (DELD M1) shows "0/11 completed" and NO green status dot
+    // Verify first Active Module Card (Ethics M1) shows "0/17 completed" and NO green status dot
     const firstActiveCard = activeCards.first();
-    await expect(firstActiveCard.locator('.card-status')).toHaveText('0/11 completed');
+    await expect(firstActiveCard.locator('.card-status')).toHaveText('0/17 completed');
     await expect(firstActiveCard.locator('.status-dot')).not.toBeAttached();
     await expect(page.locator('.module-card:not(.locked)')).not.toContainText(['Complete Syllabus']);
 
@@ -340,6 +341,16 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page.locator('.toc')).toBeVisible();
     await expect(page.locator('.toc a')).toHaveCount(21);
     await expect(page.locator('.fig svg').first()).toBeVisible();
+
+    // Ethics Module 1 & Module 2
+    await page.goto('/notes/ethics-module-1/');
+    await expect(page).toHaveTitle(/Ethics Module 1/);
+    await expect(page.locator('.toc')).toBeVisible();
+    await expect(page.locator('.toc a')).toHaveCount(17);
+    await page.locator('.notes-footer-nav a:has-text("Next: Ethics Module 2")').click();
+    await expect(page).toHaveURL(/notes\/ethics-module-2\//);
+    await expect(page).toHaveTitle(/Ethics Module 2/);
+    await expect(page.locator('.toc a')).toHaveCount(14);
 
     // Click All Modules back link
     await page.locator('.nav-back-link').click();

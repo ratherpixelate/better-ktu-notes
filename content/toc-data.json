@@ -1165,5 +1165,164 @@
       "title": "Likely questions",
       "group": "Revise"
     }
+  ],
+  "ethics-m1": [
+    {
+      "id": "t-pp",
+      "title": "What past papers asked",
+      "group": "Past papers"
+    },
+    {
+      "id": "t-eth",
+      "title": "Ethics, personal and professional",
+      "group": "Fundamentals of ethics"
+    },
+    {
+      "id": "t-prof",
+      "title": "Profession, professionalism and integrity",
+      "group": "Fundamentals of ethics"
+    },
+    {
+      "id": "t-dik",
+      "title": "Data, information and knowledge",
+      "group": "Technology and the digital revolution"
+    },
+    {
+      "id": "t-cyber",
+      "title": "Cybertrust, cybersecurity and data",
+      "group": "Technology and the digital revolution"
+    },
+    {
+      "id": "t-hightech",
+      "title": "High technologies: connecting people",
+      "group": "Technology and the digital revolution"
+    },
+    {
+      "id": "t-conflict",
+      "title": "Managing conflict and bargaining",
+      "group": "Workplace ethics"
+    },
+    {
+      "id": "t-conf",
+      "title": "Confidentiality",
+      "group": "Workplace ethics"
+    },
+    {
+      "id": "t-codes",
+      "title": "Codes of ethics",
+      "group": "Workplace ethics"
+    },
+    {
+      "id": "t-g1",
+      "title": "Basic concepts in gender studies",
+      "group": "Gender studies"
+    },
+    {
+      "id": "t-g2",
+      "title": "Stereotypes, disparity and discrimination",
+      "group": "Gender studies"
+    },
+    {
+      "id": "t-g3",
+      "title": "History of women in S&T",
+      "group": "Gender studies"
+    },
+    {
+      "id": "t-g4",
+      "title": "Gendered technologies and innovations",
+      "group": "Gender studies"
+    },
+    {
+      "id": "t-g5",
+      "title": "Equity, diversity, gender justice",
+      "group": "Gender studies"
+    },
+    {
+      "id": "t-g6",
+      "title": "Gender policy and empowerment",
+      "group": "Gender studies"
+    },
+    {
+      "id": "t-sheet",
+      "title": "One-page cheat sheet",
+      "group": "Revise"
+    },
+    {
+      "id": "t-qa",
+      "title": "Likely questions",
+      "group": "Revise"
+    }
+  ],
+  "ethics-m2": [
+    {
+      "id": "t-pp",
+      "title": "What past papers asked",
+      "group": "Past papers"
+    },
+    {
+      "id": "t-ee",
+      "title": "Environmental ethics: intro and history",
+      "group": "Environmental ethics"
+    },
+    {
+      "id": "t-theory",
+      "title": "Anthropocentrism, biocentrism, ecocentrism",
+      "group": "Environmental ethics"
+    },
+    {
+      "id": "t-wet",
+      "title": "Case: industrial project near wetland",
+      "group": "Environmental ethics"
+    },
+    {
+      "id": "t-se",
+      "title": "Sustainable engineering principles",
+      "group": "Sustainable engineering"
+    },
+    {
+      "id": "t-tbl",
+      "title": "Triple bottom line and metrics",
+      "group": "Sustainable engineering"
+    },
+    {
+      "id": "t-lca",
+      "title": "Life cycle analysis (LCA)",
+      "group": "Sustainable engineering"
+    },
+    {
+      "id": "t-eco",
+      "title": "Ecosystem: structure and functions",
+      "group": "Ecosystems and biodiversity"
+    },
+    {
+      "id": "t-bio",
+      "title": "Biodiversity and human impact",
+      "group": "Ecosystems and biodiversity"
+    },
+    {
+      "id": "t-ker",
+      "title": "Ecosystems of Kerala and India",
+      "group": "Ecosystems and biodiversity"
+    },
+    {
+      "id": "t-land",
+      "title": "Landscape ecology and urbanisation",
+      "group": "Landscape and urban ecology"
+    },
+    {
+      "id": "t-urb",
+      "title": "Sustainable urban planning",
+      "group": "Landscape and urban ecology"
+    },
+    {
+      "id": "t-sheet",
+      "title": "One-page cheat sheet",
+      "group": "Revise"
+    },
+    {
+      "id": "t-qa",
+      "title": "Likely questions",
+      "group": "Revise"
+    }
   ]
 }

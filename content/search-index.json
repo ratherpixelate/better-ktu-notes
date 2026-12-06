@@ -1,5 +1,386 @@
 [
   {
+    "id": "t-pp",
+    "title": "What past papers asked",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-pp",
+    "chips": [
+      "Likely exam"
+    ],
+    "subheadings": "",
+    "body": "Four papers were used: Nov 2025, Apr 2026, May 2026 and the KTU model paper. Part A is 6 compulsory questions of 3 marks. Part B has one 8-mark question (or 5+3 split) from each module, with a choice of two. Topics that repeat are the safest bets. Topic Where it came Marks Personal vs professional ethics Nov25 Q7, Apr26 Q1, May26 Q8a 8, 3, 5 Gender concepts, spectrum, stereotypes Nov25 Q2, May26 Q7 3, 8 Gendered technology (with example) Nov25 Q8a, Model Q2 5, 3 Women in science and technology Nov25 Q8b 3 Gender disparity: root causes and policy Apr26 Q8 8 Equity vs equality, measures for workplaces Model Q10 5+3 Data, information, knowledge and ethical data management Apr26 Q7 8 Data privacy and consent in an app Model Q9 8 Civic virtue (and corruption, professional ethics) May26 Q8b, Model Q1 3 Plagiarism Nov25 Q1 3 Collective bargaining and its stages May26 Q1 3 Tip Personal vs professional ethics and the gender topics came up in almost every paper. Learn those two first."
+  },
+  {
+    "id": "t-eth",
+    "title": "Ethics, personal ethics and professional ethics",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-eth",
+    "chips": [
+      "Define",
+      "Differentiate",
+      "Likely exam"
+    ],
+    "subheadings": "Personal ethics against professional ethics · Civic virtue · Respect for others",
+    "body": "Ethics The study of what is right and wrong in human conduct. Morals are the personal beliefs about right and wrong. Ethics is the systematic, often shared, set of principles behind them. Personal ethics against professional ethics Basis Personal ethics Professional ethics Source Family, culture, religion, upbringing, conscience Code of ethics of the profession, law, standards, employer policy Applies to Private life, all situations Work conduct, dealings with clients, employer, public Nature Informal, unwritten, differs person to person Formal, written, common to all members Enforcement Conscience, social approval Licensing body, disciplinary action, legal penalty Duty to Self, family, friends Public safety first, then client, employer, colleagues Example Telling the truth to a friend Not approving an unsafe design, refusing a bribe If they clash Personal values may differ from work duty Where public safety is at stake, the professional code should win Common mistake Do not say they are opposed. A good engineer needs both. Personal ethics gives the base values (honesty). Professional ethics turns them into rules for work. Civic virtue Civic virtue The habit of a citizen putting the common good before private interest : obeying laws, paying taxes, respecting public property, taking part in civic life, and speaking up against wrongdoing. How it reduces corruption: people refuse and report bribes; officials see public office as service, not profit; citizens demand transparency (RTI, audits); whistleblowers are protected and respected; a culture of honesty makes corruption socially unacceptable. Link to professional ethics: an engineer is also a citizen. Public safety, honest reporting, and refusing conflicts of interest are civic virtue applied at work. Examples: engineers who certify buildings honestly, contractors who do not use sub-standard materials, a citizen who refuses to pay a bribe for a licence. Respect for others Treating colleagues, clients and the public as persons with equal worth: listening, giving credit, avoiding discrimination and harassment, respecting privacy and differing views, and keeping promises."
+  },
+  {
+    "id": "t-prof",
+    "title": "Profession, professionalism and integrity",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-prof",
+    "chips": [
+      "Define",
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "Plagiarism (3 marks, Nov 2025) · A balanced outlook on law",
+    "body": "Profession An occupation that needs specialised knowledge and training , is licensed or regulated, serves the public, has a code of ethics , and is largely self-regulated (doctor, lawyer, engineer). Professionalism : behaving with competence, honesty, responsibility, punctuality and respect. It is how a person carries out the profession. Ingenuity : creative, resourceful problem solving. Diligence : careful, persistent effort and due care. Responsibility : owning the results of your work, including failures. Integrity : consistency between values and actions. In design : no hidden shortcuts, honest safety margins. In development : testing and honest reporting of defects. In research : no fabrication, falsification or plagiarism. Plagiarism (3 marks, Nov 2025) Plagiarism Using another person's words, ideas, data, code or design and presenting them as your own, without credit. Types: copying text, paraphrasing without citation, copying code or a design, self-plagiarism (reusing your own earlier work as new), fabricated citations. Why it is an ethical concern: it is dishonest, it steals credit, it breaks intellectual property and copyright law, it damages trust in research and the profession, and it can end a career. Avoiding it: cite sources, use quotation marks, keep notes of references, use licensed code and respect open-source licences, run a similarity check, give credit to team members. A balanced outlook on law Engineers must obey the law but should not treat law as the whole of ethics. Law is a minimum standard and can lag behind technology. A balanced view means: follow the law, ask whether an action is still right where the law is silent, and challenge unjust or unsafe rules through proper channels. Challenges: laws differ between countries, enforcement is uneven, and new technology (AI, data) moves faster than legislation. Case studies to quote Bhopal 1984 : methyl isocyanate leak from a Union Carbide plant, thousands died. Failures in safety maintenance, warning systems and management. It led to the Environment (Protection) Act 1986. Challenger 1986 : engineers warned about O-ring performance in cold weather but the launch went ahead. A standard example of public safety against schedule pressure."
+  },
+  {
+    "id": "t-dik",
+    "title": "Data, information and knowledge",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-dik",
+    "chips": [
+      "Define",
+      "Differentiate",
+      "Likely exam"
+    ],
+    "subheadings": "How they influence ethical data management (8 marks)",
+    "body": "From data to wisdom. Each level adds meaning, and each carries its own ethical duty. Data Information Knowledge Meaning Raw facts, numbers, symbols with no context Data that is organised and given context Information understood, linked with experience and used for decisions Example 35, 36, 38, 41 Chennai temperatures this week are rising Heat-wave risk is rising, so schedule outdoor work earlier Ethical issue Consent, privacy, accuracy, bias in collection Misleading presentation, selective reporting, misinformation Ownership, fair access, misuse, intellectual property Duty Collect only what is needed, with consent, store securely Report truthfully, do not distort Share responsibly, credit sources, protect from harm How they influence ethical data management (8 marks) Data stage: informed consent, purpose limitation, data minimisation, accuracy, secure storage, anonymisation. Information stage: honest processing, avoiding biased algorithms, no manipulation of results, transparency about methods. Knowledge stage: responsible use of insights (profiling, surveillance, automated decisions), accountability for outcomes, fair access, protecting vulnerable groups. Principles to state: privacy, consent, transparency, accountability, fairness, security, accuracy . The digital revolution makes data cheap to collect and impossible to fully take back once leaked, so ethical duties must be built in at design time (privacy by design)."
+  },
+  {
+    "id": "t-cyber",
+    "title": "Cybertrust, cybersecurity and data collection",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-cyber",
+    "chips": [
+      "Define",
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "Data collection and management · Model question: an app collecting data for public services (8 marks)",
+    "body": "Cybertrust Confidence that digital systems, services and the people running them are reliable, secure, and respect users' rights . It is built by security, privacy, transparency and accountability. Cybersecurity protects systems and data. Core aims, the CIA triad : Confidentiality (only authorised access), Integrity (data not altered), Availability (usable when needed). Threats: phishing, malware and ransomware, data breaches, identity theft, denial of service, insider misuse. Safeguards: encryption, strong authentication (multi-factor), access control, patching, backups, staff training, incident response plan. Data collection and management Collect only what is needed ( data minimisation ) and say why ( purpose limitation ). Get informed, free and specific consent , and allow withdrawal. Store securely, keep only as long as needed, delete on request, anonymise where possible. Law: in India the Information Technology Act 2000 and the Digital Personal Data Protection Act 2023 ; the Supreme Court recognised privacy as a fundamental right in Puttaswamy (2017) . Internationally the EU GDPR is the reference. Model question: an app collecting data for public services (8 marks) Ethical concern Safeguard Over-collection of personal data Collect the minimum, justify each field Consent not informed (long, hidden terms) Plain-language notice, separate opt-in, easy withdrawal Breach or leak Encryption in transit and at rest, access control, audits, breach notification Misuse for other purposes, profiling, surveillance Purpose limitation, role-based access, logging, no sale of data Bias and exclusion (people without phones or literacy) Offline alternatives, accessibility, test for bias Retention forever Retention limit, deletion policy, grievance officer Lack of accountability Named data owner, impact assessment, independent audit Writing tip Start with the principles (privacy, consent, security, transparency), give 4 concerns with a safeguard each as above, and end with the legal basis (DPDP Act 2023)."
+  },
+  {
+    "id": "t-hightech",
+    "title": "High technologies: connecting people and places",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-hightech",
+    "chips": [
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "",
+    "body": "High technologies (internet, mobile networks, social media, IoT, AI, e-governance, GPS) connect people and places and change how society works. Accessibility and benefits Social impacts and risks Telemedicine and online education reach remote areas Digital divide: those without devices, language or skills are left out E-governance and digital payments (UPI) cut delays and corruption Misinformation, cyberbullying, addiction, loss of privacy Remote work and online markets create jobs Automation can displace jobs, gig workers lack protection Assistive technology helps persons with disabilities Surveillance, algorithmic bias, e-waste and energy use Engineer's duty Design for accessibility (screen readers, regional languages, low bandwidth), test for bias, protect privacy, and consider the environmental cost of the product."
+  },
+  {
+    "id": "t-conflict",
+    "title": "Managing conflict and collective bargaining",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-conflict",
+    "chips": [
+      "Define",
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "Collective bargaining (3 marks, May 2026)",
+    "body": "Conflict A disagreement between people or groups over goals, resources, methods or values. It can be healthy if handled well. Types: interpersonal, within a team, between departments, between employer and employees, and conflicts of interest (personal gain against professional duty). Handling styles: avoiding, accommodating, competing, compromising, collaborating (win-win is best for most work disputes). Steps: identify the real issue, listen to all sides, find common interests, generate options, agree and follow up. Escalate to a mediator or the ethics committee if needed. Collective bargaining (3 marks, May 2026) Collective bargaining Negotiation between employer(s) and a union of employees to settle wages, hours, safety, benefits and working conditions, ending in a written collective agreement . Collective bargaining is a process. Textbooks list four to six stages. Give the order and a line for each. Preparation: each side collects data and fixes its demands and limits. Ground rules: agree who negotiates, where, when and how. Negotiation: demands and counter-proposals are discussed. Agreement: a compromise is reached and written down. Ratification: union members and management approve it. Implementation: the agreement is applied and monitored. Disputes go to grievance procedure or arbitration. Importance: protects workers' rights, reduces strikes, gives employers predictable costs. India: Trade Unions Act 1926 and the Industrial Disputes Act 1947 (now being brought under the Industrial Relations Code)."
+  },
+  {
+    "id": "t-conf",
+    "title": "Confidentiality",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-conf",
+    "chips": [
+      "Define",
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "",
+    "body": "Confidentiality The duty not to reveal private or proprietary information learned through work (client data, trade secrets, designs, personal records) without permission. Role in moral integrity: keeping trust is part of being honest and reliable. Breaking it harms clients and the profession. Covers trade secrets, client data, unpublished research, source code, and personal data. Usually protected by a non-disclosure agreement (NDA). Limits: confidentiality is not absolute. It may be broken when public safety is at risk, the law requires disclosure, or a crime is involved. Whistleblowing is then justified after using internal channels. Conflict of interest: using confidential information for personal gain (insider trading) is a violation."
+  },
+  {
+    "id": "t-codes",
+    "title": "Codes of ethics",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-codes",
+    "chips": [
+      "Define",
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "",
+    "body": "Code of ethics A written statement of the principles and rules of conduct that members of a profession agree to follow. Functions: guides decisions, protects the public, creates trust, gives a basis for discipline, supports an engineer who refuses an unethical order, and sets a common standard. Examples: IEEE Code of Ethics, NSPE Code, ACM Code, and the code of the Institution of Engineers (India). Common fundamentals: hold public safety, health and welfare paramount ; act honestly; be competent; avoid conflicts of interest; give credit; report violations; improve the profession. Limits Codes cannot cover every case, can conflict with each other, and have weak enforcement where membership is voluntary. Judgement is still needed."
+  },
+  {
+    "id": "t-g1",
+    "title": "Basic concepts in gender studies",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-g1",
+    "chips": [
+      "Define",
+      "Differentiate",
+      "Likely exam"
+    ],
+    "subheadings": "",
+    "body": "Term Meaning Sex Biological characteristics (chromosomes, hormones, anatomy) at birth: female, male, intersex Gender Social and cultural roles, behaviours and expectations attached to being a man, woman or another gender. Learned, changes over time and place Sexuality (sexual orientation) Whom a person is attracted to: heterosexual, homosexual, bisexual, asexual and others Gender identity A person's inner sense of their own gender, which may or may not match the sex assigned at birth Gender expression How a person shows gender outwardly: clothes, voice, behaviour Gender spectrum The view that gender is a range, not only the binary of man and woman. Includes transgender, non-binary, genderqueer, agender, gender-fluid people Cisgender / transgender Identity matches / does not match the sex assigned at birth Gender spectrum: beyond the binary Gender is not limited to two boxes. People may identify as man, woman, both, neither, or fluid . Examples: transgender woman, transgender man, non-binary, genderqueer, gender-fluid, agender, intersex (a sex variation). In India, hijra and other traditional communities are recognised. Common mistake Sex is biology, gender is social, sexuality is attraction, identity is self-understanding. They are four different things. Do not use them as synonyms in the answer."
+  },
+  {
+    "id": "t-g2",
+    "title": "Gender stereotypes, disparity and discrimination",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-g2",
+    "chips": [
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "Root causes of disparity · How stereotypes keep disparity going",
+    "body": "Gender stereotype A fixed, oversimplified belief about how men and women should behave or what they can do (for example, \"girls are poor at maths\", \"boys do not cry\", \"nursing is for women\"). Root causes of disparity Patriarchal social norms and son preference. Stereotypes in family, school books and media. Unequal access to resources and property, early marriage, safety concerns. Unpaid care work falling on women. Bias in hiring, promotion and pay, lack of role models. Weak enforcement of laws, under-representation in decision making. How stereotypes keep disparity going Area Effect Example Education Girls steered away from STEM, lower investment in girls' schooling, dropout at puberty without toilets or safe travel \"Engineering is for boys\" so fewer girls apply Employment Hiring and promotion bias, pay gap, glass ceiling, motherhood penalty, sexual harassment, men discouraged from care roles Women shortlisted less for site jobs Everyday life Restricted mobility, dress control, unequal household duties, violence Girls expected to be home before dark Transgender persons Stigma, family rejection, exclusion from jobs and schools Denied rented homes or interviews Result: lost talent, lower family income, and slower national development. Stereotypes also hurt men (pressure to earn and hide emotion). Remedies are in the policy section."
+  },
+  {
+    "id": "t-g3",
+    "title": "History of women in science and technology",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-g3",
+    "chips": [
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "",
+    "body": "Women have contributed throughout history but were often given little credit. Give 4 to 5 examples with the contribution. Name Contribution Ada Lovelace Wrote the first published algorithm for Babbage's Analytical Engine (1840s), often called the first programmer Marie Curie Pioneer of radioactivity, discovered polonium and radium, won Nobel Prizes in Physics (1903) and Chemistry (1911) Rosalind Franklin X-ray images of DNA that were key to finding its structure Grace Hopper Developed the first compiler and promoted COBOL Katherine Johnson NASA mathematician whose orbital calculations supported early US crewed space flights Anna Mani Indian meteorologist (born in Kerala), worked on solar radiation and wind-energy instruments at the India Meteorological Department E. K. Janaki Ammal Indian botanist (from Kerala), plant cytogenetics and sugarcane breeding, and a conservation voice in the Silent Valley debate Tessy Thomas Aerospace scientist (from Kerala), project director for Agni-IV and Agni-V missiles, known as the \"Missile Woman\" Kalpana Chawla Indian-born astronaut and aerospace engineer, flew on the Space Shuttle Columbia Writing tip Add one line on why women were hidden: barred from education and institutions, credit given to male colleagues, and fewer jobs and funding. Today women are still a minority in engineering."
+  },
+  {
+    "id": "t-g4",
+    "title": "Gendered technologies and innovations",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-g4",
+    "chips": [
+      "Define",
+      "Examples",
+      "Likely exam"
+    ],
+    "subheadings": "",
+    "body": "Gendered technology Technology whose design, use or impact reflects the needs, assumptions or biases of one gender , usually because it was designed mostly by and for men, or marketed along gender stereotypes. Example How it is gendered Car crash-test dummies Based on the average male body, so women have a higher injury risk in some crashes Voice assistants (Siri, Alexa) Default female voices reinforce the idea of women as servants Standard office temperature, PPE and tools Sized and set for men, so poorly fitting for many women Smartphones and pocket sizes Larger than many women's hands and pockets Menstrual hygiene products, period-tracking apps, low-cost sanitary pad machines Technology designed for women's needs, showing how inclusive design helps Kitchen and household appliances marketed to women Marketing assumes household work is women's job Remedy: diverse design teams, user testing with all genders, gender-disaggregated data, inclusive design standards. Innovations that closed gaps: low-cost sanitary pads (Arunachalam Muruganantham), mobile banking for women, safety apps. Writing tip Define it, give 3 examples (crash-test dummies, voice assistants, PPE), say why it matters, then say how to fix it. For a 3-mark answer: definition plus one example is enough."
+  },
+  {
+    "id": "t-g5",
+    "title": "Ethical values and practices: equity, diversity, gender justice",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-g5",
+    "chips": [
+      "Differentiate",
+      "Likely exam"
+    ],
+    "subheadings": "Measures to promote gender equity in workplaces (3 marks)",
+    "body": "Equality Equity Meaning Giving everyone the same resources or treatment Giving each person what they need to reach a fair outcome Focus Same input Fair outcome Example Same number of seats for all applicants Extra support such as hostel, transport, flexible hours, childcare so that women can actually use the seats Limit Ignores different starting points Needs careful judgement to avoid favouritism Diversity: presence of people of different genders, castes, abilities and backgrounds. Inclusion means they are heard and valued. Diverse teams make better, safer designs. Gender justice: fair treatment and removal of structural barriers so that all genders have equal rights, safety, dignity and opportunity. Measures to promote gender equity in workplaces (3 marks) Equal pay for equal work and transparent pay scales. Fair recruitment and promotion, blind screening, targets for women in leadership. Internal Committee for sexual harassment (POSH Act 2013), safe transport and workplace. Flexible hours, remote work, maternity and paternity leave, crèche. Mentoring, women in technical roles, gender sensitisation training. Inclusive facilities (toilets, restrooms) including for transgender employees."
+  },
+  {
+    "id": "t-g6",
+    "title": "Gender policy and empowerment initiatives",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-g6",
+    "chips": [
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "",
+    "body": "Law or policy What it does Constitution Articles 14, 15, 16, 21 Equality, no discrimination on grounds of sex, equal opportunity in public jobs, life and dignity. Article 15(3) permits special provisions for women Equal Remuneration Act 1976 (now in the Code on Wages) Equal pay for equal work Vishaka guidelines 1997 and POSH Act 2013 Prevention of sexual harassment at the workplace, Internal Committees Maternity Benefit (Amendment) Act 2017 26 weeks paid maternity leave, crèche for larger establishments NALSA v Union of India 2014 Supreme Court recognised transgender persons as a third gender and ordered welfare measures Transgender Persons (Protection of Rights) Act 2019 Bans discrimination in education, jobs and healthcare, and provides for identity certificate Navtej Singh Johar 2018 Decriminalised same-sex relations by reading down Section 377 Beti Bachao Beti Padhao (2015) Improve child sex ratio and girls' education Kerala: Kudumbashree and the 2015 State Transgender Policy Women's self-help and micro-enterprise network. Kerala was the first state to adopt a transgender policy Policy role Law sets the standard and punishes violations. Policy provides schemes, reservation, and funding. For 8 marks add that policy works only with enforcement, awareness, and changing social attitudes. This answers \"role of policy in reducing disparity\"."
+  },
+  {
+    "id": "t-sheet",
+    "title": "One-page cheat sheet",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-sheet",
+    "chips": [
+      "Revise the night before"
+    ],
+    "subheadings": "Ethics basics · Digital · Workplace · Gender terms · Gender issues · Laws",
+    "body": "Ethics basics Personal: informal, conscience. Professional: written code, public safety first Civic virtue = common good over self; cuts corruption via honesty, reporting, transparency Plagiarism = using others' work unacknowledged Digital Data → information → knowledge → wisdom CIA triad, consent, minimisation, purpose limitation DPDP Act 2023, IT Act 2000, Puttaswamy 2017 Workplace Collective bargaining: prepare, ground rules, negotiate, agree, ratify, implement Confidentiality is not absolute (public safety) Codes: IEEE, NSPE, IEI: safety paramount Gender terms Sex = biology, gender = social, sexuality = attraction Identity = inner sense, expression = outward Spectrum: beyond binary Gender issues Stereotypes → disparity in education, work, home Gendered tech: crash-test dummies, voice assistants, PPE Equity (need) vs equality (same) Laws POSH 2013, Maternity 2017 NALSA 2014, Transgender Act 2019 Kudumbashree, Kerala transgender policy 2015"
+  },
+  {
+    "id": "t-qa",
+    "title": "Likely questions with answer outlines",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-qa",
+    "chips": [
+      "Likely exam"
+    ],
+    "subheadings": "Compare personal and professional ethics. (8) · What is civic virtue? How does it reduce corruption? (3) · Explain plagiarism as an ethical concern. (3) · Differentiate data, information and knowledge. How do they influence ethical data management? (8) · App collecting data for public services: ethical concerns and safeguards. (8) · What is collective bargaining? State its stages. (3) · Role of confidentiality in moral integrity. (3) · Differentiate sex, gender, sexuality and gender spectrum. How do stereotypes sustain disparity? (8) · Root causes of gender disparity and the role of policy. (8) · Explain gendered technology with examples. (5) · Contributions of women in science and technology. (3) · Equity against equality, and workplace measures. (5+3) · Give examples of gender identities on the gender spectrum. (3)",
+    "body": "Compare personal and professional ethics. (8) Define both; table of source, scope, nature, enforcement, duty, example (see the ethics section); say both are needed; close with a conflict example (bribe or unsafe design). What is civic virtue? How does it reduce corruption? (3) Definition, 3 mechanisms (refusing bribes, reporting, demanding transparency), one example. Explain plagiarism as an ethical concern. (3) Define, one line on types, three harms, how to avoid. Differentiate data, information and knowledge. How do they influence ethical data management? (8) Table with example, then principles at each level (consent, accuracy, accountability). App collecting data for public services: ethical concerns and safeguards. (8) Concerns and safeguards table, law (DPDP Act 2023), privacy by design. What is collective bargaining? State its stages. (3) Definition, six stages in order, one line on importance. Role of confidentiality in moral integrity. (3) Definition, trust, limits (public safety, law, whistleblowing). Differentiate sex, gender, sexuality and gender spectrum. How do stereotypes sustain disparity? (8) Terms table, then stereotype effects table for education and employment, then remedies. Root causes of gender disparity and the role of policy. (8) Six causes, impact, laws and schemes table, enforcement and attitude change. Explain gendered technology with examples. (5) Definition, three examples, why it matters, remedy. Contributions of women in science and technology. (3) Four examples with one line each, include one Kerala name. Equity against equality, and workplace measures. (5+3) Table plus six measures. Give examples of gender identities on the gender spectrum. (3) Transgender, non-binary, genderqueer, gender-fluid, agender, intersex, cisgender for contrast."
+  },
+  {
+    "id": "t-pp",
+    "title": "What past papers asked",
+    "badge": "ETHICS M2",
+    "url": "/notes/ethics-module-2/#t-pp",
+    "chips": [
+      "Likely exam"
+    ],
+    "subheadings": "",
+    "body": "Module 2 usually gives one 8-mark question (or a 5+3 split) plus 2 to 3 short Part A questions. Repeated topics are marked below. Topic Where it came Marks Environmental ethics, importance, theories Nov25 Q9, Apr26 Q2, May26 Q2 8, 3, 3 Three ethical lenses applied to a wetland project Model Q11 8 Sustainable engineering (definition, three dimensions, scope, differences) Nov25 Q3, Apr26 Q10 3, 8 Triple bottom line and sustainability metrics Apr26 Q9, Model Q3 5+3, 3 Life cycle analysis, Kerala example May26 Q9, Model Q12 8, 5+3 Ecosystem structure and functions, why important May26 Q10, Nov25 Q10b 8, 3 Biodiversity, importance, human impact Nov25 Q4, Model Q4 3, 3 Ecosystems of Kerala (two examples) Nov25 Q10b 3 Sustainable urban planning and green infrastructure Nov25 Q10a 5 Tip LCA and environmental ethics theories are the repeat 8-markers. Know the TBL figure and one Kerala example for each."
+  },
+  {
+    "id": "t-ee",
+    "title": "Environmental ethics: definition, importance, history",
+    "badge": "ETHICS M2",
+    "url": "/notes/ethics-module-2/#t-ee",
+    "chips": [
+      "Define",
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "Why it is important · Historical development",
+    "body": "Environmental ethics The branch of ethics that studies the moral relationship between humans and the natural environment , including whether nature has value of its own and what duties humans have to nature and to future generations. Why it is important Guides decisions on development, resource use and pollution so that damage is not justified only by profit. Protects the rights of future generations (intergenerational equity) and of other species. Supports environmental justice, since poor communities often suffer most from pollution and disasters. Gives engineers a basis to weigh cost, safety and ecological impact in design. Builds responsibility and sustainable lifestyle, and supports laws and policy. Historical development Year Event 1949 Aldo Leopold, A Sand County Almanac : the land ethic 1962 Rachel Carson, Silent Spring , on pesticides, starts the modern movement 1970s Chipko movement in India (1973), Arne Naess coins \"deep ecology\" (1973) 1972 UN Stockholm Conference on the Human Environment 1980s Silent Valley protest in Kerala saves the forest from a hydroelectric project (national park 1984) 1987 Brundtland Report, Our Common Future , defines sustainable development 1992 Rio Earth Summit: Agenda 21, UNFCCC, Convention on Biological Diversity 2015 UN Sustainable Development Goals and the Paris Agreement"
+  },
+  {
+    "id": "t-theory",
+    "title": "Key philosophical theories: anthropocentrism, biocentrism, ecocentrism",
+    "badge": "ETHICS M2",
+    "url": "/notes/ethics-module-2/#t-theory",
+    "chips": [
+      "Differentiate",
+      "Likely exam"
+    ],
+    "subheadings": "",
+    "body": "Anthropocentrism Biocentrism Ecocentrism Centre of value Humans All living beings Whole ecosystems and ecological processes Intrinsic value Only humans. Nature has instrumental value (use to us) Every living thing has intrinsic value Species, ecosystems, rivers and soil too View of nature Resource for human needs Living things have a right to life and flourishing Humans are one part of a connected community Thinkers Aristotle, Kant (traditional views) Albert Schweitzer (\"reverence for life\"), Paul Taylor Aldo Leopold (land ethic), Arne Naess (deep ecology) Example of decision Build a dam if it benefits people Avoid killing animals for needless uses Protect a wetland as a whole system Weakness Ignores the environment's own worth, can justify exploitation Hard to value a species or a river that is not \"alive\"; conflicts between individuals Can seem to put ecosystems above individual humans Deep ecology (Naess): all life has equal intrinsic value, humans must reduce impact. Land ethic (Leopold): \"A thing is right when it tends to preserve the integrity, stability and beauty of the biotic community.\" Sustainable development is a practical middle path: human needs met without harming future generations (Brundtland, 1987). Common mistake Do not define anthropocentrism as \"caring about humans\". It means humans are the only source of moral value. A weak anthropocentric view still protects nature, but only because humans depend on it."
+  },
+  {
+    "id": "t-wet",
+    "title": "Case: industrial project near a wetland (three lenses)",
+    "badge": "ETHICS M2",
+    "url": "/notes/ethics-module-2/#t-wet",
+    "chips": [
+      "Apply",
+      "Likely exam"
+    ],
+    "subheadings": "Balanced decision",
+    "body": "Model paper (8 marks): a new industry promises jobs but threatens a wetland. Apply the three lenses and recommend a decision. Lens Assessment Anthropocentric Jobs, income and local growth against loss of fishing, flood control, drinking water and health. If the wetland serves human needs, destroying it harms people in the long run Biocentric Birds, fish and plants have the right to live. Habitat loss, pollution and species deaths are unacceptable moral harm Ecocentric The wetland is a system that stores floods, filters water, recycles nutrients. Breaking it damages the whole region, and its worth is not only in human use Balanced decision Do a rigorous Environmental Impact Assessment with public hearing (EIA Notification 2006). Prefer an alternate site, or a cleaner design with zero liquid discharge, buffer zone and setback. If it goes ahead: strict conditions, monitoring, compensation and rehabilitation, local jobs, and a wetland restoration fund. Apply the precautionary principle : lack of full certainty is not a reason to allow serious damage. Decide on this reasoning: protect the core wetland, allow only low-impact development. Kerala link Wetlands such as Vembanad-Kol, Ashtamudi and Sasthamkotta are Ramsar sites. Reclamation and discharge there is a live ethical issue."
+  },
+  {
+    "id": "t-se",
+    "title": "Sustainable engineering: definition, scope, principles",
+    "badge": "ETHICS M2",
+    "url": "/notes/ethics-module-2/#t-se",
+    "chips": [
+      "Define",
+      "Differentiate",
+      "Likely exam"
+    ],
+    "subheadings": "Three dimensions · Scope · Principles · Against traditional engineering",
+    "body": "Sustainable development Development that meets the needs of the present without compromising the ability of future generations to meet their own needs (Brundtland, 1987). Sustainable engineering Designing and operating products, processes and systems so that they use resources efficiently, minimise waste and pollution, protect ecosystems, and remain economically and socially acceptable over their whole life. Three dimensions Environmental: protect air, water, soil, biodiversity and the climate. Economic: viable, affordable, creates jobs and long-term value. Social: health, safety, equity, community well-being, fair access. Scope Energy: renewables, efficiency. Water and waste: treatment, reuse, zero waste. Materials and manufacturing: eco-design, circular economy, cleaner production. Buildings and infrastructure: green buildings, resilient design. Transport and cities: low-carbon mobility, planning. Agriculture, IT and products across their life cycle. Principles Design for the whole life cycle . Prevent waste rather than treat it. Use renewable inputs and conserve energy. Design for reuse, repair, recycling . Protect biodiversity . Consider social equity and future generations. Use local materials and appropriate technology. Think in systems and measure performance. Against traditional engineering Traditional engineering Sustainable engineering Focus Cost, function, speed Cost, function, plus environment and society Time horizon Short term, until sale or completion Whole life cycle and future generations Resources Linear: take, make, dispose Circular: reduce, reuse, recycle Waste Treated at the end of the pipe Designed out at the start Success measure Profit and performance Triple bottom line, impacts, sustainability metrics Stakeholders Client and employer Public, communities, ecosystems, future generations"
+  },
+  {
+    "id": "t-tbl",
+    "title": "Triple bottom line and sustainability metrics",
+    "badge": "ETHICS M2",
+    "url": "/notes/ethics-module-2/#t-tbl",
+    "chips": [
+      "Define",
+      "Draw",
+      "Likely exam"
+    ],
+    "subheadings": "Sustainability metrics",
+    "body": "Triple bottom line (TBL) A framework by John Elkington (1994) that judges a project on three results: people (social), planet (environmental) and profit (economic) , not profit alone. Triple bottom line. Sustainability sits where all three overlap. Dimension What is measured Example indicator Economic (profit) Cost, jobs, income, lifetime value Net present value, local jobs created Social (people) Health, safety, equity, community Accident rate, access to services, gender balance Environmental (planet) Resource use, emissions, waste, biodiversity CO2e, water use, waste generated Sustainability metrics Sustainability metrics Measurable indicators used to track and compare environmental, social and economic performance, so that progress is based on numbers. Carbon footprint: total greenhouse gas emissions in kg or tonnes of CO2-equivalent. Water footprint: litres of fresh water used to make a product or by a person. Ecological footprint: land and sea area needed to supply resources and absorb waste (global hectares). Energy intensity: energy used per unit of output. Waste diversion rate, recycled content (%) , material intensity. Social: Human Development Index, injury rate, employment. Writing tip For \"name any two metrics\" write carbon footprint and water footprint, each with unit and a one-line meaning."
+  },
+  {
+    "id": "t-lca",
+    "title": "Life cycle analysis (LCA)",
+    "badge": "ETHICS M2",
+    "url": "/notes/ethics-module-2/#t-lca",
+    "chips": [
+      "Define",
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "How LCA helps engineers decide · Kerala example (illustrative)",
+    "body": "Life cycle analysis (assessment) A systematic method to measure the environmental impacts of a product, process or service across its whole life , from raw material extraction to disposal (\"cradle to grave\"), following ISO 14040 and 14044. The four LCA phases. Goal and scope: state the purpose, the functional unit (for example, 1 kg of packaging, 1 km driven) and the system boundary. Life cycle inventory: list all inputs (materials, energy, water) and outputs (emissions, waste) at every stage. Impact assessment: convert the inventory into impacts: climate change (CO2e), acidification, eutrophication, water use, toxicity. Interpretation: find hot spots, compare alternatives, check uncertainty, and recommend. Life stages assessed: raw material extraction, manufacture, packaging and transport, use, and end of life (reuse, recycling, disposal). Variants: cradle-to-gate, cradle-to-grave, cradle-to-cradle. How LCA helps engineers decide Shows where the biggest impact is, so effort is not wasted on the wrong stage. Compares alternatives fairly (material A against material B). Avoids \"burden shifting\" such as cutting emissions in use but raising them in manufacture. Supports eco-design, eco-labels, procurement and policy, and cuts cost through material and energy savings. Gives numbers to defend a green choice. Kerala example (illustrative) Compare a plastic bag, a paper bag and a jute or cloth bag , or clay or fly-ash bricks against laterite blocks for a house. LCA of coir products: coir is renewable, uses little energy, and biodegrades, so coir mats and geotextiles for slope protection beat synthetic mats on carbon and end of life. The numbers in a real LCA would come from a software such as SimaPro or OpenLCA. Limits Needs good data, results depend on the boundary chosen, time-consuming, and does not cover social cost by itself."
+  },
+  {
+    "id": "t-eco",
+    "title": "Ecosystem: structure and functions",
+    "badge": "ETHICS M2",
+    "url": "/notes/ethics-module-2/#t-eco",
+    "chips": [
+      "Define",
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "Structure · Functions · Why understanding the functions matters for conservation",
+    "body": "Ecosystem A community of living organisms interacting with each other and with the non-living environment in a particular area, as a functional unit. Examples: forest, pond, wetland, coral reef, cropland. Structure Abiotic: sunlight, temperature, water, soil, air, minerals. Biotic: producers (green plants, algae), consumers (herbivores, carnivores, omnivores), decomposers (bacteria, fungi). Food chains and food webs, trophic levels , and ecological pyramids of number, biomass and energy. Energy flow. Only about 10 percent of energy passes up to the next trophic level. Functions Energy flow (one way, from the sun through food chains). Nutrient cycling (carbon, nitrogen, phosphorus, water cycles). Primary productivity (production of biomass). Decomposition and soil formation. Regulation : climate, floods, pollination, pest control, water purification. Succession and homeostasis (stability). Why understanding the functions matters for conservation Shows how species depend on each other, so removing one (a keystone species) can collapse a system. Helps predict effects of pollution, deforestation and climate change. Guides restoration, protected areas, wetland and forest management. Ecosystem services (food, water, flood control, carbon storage, recreation) have huge economic value that is lost when ecosystems are damaged. Supports EIA, planning and sustainable resource use."
+  },
+  {
+    "id": "t-bio",
+    "title": "Biodiversity: importance and human impact",
+    "badge": "ETHICS M2",
+    "url": "/notes/ethics-module-2/#t-bio",
+    "chips": [
+      "Define",
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "Why biodiversity matters (ecosystem stability, 3 marks) · Human impact on ecosystems and biodiversity loss",
+    "body": "Biodiversity The variety of life at three levels: genetic diversity (within a species), species diversity and ecosystem diversity . Why biodiversity matters (ecosystem stability, 3 marks) Stability and resilience: many species perform similar roles, so if one is lost, another keeps the function (insurance effect). Diverse systems recover faster from drought, disease or pests. Ecosystem services: pollination, soil fertility, water cleaning, carbon storage. Resources: food, medicines, timber, genetic material for crops. Cultural and ethical value. Tourism and livelihoods. Example: mixed forests resist pest outbreaks better than single-species plantations. In Kerala, mangroves and diverse paddy fields protect coasts and fisheries. Human impact on ecosystems and biodiversity loss Cause Example Habitat loss and fragmentation Clearing forest for plantations, roads, housing, reclaiming wetlands Overexploitation Overfishing, poaching, illegal logging, sand mining Pollution Pesticides, plastics, sewage, industrial effluent, eutrophication Invasive species Water hyacinth in backwaters, Mikania and Senna spectabilis in forests Climate change Coral bleaching, shifting ranges, extreme rainfall Population and consumption growth More land, food, energy and waste A memory aid is HIPPO : Habitat loss, Invasive species, Pollution, Population, Overharvesting. Conservation: in situ (national parks, sanctuaries, biosphere reserves, Ramsar sites) and ex situ (botanical gardens, gene banks, zoos), Biological Diversity Act 2002, community participation. India has four biodiversity hotspots, one of them the Western Ghats and Sri Lanka ."
+  },
+  {
+    "id": "t-ker",
+    "title": "Ecosystems of Kerala and India",
+    "badge": "ETHICS M2",
+    "url": "/notes/ethics-module-2/#t-ker",
+    "chips": [
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "Major threats in Kerala (3 marks)",
+    "body": "Ecosystem Where in Kerala Significance Western Ghats forests (evergreen, shola-grassland, moist deciduous) Silent Valley, Periyar, Eravikulam, Wayanad, Idukki Biodiversity hotspot, UNESCO World Heritage Site (2012), source of 41 west-flowing rivers, rain regulation Backwaters and lagoons Vembanad (Ramsar), Ashtamudi (Ramsar) Fisheries, tourism, flood buffer, bird habitat Freshwater lakes and wetlands Sasthamkotta (Ramsar), Kole lands, Kuttanad Drinking water, paddy, bird habitat Mangroves Kannur, Kozhikode, Ernakulam Coast protection, nursery for fish Rivers 44 rivers (Periyar, Bharathapuzha, Pamba) Water, power, silt, transport Coastal and marine 590 km of coast Fisheries and livelihood Agro-ecosystems Paddy, coconut, spice gardens, Pokkali fields Food, local livelihood, home gardens Major threats in Kerala (3 marks) Encroachment and reclamation of wetlands , paddy conversion, and backwater pollution. Deforestation, quarrying and construction on slopes , causing landslides (as in 2018 and the 2024 Wayanad landslide). Pollution : plastic and sewage in rivers and backwaters. Climate change : extreme rain and floods (2018), sea-level rise, coastal erosion. Invasive species , sand mining , and human-wildlife conflict. Writing tip For \"name three threats\" pick the three above in bold, one line each. For \"two ecosystems of Kerala\", write Western Ghats forests and Vembanad backwaters, with one line of significance."
+  },
+  {
+    "id": "t-land",
+    "title": "Landscape ecology and urbanisation",
+    "badge": "ETHICS M2",
+    "url": "/notes/ethics-module-2/#t-land",
+    "chips": [
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "Urbanisation and its environmental impact",
+    "body": "Landscape ecology The study of how the spatial pattern of land uses and habitats affects ecological processes and species across a large area. Elements: patches (habitat areas), corridors (strips linking patches, like forest corridors and riverbanks), matrix (dominant surrounding land use). Key ideas: fragmentation (large habitats split into small isolated ones), edge effect , connectivity (corridors let species move), scale and heterogeneity. Principles: protect large core patches, keep corridors, keep buffers, limit edges, restore degraded links. Urbanisation and its environmental impact Impact Cause Loss of green cover and habitat Land conversion for housing and roads Urban heat island Concrete, asphalt, less vegetation, waste heat Flooding Impervious surfaces reduce infiltration, drains blocked, wetlands filled Air and noise pollution Vehicles, industry, construction Water stress and pollution High demand, sewage and runoff Waste Large quantities of mixed waste Energy and carbon emissions Buildings and transport"
+  },
+  {
+    "id": "t-urb",
+    "title": "Sustainable urban planning and green infrastructure",
+    "badge": "ETHICS M2",
+    "url": "/notes/ethics-module-2/#t-urb",
+    "chips": [
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "Core elements of sustainable urban planning",
+    "body": "Core elements of sustainable urban planning Compact, mixed-use development so that work, homes and services are near each other (short trips, less sprawl). Public transport, walking and cycling (transit oriented development). Energy-efficient, green buildings and renewable energy. Integrated water (rainwater harvesting, reuse) and waste (segregation, composting) systems. Protection of wetlands, trees, and open space; flood and disaster resilient design. Affordable housing, inclusion and safety; public participation; land use zoning. Green infrastructure A network of natural and semi-natural features planned into cities to provide environmental and social benefits, such as parks, street trees, green roofs, wetlands and rain gardens. Element Benefit Green roofs and walls Cool buildings, absorb rain, habitat Rain gardens and bioswales Hold and filter storm water Permeable pavements Rain soaks into the ground, groundwater recharge Urban forests, parks, street trees Shade, cooler air, carbon storage, better health Constructed wetlands and restored ponds Treat waste water, flood storage, wildlife Green corridors Connect habitats, safe cycling and walking Kerala link Keeping ponds (kulams), Kole wetlands and canals (as in Kochi's canal restoration) are low-cost green infrastructure for flood control. Many town plans now include rooftop rain harvesting."
+  },
+  {
+    "id": "t-sheet",
+    "title": "One-page cheat sheet",
+    "badge": "ETHICS M2",
+    "url": "/notes/ethics-module-2/#t-sheet",
+    "chips": [
+      "Revise the night before"
+    ],
+    "subheadings": "Env ethics · Sustainable engg · TBL and metrics · LCA · Ecosystem · Biodiversity · Kerala · Urban",
+    "body": "Env ethics Moral relation between humans and nature Anthro (humans) · Bio (all life) · Eco (whole system) Leopold land ethic, Naess deep ecology Brundtland 1987, Silent Valley, Chipko Sustainable engg Meets present needs without harming future ones 3 dims: environmental, economic, social Whole life cycle, prevent waste, renewables Against traditional: short term, cost only TBL and metrics Elkington 1994: People, Planet, Profit Carbon footprint (kg CO2e), water footprint (L), ecological footprint (gha) Energy intensity, waste diversion LCA ISO 14040/44, cradle to grave Goal and scope, inventory, impact, interpretation Finds hot spots, avoids burden shifting Ecosystem Abiotic + producers, consumers, decomposers Functions: energy flow, nutrient cycle, productivity, decomposition, regulation 10 percent energy rule Biodiversity Genetic, species, ecosystem Stability, services, resources HIPPO threats, hotspot: Western Ghats Kerala Western Ghats, Vembanad, Ashtamudi, Sasthamkotta, mangroves, Kole Threats: wetland loss, landslides, plastic, invasives, climate Urban Compact, mixed-use, transit Green roofs, bioswales, permeable paving, urban forest Heat island, flooding"
+  },
+  {
+    "id": "t-qa",
+    "title": "Likely questions with answer outlines",
+    "badge": "ETHICS M2",
+    "url": "/notes/ethics-module-2/#t-qa",
+    "chips": [
+      "Likely exam"
+    ],
+    "subheadings": "What is environmental ethics? Explain key philosophical theories. (8) · Differentiate anthropocentrism and ecocentrism. (3) · Apply the three lenses to an industrial project near a wetland. (8) · What is sustainable engineering? Explain its three dimensions. (3) · Concept, scope and principles of sustainable engineering; how do they differ from traditional approaches? (8) · Explain the triple bottom line. What is sustainability metrics? Name two. (5+3) · Explain LCA in detail and how it supports decisions. (8) · How can LCA help design sustainable products? Kerala example. (5+3) · Explain ecosystem structure and functions. Why is their understanding important? (8) · Why is biodiversity essential for ecosystem stability? Example. (3) · Define biodiversity and explain human impact on biodiversity loss. (3) · Name three major threats to Kerala ecosystems. (3) · Core elements of sustainable urban planning and green infrastructure. (5) · Define ecosystem. Mention two ecosystems in Kerala. (3)",
+    "body": "What is environmental ethics? Explain key philosophical theories. (8) Define, why important, then the three-theory table with thinkers (Leopold, Naess, Schweitzer), plus weakness of each. End with sustainable development as a middle path. Differentiate anthropocentrism and ecocentrism. (3) Two columns: centre of value, intrinsic value, example, thinker. Apply the three lenses to an industrial project near a wetland. (8) Table of the three lenses, then a balanced decision (EIA, alternate site, precautionary principle, conditions). What is sustainable engineering? Explain its three dimensions. (3) Definition, environmental, economic, social with one example each. Concept, scope and principles of sustainable engineering; how do they differ from traditional approaches? (8) Definition, scope list, principles, comparison table. Explain the triple bottom line. What is sustainability metrics? Name two. (5+3) Elkington, three Ps, figure. Metrics definition, carbon footprint and water footprint. Explain LCA in detail and how it supports decisions. (8) Definition, four phases, life stages, benefits, limits, Kerala example. How can LCA help design sustainable products? Kerala example. (5+3) Hot spots, comparison, avoid burden shifting, eco-design; coir against synthetic, or bag comparison. Explain ecosystem structure and functions. Why is their understanding important? (8) Structure (abiotic, biotic), figure, functions list, conservation reasons, ecosystem services. Why is biodiversity essential for ecosystem stability? Example. (3) Insurance effect, resilience, services, example mixed forest or mangroves. Define biodiversity and explain human impact on biodiversity loss. (3) Three levels, then HIPPO with examples. Name three major threats to Kerala ecosystems. (3) Wetland reclamation, deforestation and landslides, pollution, or climate change. Core elements of sustainable urban planning and green infrastructure. (5) Compact mixed-use, transit, green buildings, water and waste, resilience; green infrastructure table. Define ecosystem. Mention two ecosystems in Kerala. (3) Definition and Western Ghats forests plus Vembanad backwaters."
+  },
+  {
     "id": "t-abs",
     "title": "Digital abstraction",
     "badge": "DELD M1",

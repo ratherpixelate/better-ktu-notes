@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ratherpixelate.github.io/better-ktu-notes/sitemap.xml
+Sitemap: https://ratherpixelate.github.io/better-ktu-notes/site-map.xml
