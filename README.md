@@ -30,7 +30,7 @@ Each module page includes:
 | :--- | :--- |
 | Framework | Next.js 16 (App Router, static export) |
 | Language | TypeScript, React 19 |
-| Search | Fuse.js — 206 indexed topics, `Ctrl+K` / `⌘K` |
+| Search | Hybrid (Fuse.js + full-text) — 258 indexed topics, `Ctrl+K` / `⌘K` |
 | Styling | Hand-written CSS, no component library |
 | Testing | Playwright, 12 E2E tests |
 | Hosting | GitHub Pages via GitHub Actions CI/CD |
@@ -51,6 +51,8 @@ better-ktu-notes/
 │   ├── app/
 │   │   ├── layout.tsx           # Root layout, metadata, fonts
 │   │   ├── page.tsx             # Home — progress dashboard
+│   │   ├── privacy/             # Privacy Policy
+│   │   ├── terms/               # Terms of Use & Academic Disclaimer
 │   │   └── notes/[slug]/page.tsx
 │   ├── components/
 │   │   ├── home/                # ModuleCard, ProgressOverview, SubjectSection
@@ -59,8 +61,10 @@ better-ktu-notes/
 │   │   └── search/              # SearchModal
 │   ├── hooks/                   # useRevisionProgress, useTheme
 │   └── styles/globals.css       # All styles — tokens, layout, typography
+├── scripts/
+│   └── build-search-index.mjs   # Prebuild full-text search index generator
 ├── tests/e2e.spec.ts            # Playwright end-to-end suite
-├── public/                      # Static assets, sitemap, redirects
+├── public/                      # Static assets, site-map.xml, redirects
 └── .github/workflows/deploy.yml # CI/CD pipeline
 ```
 
