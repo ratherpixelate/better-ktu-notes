@@ -41,9 +41,9 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page.locator('#pbitt304')).toBeVisible();
     await expect(page.locator('#gaest305')).toBeVisible();
 
-    // Check 18 Active Modules (Ethics M1..M2, DELD M1..M4, COA M1..M4, DS M1..M4, DBMS M1..M4)
+    // Check 20 Active Modules (Ethics M1..M4, DELD M1..M4, COA M1..M4, DS M1..M4, DBMS M1..M4)
     const activeCards = page.locator('.module-card:not(.locked)');
-    await expect(activeCards).toHaveCount(18);
+    await expect(activeCards).toHaveCount(20);
 
     // Verify first Active Module Card (Ethics M1) shows "0/17 completed" and NO green status dot
     const firstActiveCard = activeCards.first();
@@ -342,7 +342,7 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page.locator('.toc a')).toHaveCount(21);
     await expect(page.locator('.fig svg').first()).toBeVisible();
 
-    // Ethics Module 1 & Module 2
+    // Ethics Module 1..4
     await page.goto('/notes/ethics-module-1/');
     await expect(page).toHaveTitle(/Ethics Module 1/);
     await expect(page.locator('.toc')).toBeVisible();
@@ -351,6 +351,16 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page).toHaveURL(/notes\/ethics-module-2\//);
     await expect(page).toHaveTitle(/Ethics Module 2/);
     await expect(page.locator('.toc a')).toHaveCount(14);
+    await page.locator('.notes-footer-nav a:has-text("Next: Ethics Module 3")').click();
+    await expect(page).toHaveURL(/notes\/ethics-module-3\//);
+    await expect(page).toHaveTitle(/Ethics Module 3/);
+    await expect(page.locator('.toc a')).toHaveCount(14);
+    await expect(page.locator('.fig svg').first()).toBeVisible();
+    await page.locator('.notes-footer-nav a:has-text("Next: Ethics Module 4")').click();
+    await expect(page).toHaveURL(/notes\/ethics-module-4\//);
+    await expect(page).toHaveTitle(/Ethics Module 4/);
+    await expect(page.locator('.toc a')).toHaveCount(12);
+    await expect(page.locator('.fig svg').first()).toBeVisible();
 
     // Click All Modules back link
     await page.locator('.nav-back-link').click();

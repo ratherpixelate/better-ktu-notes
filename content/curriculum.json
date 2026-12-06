@@ -26,6 +26,26 @@
           "storageKey": "ethics-m2-revised",
           "totalTopics": 14,
           "href": "/notes/ethics-module-2/"
+        },
+        {
+          "num": 3,
+          "slug": "module-3",
+          "title": "Water, Waste, Circular Economy and Mobility",
+          "desc": "Hydrology and water cycle, water scarcity & pollution, sustainable water management, environmental flow, zero waste strategies, circular economy, degrowth, and sustainable mobility & E-mobility.",
+          "status": "active",
+          "storageKey": "ethics-m3-revised",
+          "totalTopics": 14,
+          "href": "/notes/ethics-module-3/"
+        },
+        {
+          "num": 4,
+          "slug": "module-4",
+          "title": "Energy, Climate and Policy",
+          "desc": "Renewable energy sources (solar, wind, hydro, biomass), climate change science & impacts, mitigation/adaptation/resilience, environmental policies & agreements, and engineering ethics in policy.",
+          "status": "active",
+          "storageKey": "ethics-m4-revised",
+          "totalTopics": 12,
+          "href": "/notes/ethics-module-4/"
         }
       ]
     },

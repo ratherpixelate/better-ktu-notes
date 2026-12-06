@@ -185,6 +185,24 @@ const NOTES_CONFIG: Record<string, NoteConfig> = {
     totalTopics: 14,
     tocKey: 'ethics-m2',
   },
+  'ethics-module-3': {
+    slug: 'ethics-module-3',
+    moduleCode: 'UCHUT347 · Module 3',
+    title: 'Ethics Module 3: Water, Waste, Circular Economy and Mobility',
+    desc: 'Hydrology and water cycle, water scarcity & pollution, sustainable water management, environmental flow, zero waste strategies, circular economy, degrowth, and sustainable mobility & E-mobility.',
+    storageKey: 'ethics-m3-revised',
+    totalTopics: 14,
+    tocKey: 'ethics-m3',
+  },
+  'ethics-module-4': {
+    slug: 'ethics-module-4',
+    moduleCode: 'UCHUT347 · Module 4',
+    title: 'Ethics Module 4: Energy, Climate and Policy',
+    desc: 'Renewable energy sources (solar, wind, hydro, biomass), climate change science & impacts, mitigation/adaptation/resilience, environmental policies & agreements, and engineering ethics in policy.',
+    storageKey: 'ethics-m4-revised',
+    totalTopics: 12,
+    tocKey: 'ethics-m4',
+  },
 };
 
 export async function generateStaticParams() {

@@ -1324,5 +1324,139 @@
       "title": "Likely questions",
       "group": "Revise"
     }
+  ],
+  "ethics-m3": [
+    {
+      "id": "t-pp",
+      "title": "What past papers asked",
+      "group": "Past papers"
+    },
+    {
+      "id": "t-hyd",
+      "title": "Hydrology and the water cycle",
+      "group": "Hydrology and water management"
+    },
+    {
+      "id": "t-scar",
+      "title": "Water scarcity and pollution",
+      "group": "Hydrology and water management"
+    },
+    {
+      "id": "t-wm",
+      "title": "Sustainable water management",
+      "group": "Hydrology and water management"
+    },
+    {
+      "id": "t-ef",
+      "title": "Environmental flow and disasters",
+      "group": "Hydrology and water management"
+    },
+    {
+      "id": "t-zw",
+      "title": "Zero waste: principles, strategies",
+      "group": "Zero waste"
+    },
+    {
+      "id": "t-zwcase",
+      "title": "Zero-waste cases & campus plan",
+      "group": "Zero waste"
+    },
+    {
+      "id": "t-ce",
+      "title": "Circular economy",
+      "group": "Circular economy and degrowth"
+    },
+    {
+      "id": "t-dg",
+      "title": "Degrowth principles",
+      "group": "Circular economy and degrowth"
+    },
+    {
+      "id": "t-mob",
+      "title": "Transport impacts on climate",
+      "group": "Mobility and sustainable transport"
+    },
+    {
+      "id": "t-smob",
+      "title": "Sustainable transport & E-mobility",
+      "group": "Mobility and sustainable transport"
+    },
+    {
+      "id": "t-kmob",
+      "title": "Kerala town mobility plan",
+      "group": "Mobility and sustainable transport"
+    },
+    {
+      "id": "t-sheet",
+      "title": "One-page cheat sheet",
+      "group": "Revise"
+    },
+    {
+      "id": "t-qa",
+      "title": "Likely questions",
+      "group": "Revise"
+    }
+  ],
+  "ethics-m4": [
+    {
+      "id": "t-pp",
+      "title": "What past papers asked",
+      "group": "Past papers"
+    },
+    {
+      "id": "t-re",
+      "title": "Renewable energy sources",
+      "group": "Renewable energy"
+    },
+    {
+      "id": "t-rein",
+      "title": "Renewable energy in India",
+      "group": "Renewable energy"
+    },
+    {
+      "id": "t-rek",
+      "title": "Scaling renewables in Kerala",
+      "group": "Renewable energy"
+    },
+    {
+      "id": "t-cc",
+      "title": "Climate change science & evidence",
+      "group": "Climate change"
+    },
+    {
+      "id": "t-cci",
+      "title": "Impacts of climate change",
+      "group": "Climate change"
+    },
+    {
+      "id": "t-eng",
+      "title": "Mitigate, adapt, build resilience",
+      "group": "Climate change"
+    },
+    {
+      "id": "t-pol",
+      "title": "Environmental policies & agreements",
+      "group": "Policies and regulations"
+    },
+    {
+      "id": "t-role",
+      "title": "Engineers and ethics in policy",
+      "group": "Policies and regulations"
+    },
+    {
+      "id": "t-case",
+      "title": "Case studies and future directions",
+      "group": "Case studies and future directions"
+    },
+    {
+      "id": "t-sheet",
+      "title": "One-page cheat sheet",
+      "group": "Revise"
+    },
+    {
+      "id": "t-qa",
+      "title": "Likely questions",
+      "group": "Revise"
+    }
   ]
 }
