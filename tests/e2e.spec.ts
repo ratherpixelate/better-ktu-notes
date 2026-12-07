@@ -45,9 +45,9 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     const activeCards = page.locator('.module-card:not(.locked)');
     await expect(activeCards).toHaveCount(20);
 
-    // Verify first Active Module Card (Ethics M1) shows "0/17 completed" and NO green status dot
+    // Verify first Active Module Card (Ethics M1) shows "0/21 completed" and NO green status dot
     const firstActiveCard = activeCards.first();
-    await expect(firstActiveCard.locator('.card-status')).toHaveText('0/17 completed');
+    await expect(firstActiveCard.locator('.card-status')).toHaveText('0/21 completed');
     await expect(firstActiveCard.locator('.status-dot')).not.toBeAttached();
     await expect(page.locator('.module-card:not(.locked)')).not.toContainText(['Complete Syllabus']);
 
@@ -346,15 +346,15 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await page.goto('/notes/ethics-module-1/');
     await expect(page).toHaveTitle(/Ethics Module 1/);
     await expect(page.locator('.toc')).toBeVisible();
-    await expect(page.locator('.toc a')).toHaveCount(17);
+    await expect(page.locator('.toc a')).toHaveCount(21);
     await page.locator('.notes-footer-nav a:has-text("Next: Ethics Module 2")').click();
     await expect(page).toHaveURL(/notes\/ethics-module-2\//);
     await expect(page).toHaveTitle(/Ethics Module 2/);
-    await expect(page.locator('.toc a')).toHaveCount(14);
+    await expect(page.locator('.toc a')).toHaveCount(16);
     await page.locator('.notes-footer-nav a:has-text("Next: Ethics Module 3")').click();
     await expect(page).toHaveURL(/notes\/ethics-module-3\//);
     await expect(page).toHaveTitle(/Ethics Module 3/);
-    await expect(page.locator('.toc a')).toHaveCount(14);
+    await expect(page.locator('.toc a')).toHaveCount(17);
     await expect(page.locator('.fig svg').first()).toBeVisible();
     await page.locator('.notes-footer-nav a:has-text("Next: Ethics Module 4")').click();
     await expect(page).toHaveURL(/notes\/ethics-module-4\//);

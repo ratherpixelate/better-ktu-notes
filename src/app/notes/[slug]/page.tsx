@@ -173,7 +173,7 @@ const NOTES_CONFIG: Record<string, NoteConfig> = {
     title: 'Ethics Module 1: Ethics, Technology and Gender',
     desc: 'Fundamentals of ethics, profession and professionalism, integrity, plagiarism, digital revolution, cybertrust, managing conflict, confidentiality, codes of ethics, and gender studies.',
     storageKey: 'ethics-m1-revised',
-    totalTopics: 17,
+    totalTopics: 21,
     tocKey: 'ethics-m1',
   },
   'ethics-module-2': {
@@ -182,7 +182,7 @@ const NOTES_CONFIG: Record<string, NoteConfig> = {
     title: 'Ethics Module 2: Environmental Ethics and Ecology',
     desc: 'Environmental ethics theories, sustainable engineering, triple bottom line, LCA, ecosystems & biodiversity, and landscape & urban ecology.',
     storageKey: 'ethics-m2-revised',
-    totalTopics: 14,
+    totalTopics: 16,
     tocKey: 'ethics-m2',
   },
   'ethics-module-3': {
@@ -191,7 +191,7 @@ const NOTES_CONFIG: Record<string, NoteConfig> = {
     title: 'Ethics Module 3: Water, Waste, Circular Economy and Mobility',
     desc: 'Hydrology and water cycle, water scarcity & pollution, sustainable water management, environmental flow, zero waste strategies, circular economy, degrowth, and sustainable mobility & E-mobility.',
     storageKey: 'ethics-m3-revised',
-    totalTopics: 14,
+    totalTopics: 17,
     tocKey: 'ethics-m3',
   },
   'ethics-module-4': {

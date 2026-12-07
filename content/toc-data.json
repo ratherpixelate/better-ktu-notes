@@ -1243,6 +1243,26 @@
       "group": "Gender studies"
     },
     {
+      "id": "t-ed",
+      "title": "Gender disparity in education",
+      "group": "More from the course notes"
+    },
+    {
+      "id": "t-aibias",
+      "title": "Bias in AI & medical tech",
+      "group": "More from the course notes"
+    },
+    {
+      "id": "t-gx",
+      "title": "Gender equity & empowerment",
+      "group": "More from the course notes"
+    },
+    {
+      "id": "t-tech2",
+      "title": "Extra: cybertrust & conflict",
+      "group": "More from the course notes"
+    },
+    {
       "id": "t-sheet",
       "title": "One-page cheat sheet",
       "group": "Revise"
@@ -1315,6 +1335,16 @@
       "group": "Landscape and urban ecology"
     },
     {
+      "id": "t-tblx",
+      "title": "Examples and metrics to quote",
+      "group": "More from the course notes"
+    },
+    {
+      "id": "t-ecox",
+      "title": "Extra: ecosystems & landscape",
+      "group": "More from the course notes"
+    },
+    {
       "id": "t-sheet",
       "title": "One-page cheat sheet",
       "group": "Revise"
@@ -1385,6 +1415,21 @@
       "id": "t-kmob",
       "title": "Kerala town mobility plan",
       "group": "Mobility and sustainable transport"
+    },
+    {
+      "id": "t-wx1",
+      "title": "Water: pollution, treatment, drought",
+      "group": "More from the course notes"
+    },
+    {
+      "id": "t-zwx",
+      "title": "Zero waste & circular: extras",
+      "group": "More from the course notes"
+    },
+    {
+      "id": "t-mobx",
+      "title": "Mobility: extra points",
+      "group": "More from the course notes"
     },
     {
       "id": "t-sheet",

@@ -188,6 +188,54 @@
     "body": "Law or policy What it does Constitution Articles 14, 15, 16, 21 Equality, no discrimination on grounds of sex, equal opportunity in public jobs, life and dignity. Article 15(3) permits special provisions for women Equal Remuneration Act 1976 (now in the Code on Wages) Equal pay for equal work Vishaka guidelines 1997 and POSH Act 2013 Prevention of sexual harassment at the workplace, Internal Committees Maternity Benefit (Amendment) Act 2017 26 weeks paid maternity leave, crèche for larger establishments NALSA v Union of India 2014 Supreme Court recognised transgender persons as a third gender and ordered welfare measures Transgender Persons (Protection of Rights) Act 2019 Bans discrimination in education, jobs and healthcare, and provides for identity certificate Navtej Singh Johar 2018 Decriminalised same-sex relations by reading down Section 377 Beti Bachao Beti Padhao (2015) Improve child sex ratio and girls' education Kerala: Kudumbashree and the 2015 State Transgender Policy Women's self-help and micro-enterprise network. Kerala was the first state to adopt a transgender policy Policy role Law sets the standard and punishes violations. Policy provides schemes, reservation, and funding. For 8 marks add that policy works only with enforcement, awareness, and changing social attitudes. This answers \"role of policy in reducing disparity\"."
   },
   {
+    "id": "t-ed",
+    "title": "Gender disparity in education: causes and solutions",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-ed",
+    "chips": [
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "Solutions",
+    "body": "Enrolment gaps: girls and transgender students are under-represented in STEM. Dropout: early marriage, domestic duties, lack of safety in school and on the way. Poor infrastructure: no separate toilets, unsafe hostels and transport. Curricula and teaching that repeat gender roles and stereotypes. Social attitudes, son preference, and few female role models or teachers in technical subjects. Solutions Gender-sensitive training for teachers. Inclusive curriculum reform that removes stereotypes and includes women's contributions. Targeted scholarships , hostels and safe transport. Awareness campaigns that challenge social norms. Mentoring and bridge or coding bootcamps for girls and transgender students; complaint and counselling cells. Writing tip Structure for 8 or 9 marks: causes (enrolment, dropout, infrastructure, curriculum), effects (lost talent, unequal careers), solutions (the four above), then policy support."
+  },
+  {
+    "id": "t-aibias",
+    "title": "Bias in technology: algorithms, AI and medical devices",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-aibias",
+    "chips": [
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "How engineers can ensure fairness in design",
+    "body": "Many algorithms , especially in AI and machine learning, learn from biased datasets and give unfair results. Example: facial recognition tools can be less accurate for women and for people with darker skin. Medical technology and trials have often centred on male physiology, so diagnosis and dosing can fit women poorly. Voice assistants, safety gear and crash-test dummies are other examples (see gendered technologies). How engineers can ensure fairness in design Use diverse and representative datasets and check them for bias. Test the product across genders, ages and skin tones before release. Keep diverse design teams and involve users from affected groups. Be transparent about limits, allow audit and appeal, and monitor after release. Follow codes of ethics and apply gender audits."
+  },
+  {
+    "id": "t-gx",
+    "title": "Gender equity practices and empowerment initiatives",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-gx",
+    "chips": [
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "",
+    "body": "Values: equity (fair treatment that recognises different needs), diversity, inclusion, justice (correct past discrimination and prevent future bias). Gender justice stands on fairness, representation, non-discrimination and equity , and needs systemic reforms: inclusive education, fair workplaces and supportive law. Ethical practices (3 marks): gender-balanced hiring, zero tolerance for harassment, mentorship for under-represented groups, gender audits to find gaps. Empowerment initiatives: reservation in education and jobs, skill-development schemes and STEM bootcamps, entrepreneurship funding and training, leadership development, resource centres, gender budgeting , and transparent monitoring for accountability. Legal protection against discrimination and sexual harassment (see the policy table)."
+  },
+  {
+    "id": "t-tech2",
+    "title": "Extra points: cybertrust, high technology and conflict",
+    "badge": "ETHICS M1",
+    "url": "/notes/ethics-module-1/#t-tech2",
+    "chips": [
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "",
+    "body": "Cybertrust is the confidence people place in the reliability and integrity of digital systems, that their data will not be misused or exposed. It is important because without it people stop using digital services. Cybersecurity (encryption, firewalls, protocols) supports it. Failures cause identity theft, financial loss and damaged reputation . Ethical data management: privacy, consent, freedom from bias, security . High technologies such as AI, robotics and blockchain bring benefit but can widen inequality. Remedies: accessibility for all, closing the digital divide , and upskilling and reskilling for workers facing job displacement . Conflict resolution works through open communication, mutual respect and shared ethical values . Conflict should be approached constructively, not avoided. Collective bargaining needs both sides to act in good faith and avoid exploitation or coercion. Personal against professional: a professional may have to put legal and ethical codes ahead of personal belief, for example a person opposed to nuclear energy working on a nuclear project must still follow the professional duty of safety and honesty. Civic virtue in engineering: following laws, protecting public safety and contributing to social welfare, such as volunteering expertise for local infrastructure or refusing to cut corners on a public project. Respect for others: dignity for all regardless of gender, race, religion or status, including community feedback in rural projects. Professionalism includes punctuality, ethical judgement, competence and continuous learning. Challenger shows that being legally compliant is not enough; ethics needs moral courage and whistleblowing."
+  },
+  {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
     "badge": "ETHICS M1",
@@ -359,6 +407,30 @@
     "body": "Core elements of sustainable urban planning Sustainable urban planning Designing cities that meet human needs without compromising environmental health—integrating social equity, economic feasibility, and ecological responsibility through green and blue spaces, clean transit, and climate-resilient infrastructure. Compact, mixed-use development so that work, homes and services are near each other (short trips, less sprawl). Public transport, walking and cycling (transit oriented development). Energy-efficient, green buildings and renewable energy. Integrated water (rainwater harvesting, reuse) and waste (segregation, composting) systems. Protection of wetlands, trees, and open space; flood and disaster resilient design. Affordable housing, inclusion and safety; public participation; land use zoning. Green infrastructure A network of natural and semi-natural features planned into cities to provide ecosystem services—such as parks, street trees, green roofs, wetlands and rain gardens. Unlike conventional gray infrastructure (concrete roads, pipes, storm drains), it uses vegetation and soil to manage rainwater, cool air, and support biodiversity. Element Benefit Green roofs and walls Cool buildings, absorb rain, habitat Rain gardens and bioswales Hold and filter storm water Permeable pavements Rain soaks into the ground, groundwater recharge Urban forests, parks, street trees Shade, cooler air, carbon storage, better health Constructed wetlands and restored ponds Treat waste water, flood storage, wildlife Rainwater harvesting systems Collect and store rainwater for reuse, cutting freshwater demand and runoff Green corridors Connect habitats, safe cycling and walking Kerala link Keeping ponds (kulams), Kole wetlands and canals (as in Kochi's canal restoration) are low-cost green infrastructure for flood control. Many town plans now include rooftop rain harvesting."
   },
   {
+    "id": "t-tblx",
+    "title": "Examples and metrics to quote",
+    "badge": "ETHICS M2",
+    "url": "/notes/ethics-module-2/#t-tblx",
+    "chips": [
+      "Examples",
+      "Likely exam"
+    ],
+    "subheadings": "More metrics",
+    "body": "Dimension Example Economic Solar panels cost more at first but save electricity and cut fuel dependence over time Social Footbridges linking remote tribal villages to schools and health centres improve inclusion Environmental Green buildings with rainwater harvesting, natural ventilation and eco-friendly materials save water and energy More metrics Embodied energy: total energy needed to make a material, including mining, processing, transport and manufacture. Aluminium has high embodied energy compared with wood. Environmental impact factor: a combined index of pollution, toxicity, recyclability and ecological damage, used in product design, planning and material choice. Water footprint example: growing rice needs more water than millets. Carbon footprint example: cutting diesel use cuts a project's footprint. LCA example Plastic cups against paper cups: plastic leaves non-biodegradable waste, paper may need more energy and water to make. LCA shows the better choice for a given context. LCA also supports eco-labels, green certification, material selection and policy. Sustainable engineering example A rural water purification system should be judged on affordability, ease of maintenance and long-term effect on the village and its ecosystem, not only efficiency."
+  },
+  {
+    "id": "t-ecox",
+    "title": "Extra points: ecosystems, biodiversity and landscape",
+    "badge": "ETHICS M2",
+    "url": "/notes/ethics-module-2/#t-ecox",
+    "chips": [
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "",
+    "body": "Ecosystems are terrestrial (forests, grasslands, deserts) or aquatic (freshwater ponds and lakes, marine oceans and reefs), and can be human-influenced (farmland, urban parks). Extra ecosystem function: habitat services , giving shelter, food and breeding grounds. Regulatory functions include purifying water, controlling floods, stabilising climate and regulating disease. India is one of the 17 mega-diverse countries . More biodiversity threats: monoculture farming (loses genetic diversity, crops become vulnerable to pests), poaching and illegal wildlife trade , dams and mining. Western Ghats endemics: lion-tailed macaque, Nilgiri tahr, Malabar civet . Coral reefs (Gulf of Mannar, Lakshadweep) are productive but suffer bleaching when seas warm. Mangroves shield the coast against erosion and tsunamis, nurse fish and absorb carbon. Wetlands such as Vembanad and Ashtamudi support migratory birds, recharge groundwater and control floods. Environmental ethics: humans are caretakers, not owners , of the Earth. Anthropocentric thought dominated before the 20th century, and environmental ethics widened the moral circle to animals, ecosystems and rivers. Landscape ecology helps plan land use so that roads and development do not break key ecological networks. The matrix controls connectivity between habitats. Common mistake Mangroves in Kerala are found in places such as Kannur (Kunhimangalam), Kozhikode and Ernakulam. Kuttanad is known for below-sea-level paddy fields and backwaters, so do not write it as a mangrove site."
+  },
+  {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
     "badge": "ETHICS M2",
@@ -503,7 +575,7 @@
       "Likely exam"
     ],
     "subheadings": "",
-    "body": "Impact Details Climate Transport emits about a quarter of energy-related CO2 globally, mostly from road vehicles using petrol and diesel Air pollution PM2.5, NOx, CO, hydrocarbons cause asthma, heart disease and smog Noise Traffic noise harms health and sleep Land use and habitat Roads, parking, highways fragment habitats and consume land Resource use Oil dependence, metals, tyres and brake dust Water pollution Oil leaks and road runoff Society Congestion, accidents, time loss, inequity for non-car users, heat island Waste End-of-life vehicles and tyres Kerala High vehicle ownership, congested narrow roads and rising air pollution in cities such as Kochi. Road accidents are a major cause of death."
+    "body": "Impact Details Climate Transport is a major source of emissions (roughly 16 percent of global greenhouse gases by one count, about a quarter of energy-related CO2 by another), mostly from road vehicles using petrol and diesel Air pollution PM2.5, NOx, CO, hydrocarbons cause asthma, heart disease and smog Noise Traffic noise harms health and sleep Land use and habitat Roads, parking, highways fragment habitats and consume land Resource use Oil dependence, metals, tyres and brake dust Water pollution Oil leaks and road runoff Society Congestion, accidents, time loss, inequity for non-car users, heat island Waste End-of-life vehicles and tyres Kerala High vehicle ownership, congested narrow roads and rising air pollution in cities such as Kochi. Road accidents are a major cause of death."
   },
   {
     "id": "t-smob",
@@ -529,6 +601,42 @@
     ],
     "subheadings": "",
     "body": "Model paper (8 marks): rapid motorisation worsens air pollution. Suggest options for medium-sized Kerala towns. Option Why it suits Kerala towns Environmental benefit Safe footpaths, pedestrian zones, cycle lanes Dense town centres, short trips Cuts short car and two-wheeler trips, no emissions Electric city buses (KSRTC) with feeders Town to ward connectivity, existing bus culture Lower tailpipe emissions per passenger E-autos, e-rickshaws and bike sharing for the last mile Many autos already Replaces petrol and diesel autos Park-and-ride at town edge, parking pricing Narrow centres Less traffic and idling EV charging points Supports EV uptake Cleaner air Use waterways and canals where present Kerala has an extensive waterway network Low-emission transport, Water Metro model Compact planning, mixed use Avoids ribbon development Shorter trips Writing tip Open with air pollution causes (petrol and diesel vehicles, congestion), give 5 options with a benefit each, add a line on funding and policy (state EV policy, urban transport authority), and end with benefits: cleaner air, fewer accidents, lower carbon."
+  },
+  {
+    "id": "t-wx1",
+    "title": "Water: pollution types, treatment, irrigation and drought",
+    "badge": "ETHICS M3",
+    "url": "/notes/ethics-module-3/#t-wx1",
+    "chips": [
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "Treatment stages and efficient irrigation",
+    "body": "Kerala paradox: about 3,000 mm of rain a year, nearly double the national average, yet summer scarcity, because the terrain is steep, runoff is quick and groundwater storage is limited. Sand mining removes the riverbed that stores water: rivers such as Chalakudy and Bharathapuzha (Nila) run dry or turn into pools in summer. Base flow is groundwater discharge that keeps rivers flowing in the dry season. Pollution Meaning Example Point source From an identifiable outlet Industrial effluent into the Periyar at Eloor Non-point source Diffuse, from wide areas, hard to regulate Fertiliser and pesticide runoff into backwaters Biological Pathogens from untreated sewage: cholera, typhoid Sewage in rivers Chemical Heavy metals, pesticides that bioaccumulate Mercury, chromium at Eloor Nutrient (eutrophication) Excess nitrogen and phosphorus cause algal blooms, oxygen loss, fish death Backwaters Thermal Hot water from power plants lowers dissolved oxygen Power plant discharge Microplastics Plastic particles under 5 mm in water Rivers, groundwater Treatment stages and efficient irrigation Stage Process Removes Primary Physical settling Suspended solids, floating matter Secondary Biological treatment with bacteria Dissolved organic matter, BOD Tertiary Chemical or advanced filtration Nutrients, pathogens, remaining contaminants Irrigation Efficiency (approx.) Flood 40 to 50 percent Sprinkler 70 to 80 percent Drip 90 to 95 percent Agriculture uses about 70 percent of global freshwater. Israel reuses most of its treated wastewater for farming. Rainwater harvesting types: rooftop, surface runoff (check dams, percolation ponds) and recharge pits. Kerala has made rooftop harvesting mandatory for larger new buildings. Watershed management: afforestation upstream, contour bunding and terracing, check dams, regulating sand mining and quarrying. Attappady watershed restoration in Palakkad is a Kerala example. Droughts: meteorological (low rain), hydrological (low river and groundwater), agricultural (low soil moisture), socio-economic (shortage affects people and economy). Kerala 2018 floods: widely reported factors include unusually heavy rain, many dams opening at once (reports say 35 dams), floodplain encroachment, degraded forests and impervious surfaces. Treat the exact dam count as approximate. E-flow shortfall effects: fish cannot migrate, sediment stops, deltas erode, saltwater enters estuaries, wetlands dry and downstream communities lose water."
+  },
+  {
+    "id": "t-zwx",
+    "title": "Zero waste and circular economy: extra points",
+    "badge": "ETHICS M3",
+    "url": "/notes/ethics-module-3/#t-zwx",
+    "chips": [
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "Circular economy principles and strategies · Degrowth: extra points",
+    "body": "Six Rs: Refuse, Reduce, Reuse, Repair, Recycle, Rot. Recycling aluminium saves roughly 95 percent of the energy of new production. Zero waste means designing towards zero and diverting 90 percent or more from landfill, not literally producing no waste. Other principles: precaution, EPR (producers responsible for end of life), resource recovery, and systems thinking (waste is a symptom of poor design). Kamikatsu: about 1,500 residents sort waste into 45 categories, a reuse centre sells repaired goods, about 80 percent diverted from landfill, no incinerator. Alappuzha: no land for a landfill, so waste is handled at source. Aerobic composting bins for households (compost in around 40 days), biogas plants for restaurants and hostels, separate dry waste collection. Reports credit it with cutting waste reaching the municipal system by more than 80 percent, with tens of thousands of households composting. Lesson: decentralised, community-scale solutions can beat large central plants where space is tight. Circular economy principles and strategies Three principles (Ellen MacArthur Foundation): design out waste and pollution; keep products and materials in use (maintain, reuse, remanufacture, recycle in order of value); regenerate natural systems. Biological cycle (compost, anaerobic digestion) and technical cycle (reuse, repair, remanufacture, recycle). Strategy Meaning Example Design for disassembly Parts easy to separate, repair, reuse Fairphone with replaceable camera, battery and screen Product as a service Sell the function, keep ownership Rolls-Royce power by the hour, Philips light as a service Industrial symbiosis One firm's waste is another's input Kalundborg, Denmark (steam, fly ash, gas, sludge exchanged); Naroda estate, Ahmedabad (partial) Remanufacturing Restore used parts to new specification Caterpillar Cat Reman (reported about 85 percent less energy) Reverse logistics Bring used products back to the maker LPG cylinders in India: leased, returned, refilled Degrowth: extra points Austerity Degrowth Goal Cut public spending to balance budgets Reduce material and energy throughput Wellbeing Usually lowers it, burden on the poor Aims to raise it: more time, less pollution, more equality Context Financial policy Ecological and social change Circular economy Degrowth Growth Accepted within circular flows Questions growth as a goal Focus How materials flow How much is produced and consumed Tools Design, technology, business models Policy, culture, redistribution Limit Can be used for greenwashing Politically difficult Arguments: GDP measures activity, not wellbeing (a flood that needs rebuilding raises GDP); green growth has not delivered absolute decoupling; planetary boundaries are real. Engineers in this view prefer durability and repair, build for sufficiency, ask whether a project is needed, and measure wellbeing. Example debated in Kerala: the Silverline (K-Rail) project, where critics asked whether upgrading existing rail would meet the need at lower ecological cost."
+  },
+  {
+    "id": "t-mobx",
+    "title": "Mobility: extra points",
+    "badge": "ETHICS M3",
+    "url": "/notes/ethics-module-3/#t-mobx",
+    "chips": [
+      "Explain",
+      "Likely exam"
+    ],
+    "subheadings": "",
+    "body": "Road accidents kill about 1.35 million people a year worldwide (WHO). Kerala has one of India's highest vehicle densities. Note on the transport share: some sources say transport is about 16 percent of global greenhouse emissions, others about a quarter of energy-related CO2. Quote one with its basis. Public transit: Kochi Metro opened in 2017 and uses substantial solar power; the Kochi Water Metro uses electric hybrid boats to link island communities. Exact fleet and ridership numbers change, so avoid precise figures in the exam. Non-motorised transport needs safe continuous footpaths and cycle tracks, protected crossings, shade, last-mile links and secure cycle parking. Missing infrastructure, not lack of preference, keeps people in vehicles. Transit oriented development: dense mixed use near stations, less parking. Kerala's ribbon development makes it hard but not impossible. Integration Meaning Kerala example Physical Easy transfer between modes Metro and Water Metro link at Vyttila Ticketing and fare One ticket or card, unified fares Kochi common card (partial) Schedule Timed connections Mostly absent Information Real-time information across modes KSRTC app, map apps (partial) EV type Description Example BEV Fully electric, grid charged Tata Nexon EV PHEV Motor plus engine, plug-in Toyota Prius Prime HEV Engine with electric assist, no plug Toyota Prius FCEV Hydrogen fuel cell Toyota Mirai E-bus, e-truck Heavy electric vehicles KSRTC e-buses EV benefit depends on the grid: coal-heavy grid gives a small gain, renewable electricity gives near-zero lifecycle emissions. Develop EVs and renewables together. Challenges: upfront cost, range anxiety, charging points, grid load, battery waste, lithium, cobalt and nickel supply. Kerala EV policy 2019 aimed at one million EVs by 2022 with incentives; KSEB is setting up charging stations. Global models: Curitiba (BRT pioneer), Amsterdam (over 60 percent of central trips by bicycle after decades of investment), Singapore (Certificate of Entitlement auctions to control car ownership). Upcoming in India: metro expansion, national electric bus programme, hydrogen buses piloted in Leh, proposed hyperloop (stalled)."
   },
   {
     "id": "t-sheet",

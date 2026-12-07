@@ -10,12 +10,12 @@ Exam-focused study notes for the **KTU 2024 Scheme, Semester 3**. Every page is 
 
 | Subject | Code | Modules live | Topics |
 | :--- | :--- | :---: | :---: |
-| Engineering Ethics & Sustainable Dev | UCHUT347 | 4 / 4 | 57 |
+| Engineering Ethics & Sustainable Dev | UCHUT347 | 4 / 4 | 66 |
 | Computer Organisation & Architecture | PCITT302 | 4 / 4 | 48 |
 | Data Structures | PCITT303 | 4 / 4 | 56 |
 | Database Management Systems | PBITT304 | 4 / 4 | 41 |
 | Digital Electronics & Logic Design | GAEST305 | 4 / 4 | 53 |
-| **Total** | | **20 / 20** | **255** |
+| **Total** | | **20 / 20** | **264** |
 
 Each module page includes:
 
@@ -30,7 +30,7 @@ Each module page includes:
 | :--- | :--- |
 | Framework | Next.js 16 (App Router, static export) |
 | Language | TypeScript, React 19 |
-| Search | Hybrid (Fuse.js + full-text) — 284 indexed topics, `Ctrl+K` / `⌘K` |
+| Search | Hybrid (Fuse.js + full-text) — 293 indexed topics, `Ctrl+K` / `⌘K` |
 | Styling | Hand-written CSS, no component library |
 | Testing | Playwright, 12 E2E tests |
 | Hosting | GitHub Pages via GitHub Actions CI/CD |
