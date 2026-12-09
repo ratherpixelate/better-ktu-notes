@@ -4,6 +4,7 @@ import { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
 import { useTheme } from '@/hooks/useTheme';
+import { SemesterDropdown } from './SemesterDropdown';
 
 const SearchModal = dynamic(
   () => import('@/components/search/SearchModal').then((mod) => mod.SearchModal),
@@ -60,6 +61,8 @@ export function Navbar({ currentSubject, currentModule }: NavbarProps) {
           </Link>
 
           <div className="nav-actions">
+            <SemesterDropdown />
+
             <button
               className="search-trigger"
               onClick={() => setIsSearchOpen(true)}

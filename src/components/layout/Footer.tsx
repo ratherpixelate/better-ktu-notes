@@ -22,19 +22,24 @@ export function Footer() {
             <span className="footer-brand-name">BetterKTUNotes</span>
           </div>
           <p className="footer-tagline">
-            Syllabus-aligned revision notes, derivations, and university PYQ patterns for KTU 2024 Scheme Semester 3.
+            Syllabus-aligned study notes, derivations, and university PYQ patterns for the KTU 2024 Scheme.
           </p>
           <div className="footer-meta-tags">
             <span className="footer-pill">KTU 2024 Scheme</span>
-            <span className="footer-pill">S3 IT &amp; CSE</span>
+            <span className="footer-pill">S1–S8 B.Tech</span>
             <span className="footer-pill">Zero Tracking</span>
           </div>
         </div>
 
-        {/* Subjects Navigation Column */}
+        {/* Subjects & Semesters Column */}
         <div className="footer-col">
-          <h4 className="footer-heading">Subjects</h4>
+          <h4 className="footer-heading">Semester 3</h4>
           <ul className="footer-nav-list">
+            <li>
+              <Link href="/s3/">
+                <span className="footer-code">S3</span>All Semester 3 Subjects
+              </Link>
+            </li>
             <li>
               <Link href="/s3/ethics/">
                 <span className="footer-code">UCHUT347</span>Engineering Ethics

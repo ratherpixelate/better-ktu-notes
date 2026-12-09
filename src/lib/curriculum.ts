@@ -179,3 +179,20 @@ export function getAllModuleParams(): {
   }
   return params;
 }
+
+/** Return the most recently updated active modules across all semesters. */
+export function getRecentModules(limit = 4): ResolvedModule[] {
+  const active: ResolvedModule[] = [];
+  for (const semester of SEMESTERS) {
+    for (const subject of semester.subjects) {
+      for (const mod of subject.modules) {
+        if (mod.status === 'active') {
+          active.push({ semester, subject, module: mod });
+        }
+      }
+    }
+  }
+  return active
+    .sort((a, b) => b.module.lastUpdated.localeCompare(a.module.lastUpdated))
+    .slice(0, limit);
+}

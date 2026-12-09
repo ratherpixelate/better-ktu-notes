@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 import { getAllSemesterParams, getSemester } from '@/lib/curriculum';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
 import { ProgressOverview } from '@/components/home/ProgressOverview';
-import { SubjectSection } from '@/components/home/SubjectSection';
+import { BranchFilter } from '@/components/home/BranchFilter';
 
 interface SemesterPageProps {
   params: Promise<{
@@ -64,20 +64,7 @@ export default async function SemesterPage({ params }: SemesterPageProps) {
         <>
           <ProgressOverview semSlug={semester.slug} />
 
-          <section className="subjects-container" aria-label={`${semester.label} Subjects`}>
-            {semester.subjects.map((sub) => (
-              <SubjectSection
-                key={sub.code}
-                semSlug={semester.slug}
-                code={sub.code}
-                slug={sub.slug}
-                name={sub.name}
-                credits={sub.credits}
-                branches={sub.branches}
-                modules={sub.modules}
-              />
-            ))}
-          </section>
+          <BranchFilter semSlug={semester.slug} subjects={semester.subjects} />
         </>
       ) : (
         <section className="semester-empty-card">

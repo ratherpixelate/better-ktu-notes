@@ -16,6 +16,7 @@ interface NoteShellProps {
   lastUpdated?: string;
   syllabusVersion?: string;
   reportTitle?: string;
+  seoTitle?: string;
   children: React.ReactNode;
 }
 
@@ -28,6 +29,7 @@ export function NoteShell({
   lastUpdated,
   syllabusVersion,
   reportTitle,
+  seoTitle,
   children,
 }: NoteShellProps) {
   const router = useRouter();
@@ -38,6 +40,23 @@ export function NoteShell({
   useEffect(() => {
     toggleTopicRef.current = toggleTopic;
   }, [toggleTopic]);
+
+  // Record last-visited module for the homepage "Continue Studying" shortcut
+  useEffect(() => {
+    try {
+      const cleanPath =
+        window.location.pathname.replace(/^\/better-ktu-notes/, '') || '/';
+      localStorage.setItem(
+        'bkn-last-visited',
+        JSON.stringify({
+          href: cleanPath,
+          title: seoTitle || moduleCode,
+          moduleCode,
+          visitedAt: Date.now(),
+        })
+      );
+    } catch {}
+  }, [moduleCode, seoTitle]);
 
   // Fast, minimal DOM sync for checkboxes (only writes if state differs)
   useEffect(() => {

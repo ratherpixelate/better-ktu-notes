@@ -133,6 +133,7 @@ export default async function ModuleNotePage({ params }: ModuleNotePageProps) {
         lastUpdated={mod.lastUpdated}
         syllabusVersion={mod.syllabusVersion}
         reportTitle={`[${semester.shortLabel} ${sub.code} M${mod.num}] Error / Feedback: `}
+        seoTitle={mod.seoTitle}
       >
         <div dangerouslySetInnerHTML={{ __html: htmlContent }} />
       </NoteShell>

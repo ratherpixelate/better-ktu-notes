@@ -18,7 +18,7 @@ test.describe('BetterKTUNotes E2E Suite', () => {
 
     // Check Hero
     await expect(page.locator('.hero-title')).toContainText('BetterKTUNotes');
-    await expect(page.locator('.hero-keyword')).toHaveText('KTU 2024 Scheme S3 Notes');
+    await expect(page.locator('.hero-keyword')).toHaveText('KTU 2024 Scheme Notes');
     await expect(page.locator('.hero-lead')).toBeVisible();
 
     // Check SEO metadata tags
@@ -29,27 +29,21 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     const twitterCard = page.locator('meta[name="twitter:card"]');
     await expect(twitterCard).toHaveAttribute('content', 'summary_large_image');
 
-    // Check Progress Tracker
-    await expect(page.locator('.progress-card')).toBeVisible();
-    await expect(page.locator('.progress-title')).toHaveText('Your Exam Revision Progress');
+    // Check Semester Picker (S3 featured card + S1-S8 directory + Recently Updated)
+    await expect(page.locator('.sem-featured-card')).toBeVisible();
+    await expect(page.locator('.sem-featured-title')).toHaveText('Semester 3');
+    await expect(page.locator('.sem-subject-link')).toHaveCount(5);
+    await expect(page.locator('.sem-dir-item')).toHaveCount(8);
+    await expect(page.locator('.recent-row')).toHaveCount(4);
 
-    // Check 5 Subjects are rendered, with Ethics (UCHUT347) first
-    await expect(page.locator('.subject-block').first()).toHaveAttribute('id', 'uchut347');
-    await expect(page.locator('#uchut347')).toBeVisible();
-    await expect(page.locator('#pcitt302')).toBeVisible();
-    await expect(page.locator('#pcitt303')).toBeVisible();
-    await expect(page.locator('#pbitt304')).toBeVisible();
-    await expect(page.locator('#gaest305')).toBeVisible();
-
-    // Check 20 Active Modules (Ethics M1..M4, DELD M1..M4, COA M1..M4, DS M1..M4, DBMS M1..M4)
-    const activeCards = page.locator('.module-card:not(.locked)');
-    await expect(activeCards).toHaveCount(20);
-
-    // Verify first Active Module Card (Ethics M1) shows "0/21 completed" and NO green status dot
-    const firstActiveCard = activeCards.first();
-    await expect(firstActiveCard.locator('.card-status')).toHaveText('0/21 completed');
-    await expect(firstActiveCard.locator('.status-dot')).not.toBeAttached();
-    await expect(page.locator('.module-card:not(.locked)')).not.toContainText(['Complete Syllabus']);
+    // Check Navbar Semester Dropdown
+    const semDropdownBtn = page.locator('.sem-switcher-btn');
+    await expect(semDropdownBtn).toBeVisible();
+    await semDropdownBtn.click();
+    await expect(page.locator('.sem-dropdown-item')).toHaveCount(8);
+    await page.locator('.sem-dropdown-item:has-text("S3")').click();
+    await expect(page).toHaveURL(/\/s3\/?$/);
+    await page.goto('/');
 
     // Check Favicon links in document head
     const faviconSvg = page.locator('link[rel="icon"][type="image/svg+xml"]');
@@ -584,10 +578,20 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page.locator('#t-qa .rev')).not.toBeAttached();
   });
 
-  test('13. Hierarchical Routes (/s3/, /s3/dbms/) & Legacy Redirect Hash Preservation', async ({ page }) => {
-    // Semester Hub /s3/
+  test('13. Hierarchical Routes (/s3/, /s3/dbms/), Branch Filter & Legacy Redirect Hash Preservation', async ({ page }) => {
+    // Semester Hub /s3/ with Progress Tracker, 5 subjects, 20 cards & Branch Filter
     await page.goto('/s3/');
     await expect(page.locator('.breadcrumbs')).toContainText('S3');
+    await expect(page.locator('.progress-card')).toBeVisible();
+    await expect(page.locator('.subject-block').first()).toHaveAttribute('id', 'uchut347');
+    await expect(page.locator('.subject-block')).toHaveCount(5);
+    await expect(page.locator('.module-card:not(.locked)')).toHaveCount(20);
+    await expect(page.locator('.module-card:not(.locked)').first().locator('.card-status')).toHaveText('0/21 completed');
+
+    // Test Branch Filter: Common Only shows UCHUT347 & GAEST305 (2 subjects); IT + Common restores 5
+    await page.locator('.branch-filter-btn:has-text("Common Only")').click();
+    await expect(page.locator('.subject-block')).toHaveCount(2);
+    await page.locator('.branch-filter-btn:has-text("IT + Common")').click();
     await expect(page.locator('.subject-block')).toHaveCount(5);
 
     // Subject Hub /s3/dbms/
@@ -596,10 +600,15 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page.locator('.breadcrumbs')).toContainText('DBMS');
     await expect(page.locator('.coverage-list li')).toHaveCount(4);
 
-    // Legacy /notes/ URL redirect preserves section #hash
+    // Legacy /notes/ URL redirect preserves section #hash and records Continue Studying
     await page.goto('/notes/ds-module-1/#t-asym');
     await expect(page).toHaveURL(/\/s3\/ds\/module-1\/#t-asym$/);
     await expect(page.locator('#t-asym')).toBeVisible();
+
+    // Homepage should now display Continue Studying bar for DS Module 1
+    await page.goto('/');
+    await expect(page.locator('.continue-bar')).toBeVisible();
+    await expect(page.locator('.continue-bar')).toContainText('PCITT303');
   });
 
 });
