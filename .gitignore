@@ -17,6 +17,7 @@ next-env.d.ts
 .claude/
 .cursor/
 plans/
+PLAN.md
 
 # OS & IDE
 .DS_Store

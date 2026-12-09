@@ -1,4 +1,10 @@
 {
+  "semester": 3,
+  "slug": "s3",
+  "label": "Semester 3",
+  "shortLabel": "S3",
+  "status": "active",
+  "scheme": "KTU 2024 Scheme",
   "subjects": [
     {
       "code": "UCHUT347",
@@ -6,46 +12,76 @@
       "name": "Engineering Ethics and Sustainable Development",
       "category": "Mandatory / Humanities Course",
       "credits": 2,
+      "branches": [
+        "Common"
+      ],
+      "sources": [
+        "KTU UCHUT347 2024 Scheme Syllabus"
+      ],
       "modules": [
         {
           "num": 1,
           "slug": "module-1",
+          "legacySlug": "ethics-module-1",
           "title": "Ethics, Technology and Gender",
+          "seoTitle": "Ethics Module 1: Ethics, Technology and Gender",
+          "moduleCode": "UCHUT347 · Module 1",
           "desc": "Fundamentals of ethics, profession and professionalism, integrity, plagiarism, digital revolution, cybertrust, managing conflict, confidentiality, codes of ethics, and gender studies.",
           "status": "active",
           "storageKey": "ethics-m1-revised",
           "totalTopics": 21,
-          "href": "/notes/ethics-module-1/"
+          "tocKey": "ethics-m1",
+          "lastUpdated": "2026-12-07",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/ethics/module-1/"
         },
         {
           "num": 2,
           "slug": "module-2",
+          "legacySlug": "ethics-module-2",
           "title": "Environmental Ethics and Ecology",
-          "desc": "Environmental ethics theories (anthropocentrism, biocentrism, ecocentrism), sustainable engineering, triple bottom line, LCA, ecosystems & biodiversity, and landscape & urban ecology.",
+          "seoTitle": "Ethics Module 2: Environmental Ethics and Ecology",
+          "moduleCode": "UCHUT347 · Module 2",
+          "desc": "Environmental ethics theories, sustainable engineering, triple bottom line, LCA, ecosystems & biodiversity, and landscape & urban ecology.",
           "status": "active",
           "storageKey": "ethics-m2-revised",
           "totalTopics": 16,
-          "href": "/notes/ethics-module-2/"
+          "tocKey": "ethics-m2",
+          "lastUpdated": "2026-12-07",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/ethics/module-2/"
         },
         {
           "num": 3,
           "slug": "module-3",
+          "legacySlug": "ethics-module-3",
           "title": "Water, Waste, Circular Economy and Mobility",
+          "seoTitle": "Ethics Module 3: Water, Waste, Circular Economy and Mobility",
+          "moduleCode": "UCHUT347 · Module 3",
           "desc": "Hydrology and water cycle, water scarcity & pollution, sustainable water management, environmental flow, zero waste strategies, circular economy, degrowth, and sustainable mobility & E-mobility.",
           "status": "active",
           "storageKey": "ethics-m3-revised",
           "totalTopics": 17,
-          "href": "/notes/ethics-module-3/"
+          "tocKey": "ethics-m3",
+          "lastUpdated": "2026-12-07",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/ethics/module-3/"
         },
         {
           "num": 4,
           "slug": "module-4",
+          "legacySlug": "ethics-module-4",
           "title": "Energy, Climate and Policy",
+          "seoTitle": "Ethics Module 4: Energy, Climate and Policy",
+          "moduleCode": "UCHUT347 · Module 4",
           "desc": "Renewable energy sources (solar, wind, hydro, biomass), climate change science & impacts, mitigation/adaptation/resilience, environmental policies & agreements, and engineering ethics in policy.",
           "status": "active",
           "storageKey": "ethics-m4-revised",
           "totalTopics": 12,
-          "href": "/notes/ethics-module-4/"
+          "tocKey": "ethics-m4",
+          "lastUpdated": "2026-12-06",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/ethics/module-4/"
         }
       ]
     },
@@ -55,46 +91,76 @@
       "name": "Digital Electronics and Logic Design",
       "category": "Engineering Science Course (ESC)",
       "credits": 4,
+      "branches": [
+        "Common"
+      ],
+      "sources": [
+        "KTU GAEST305 2024 Scheme Syllabus"
+      ],
       "modules": [
         {
           "num": 1,
           "slug": "module-1",
+          "legacySlug": "deld-module-1",
           "title": "Introduction to Digital Systems and Verilog",
+          "seoTitle": "DELD Module 1: Introduction to Digital Systems and Verilog",
+          "moduleCode": "GAEST305 · Module 1",
           "desc": "Digital abstraction, number systems & conversions, binary & signed arithmetic, fixed/floating point (IEEE 754), logic gates, logic levels & noise margins, driving loads, and Verilog HDL basics.",
           "status": "active",
           "storageKey": "deld-m1-revised",
           "totalTopics": 11,
-          "href": "/notes/deld-module-1/"
+          "tocKey": "deld-m1",
+          "lastUpdated": "2026-11-28",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/deld/module-1/"
         },
         {
           "num": 2,
           "slug": "module-2",
+          "legacySlug": "deld-module-2",
           "title": "Combinational Logic Design and Verilog",
+          "seoTitle": "DELD Module 2: Combinational Logic Design and Verilog",
+          "moduleCode": "GAEST305 · Module 2",
           "desc": "Boolean algebra, canonical SOP/POS forms, algebraic & K-map minimization, don't care conditions, code converters, BCD addition, and Verilog continuous assignment.",
           "status": "active",
           "storageKey": "deld-m2-revised",
           "totalTopics": 10,
-          "href": "/notes/deld-module-2/"
+          "tocKey": "deld-m2",
+          "lastUpdated": "2026-11-28",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/deld/module-2/"
         },
         {
           "num": 3,
           "slug": "module-3",
+          "legacySlug": "deld-module-3",
           "title": "MSI Logic and Digital Building Blocks",
+          "seoTitle": "DELD Module 3: MSI Logic and Digital Building Blocks",
+          "moduleCode": "GAEST305 · Module 3",
           "desc": "Decoders, BCD-to-7-segment, priority encoders, multiplexers, demultiplexers, adders, subtractors, comparators, structural Verilog hierarchy, gate primitives, and UDPs.",
           "status": "active",
           "storageKey": "deld-m3-revised",
           "totalTopics": 11,
-          "href": "/notes/deld-module-3/"
+          "tocKey": "deld-m3",
+          "lastUpdated": "2026-12-03",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/deld/module-3/"
         },
         {
           "num": 4,
           "slug": "module-4",
+          "legacySlug": "deld-module-4",
           "title": "Sequential Logic Design",
+          "seoTitle": "DELD Module 4: Sequential Logic Design",
+          "moduleCode": "GAEST305 · Module 4",
           "desc": "Latches and flip-flops (SR, JK, D, T), timing considerations, clock dividers, ripple & synchronous counters, shift registers, Moore/Mealy FSMs, and Verilog Part 2.",
           "status": "active",
           "storageKey": "deld-m4-revised",
           "totalTopics": 21,
-          "href": "/notes/deld-module-4/"
+          "tocKey": "deld-m4",
+          "lastUpdated": "2026-12-06",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/deld/module-4/"
         }
       ]
     },
@@ -102,148 +168,238 @@
       "code": "PCITT302",
       "slug": "coa",
       "name": "Computer Organisation and Architecture",
+      "category": "Program Core Course (PCC)",
+      "credits": 4,
+      "branches": [
+        "IT"
+      ],
+      "sources": [
+        "KTU PCITT302 2024 Scheme Syllabus"
+      ],
       "modules": [
         {
           "num": 1,
           "slug": "module-1",
+          "legacySlug": "coa-module-1",
           "title": "Basic Structure of Computers & Machine Instructions",
+          "seoTitle": "COA Module 1: Basic Structure & Machine Instructions",
+          "moduleCode": "PCITT302 · Module 1",
           "desc": "Functional units, operational concepts, bus structures, memory locations, addressing modes, instruction sequencing, and RISC principles.",
           "status": "active",
           "storageKey": "coa-m1-revised",
           "totalTopics": 17,
-          "href": "/notes/coa-module-1/"
+          "tocKey": "coa-m1",
+          "lastUpdated": "2026-11-28",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/coa/module-1/"
         },
         {
           "num": 2,
           "slug": "module-2",
+          "legacySlug": "coa-module-2",
           "title": "Processor Organization, Datapaths & Pipelining",
+          "seoTitle": "COA Module 2: Processor Organization, Datapaths & Pipelining",
+          "moduleCode": "PCITT302 · Module 2",
           "desc": "Single-cycle vs multi-cycle processors, hardwired vs microprogrammed control, 5-stage RISC pipeline, and structural/data/control hazards.",
           "status": "active",
           "storageKey": "coa-m2-revised",
           "totalTopics": 10,
-          "href": "/notes/coa-module-2/"
+          "tocKey": "coa-m2",
+          "lastUpdated": "2026-11-19",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/coa/module-2/"
         },
         {
           "num": 3,
           "slug": "module-3",
+          "legacySlug": "coa-module-3",
           "title": "Memory Hierarchy, Caches & DRAM Organization",
+          "seoTitle": "COA Module 3: Memory Organization & Architecture",
+          "moduleCode": "PCITT302 · Module 3",
           "desc": "Memory hierarchy, cache organization & mapping (direct, associative, set-associative), replacement policies, write strategies, AMAT optimizations, and DRAM memory systems.",
           "status": "active",
           "storageKey": "coa-m3-revised",
           "totalTopics": 14,
-          "href": "/notes/coa-module-3/"
+          "tocKey": "coa-m3",
+          "lastUpdated": "2026-11-28",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/coa/module-3/"
         },
         {
           "num": 4,
           "slug": "module-4",
+          "legacySlug": "coa-module-4",
           "title": "Parallel Processing & Multicore Architectures",
+          "seoTitle": "COA Module 4: Parallel Processing & Multicore Architectures",
+          "moduleCode": "PCITT302 · Module 4",
           "desc": "Parallel processing goals and challenges, Flynn's taxonomy (SISD, MIMD, SIMD, SPMD), vector architectures, hardware multithreading, SMP, and Core i7 case study.",
           "status": "active",
           "storageKey": "coa-m4-revised",
           "totalTopics": 7,
-          "href": "/notes/coa-module-4/"
+          "tocKey": "coa-m4",
+          "lastUpdated": "2026-11-28",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/coa/module-4/"
         }
-      ],
-      "category": "Program Core Course (PCC)",
-      "credits": 4
+      ]
     },
     {
       "code": "PCITT303",
       "slug": "ds",
       "name": "Data Structures",
+      "category": "Program Core Course (PCC)",
+      "credits": 4,
+      "branches": [
+        "IT"
+      ],
+      "sources": [
+        "KTU PCITT303 2024 Scheme Syllabus"
+      ],
       "modules": [
         {
           "num": 1,
           "slug": "module-1",
+          "legacySlug": "ds-module-1",
           "title": "Introduction to Data Structures, Arrays & Stacks",
+          "seoTitle": "DS Module 1: Introduction to Data Structures, Arrays & Stacks",
+          "moduleCode": "PCITT303 · Module 1",
           "desc": "ADT vs CDT, asymptotic notations (Big O, Ω, Θ), sparse matrices, polynomial addition, stack operations, and infix-to-postfix conversion.",
           "status": "active",
           "storageKey": "ds-m1-revised",
           "totalTopics": 14,
-          "href": "/notes/ds-module-1/"
+          "tocKey": "ds-m1",
+          "lastUpdated": "2026-11-28",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/ds/module-1/"
         },
         {
           "num": 2,
           "slug": "module-2",
+          "legacySlug": "ds-module-2",
           "title": "Searching, Sorting and Hash Tables",
-          "desc": "Linear & binary search, bubble/selection/insertion/quick/merge/heap sort, hashing, hash functions, linear probing, chaining, clustering remedies, and load factor.",
+          "seoTitle": "DS Module 2: Searching, Sorting and Hash Tables",
+          "moduleCode": "PCITT303 · Module 2",
+          "desc": "Linear and binary search, comparison-based sorts (bubble, selection, insertion, quick, merge, heap), hashing techniques (open and closed), and collision resolution.",
           "status": "active",
           "storageKey": "ds-m2-revised",
           "totalTopics": 16,
-          "href": "/notes/ds-module-2/"
+          "tocKey": "ds-m2",
+          "lastUpdated": "2026-11-29",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/ds/module-2/"
         },
         {
           "num": 3,
           "slug": "module-3",
+          "legacySlug": "ds-module-3",
           "title": "Linked Lists",
+          "seoTitle": "DS Module 3: Linked Lists",
+          "moduleCode": "PCITT303 · Module 3",
           "desc": "Singly, doubly, and circular linked lists, dynamic memory allocation, polynomial addition, and linked-list implementations of stacks and queues.",
           "status": "active",
           "storageKey": "ds-m3-revised",
           "totalTopics": 12,
-          "href": "/notes/ds-module-3/"
+          "tocKey": "ds-m3",
+          "lastUpdated": "2026-11-29",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/ds/module-3/"
         },
         {
           "num": 4,
           "slug": "module-4",
+          "legacySlug": "ds-module-4",
           "title": "Trees and Graphs",
+          "seoTitle": "DS Module 4: Trees and Graphs",
+          "moduleCode": "PCITT303 · Module 4",
           "desc": "Binary trees, recursive traversals, expression trees, binary search trees (BST), heaps, graph representations, BFS, DFS, and Dijkstra's shortest path algorithm.",
           "status": "active",
           "storageKey": "ds-m4-revised",
           "totalTopics": 14,
-          "href": "/notes/ds-module-4/"
+          "tocKey": "ds-m4",
+          "lastUpdated": "2026-11-29",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/ds/module-4/"
         }
-      ],
-      "category": "Program Core Course (PCC)",
-      "credits": 4
+      ]
     },
     {
       "code": "PBITT304",
       "slug": "dbms",
       "name": "Database Management Systems",
+      "category": "Program Core Course (PCC)",
+      "credits": 4,
+      "branches": [
+        "IT"
+      ],
+      "sources": [
+        "KTU PBITT304 2024 Scheme Syllabus"
+      ],
       "modules": [
         {
           "num": 1,
           "slug": "module-1",
+          "legacySlug": "dbms-module-1",
           "title": "Database Design and Creation",
+          "seoTitle": "DBMS Module 1: Database Design and Creation",
+          "moduleCode": "PBITT304 · Module 1",
           "desc": "Database approach vs file systems, three-schema architecture, conceptual ER modeling, ER-to-relational mapping, and table creation with SQL DDL constraints.",
           "status": "active",
           "storageKey": "dbms-m1-revised",
           "totalTopics": 13,
-          "href": "/notes/dbms-module-1/"
+          "tocKey": "dbms-m1",
+          "lastUpdated": "2026-11-28",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/dbms/module-1/"
         },
         {
           "num": 2,
           "slug": "module-2",
+          "legacySlug": "dbms-module-2",
           "title": "Normalization and SQL Queries",
+          "seoTitle": "DBMS Module 2: Normalization and SQL Queries",
+          "moduleCode": "PBITT304 · Module 2",
           "desc": "Functional dependencies, normal forms (1NF to 5NF), lossless join decomposition, SQL DDL/DML, joins, aggregates, and views.",
           "status": "active",
           "storageKey": "dbms-m2-revised",
           "totalTopics": 10,
-          "href": "/notes/dbms-module-2/"
+          "tocKey": "dbms-m2",
+          "lastUpdated": "2026-11-28",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/dbms/module-2/"
         },
         {
           "num": 3,
           "slug": "module-3",
+          "legacySlug": "dbms-module-3",
           "title": "Transactions, Concurrency, Recovery",
+          "seoTitle": "DBMS Module 3: Transactions, Concurrency, Recovery",
+          "moduleCode": "PBITT304 · Module 3",
           "desc": "Integrity constraints, transaction states, ACID properties, serializability, two-phase locking (2PL), deadlock prevention, timestamp ordering, and database recovery.",
           "status": "active",
           "storageKey": "dbms-m3-revised",
           "totalTopics": 11,
-          "href": "/notes/dbms-module-3/"
+          "tocKey": "dbms-m3",
+          "lastUpdated": "2026-11-28",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/dbms/module-3/"
         },
         {
           "num": 4,
           "slug": "module-4",
+          "legacySlug": "dbms-module-4",
           "title": "Testing and Python Integration",
+          "seoTitle": "DBMS Module 4: Testing and Python Integration",
+          "moduleCode": "PBITT304 · Module 4",
           "desc": "Database testing & validation, schema & constraint checks, Python MySQL connector CRUD operations, and SQL injection security.",
           "status": "active",
           "storageKey": "dbms-m4-revised",
           "totalTopics": 7,
-          "href": "/notes/dbms-module-4/"
+          "tocKey": "dbms-m4",
+          "lastUpdated": "2026-11-28",
+          "syllabusVersion": "2024 Scheme",
+          "href": "/s3/dbms/module-4/"
         }
-      ],
-      "category": "Program Core Course (PCC)",
-      "credits": 4
+      ]
     }
   ]
 }

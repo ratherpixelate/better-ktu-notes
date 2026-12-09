@@ -36,27 +36,27 @@ export function Footer() {
           <h4 className="footer-heading">Subjects</h4>
           <ul className="footer-nav-list">
             <li>
-              <Link href="/#uchut347">
+              <Link href="/s3/ethics/">
                 <span className="footer-code">UCHUT347</span>Engineering Ethics
               </Link>
             </li>
             <li>
-              <Link href="/#gaest305">
+              <Link href="/s3/deld/">
                 <span className="footer-code">GAEST305</span>Digital Electronics
               </Link>
             </li>
             <li>
-              <Link href="/#pcitt302">
+              <Link href="/s3/coa/">
                 <span className="footer-code">PCITT302</span>Computer Organisation
               </Link>
             </li>
             <li>
-              <Link href="/#pcitt303">
+              <Link href="/s3/ds/">
                 <span className="footer-code">PCITT303</span>Data Structures
               </Link>
             </li>
             <li>
-              <Link href="/#pbitt304">
+              <Link href="/s3/dbms/">
                 <span className="footer-code">PBITT304</span>Database Management
               </Link>
             </li>

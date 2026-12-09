@@ -4,6 +4,7 @@ import { useRef, useEffect } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { TableOfContents, TocItem } from './TableOfContents';
+import { Breadcrumbs, BreadcrumbItem } from '@/components/layout/Breadcrumbs';
 import { useRevisionProgress } from '@/hooks/useRevisionProgress';
 
 interface NoteShellProps {
@@ -11,6 +12,10 @@ interface NoteShellProps {
   tocItems: TocItem[];
   storageKey: string;
   totalTopics: number;
+  breadcrumbs?: BreadcrumbItem[];
+  lastUpdated?: string;
+  syllabusVersion?: string;
+  reportTitle?: string;
   children: React.ReactNode;
 }
 
@@ -19,6 +24,10 @@ export function NoteShell({
   tocItems,
   storageKey,
   totalTopics,
+  breadcrumbs,
+  lastUpdated,
+  syllabusVersion,
+  reportTitle,
   children,
 }: NoteShellProps) {
   const router = useRouter();
@@ -122,6 +131,10 @@ export function NoteShell({
     };
   }, [router]);
 
+  const issueHref = `https://github.com/ratherpixelate/better-ktu-notes/issues/new?title=${encodeURIComponent(
+    reportTitle || `[${moduleCode}] Error / Feedback: `
+  )}`;
+
   return (
     <div className="shell">
       <TableOfContents
@@ -131,13 +144,45 @@ export function NoteShell({
         totalTopics={totalTopics}
       />
       <main ref={mainRef} className="notes-main">
-        <Link href="/" className="nav-back-link">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-            <line x1="19" y1="12" x2="5" y2="12"></line>
-            <polyline points="12 19 5 12 12 5"></polyline>
-          </svg>
-          <span>All Modules</span>
-        </Link>
+        {breadcrumbs ? (
+          <Breadcrumbs items={breadcrumbs} />
+        ) : (
+          <Link href="/" className="nav-back-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            <span>All Modules</span>
+          </Link>
+        )}
+
+        {(lastUpdated || syllabusVersion) && (
+          <div className="note-meta-bar">
+            <span className="note-meta-info">
+              {syllabusVersion && <span>KTU {syllabusVersion}</span>}
+              {syllabusVersion && lastUpdated && <span aria-hidden="true"> · </span>}
+              {lastUpdated && <span>Updated {lastUpdated}</span>}
+            </span>
+            <div className="note-meta-actions">
+              <button
+                type="button"
+                className="note-meta-btn"
+                onClick={() => window.print()}
+              >
+                Print / PDF
+              </button>
+              <a
+                href={issueHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="note-meta-btn"
+              >
+                Report an Error
+              </a>
+            </div>
+          </div>
+        )}
+
         {children}
       </main>
     </div>

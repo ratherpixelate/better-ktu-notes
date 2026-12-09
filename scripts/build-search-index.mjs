@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 
 const ROOT = process.cwd();
-const CURRICULUM_PATH = path.join(ROOT, 'content', 'curriculum.json');
+const SEMESTERS_DIR = path.join(ROOT, 'content', 'semesters');
 const NOTES_DIR = path.join(ROOT, 'content', 'notes-html');
 const OUT_PATH = path.join(ROOT, 'content', 'search-index.json');
 
@@ -59,53 +59,64 @@ function extractMatches(html, regex) {
   return results;
 }
 
-const curriculum = JSON.parse(fs.readFileSync(CURRICULUM_PATH, 'utf8'));
+const semesterFiles = fs
+  .readdirSync(SEMESTERS_DIR)
+  .filter((f) => /^s\d+\.json$/.test(f))
+  .sort();
+
 const index = [];
 
-for (const subject of curriculum.subjects) {
-  for (const mod of subject.modules) {
-    if (mod.status !== 'active' || !mod.href) continue;
+for (const file of semesterFiles) {
+  const sem = JSON.parse(fs.readFileSync(path.join(SEMESTERS_DIR, file), 'utf8'));
+  if (sem.status !== 'active') continue;
 
-    const slug = mod.href.replace(/^\/notes\//, '').replace(/\/$/, '');
-    const htmlPath = path.join(NOTES_DIR, `${slug}.html`);
-    if (!fs.existsSync(htmlPath)) continue;
+  for (const subject of sem.subjects) {
+    for (const mod of subject.modules) {
+      if (mod.status !== 'active' || !mod.href) continue;
 
-    const html = fs.readFileSync(htmlPath, 'utf8');
-    const badge = `${subject.slug.toUpperCase()} M${mod.num}`;
+      const slug = mod.legacySlug || mod.href.replace(/^\/notes\//, '').replace(/\/$/, '');
+      const htmlPath = path.join(NOTES_DIR, `${slug}.html`);
+      if (!fs.existsSync(htmlPath)) continue;
 
-    const sectionRegex = /<section\b[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/section>/gi;
-    let secMatch;
-    while ((secMatch = sectionRegex.exec(html)) !== null) {
-      const id = secMatch[1];
-      const inner = secMatch[2];
+      const html = fs.readFileSync(htmlPath, 'utf8');
+      const badge = `${subject.slug.toUpperCase()} M${mod.num}`;
 
-      const titleMatch = inner.match(/<h2\b[^>]*>([\s\S]*?)<\/h2>/i);
-      const title = titleMatch ? stripTags(titleMatch[1]) : id;
+      const canonicalUrl = `/${sem.slug}/${subject.slug}/${mod.slug}/`;
 
-      const chips = extractMatches(inner, /<span\b[^>]*class="[^"]*\bchip\b[^"]*"[^>]*>([\s\S]*?)<\/span>/gi);
+      const sectionRegex = /<section\b[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/section>/gi;
+      let secMatch;
+      while ((secMatch = sectionRegex.exec(html)) !== null) {
+        const id = secMatch[1];
+        const inner = secMatch[2];
 
-      const subheadings = [
-        ...extractMatches(inner, /<h[34]\b[^>]*>([\s\S]*?)<\/h[34]>/gi),
-        ...extractMatches(inner, /<summary\b[^>]*>([\s\S]*?)<\/summary>/gi),
-      ].join(' · ');
+        const titleMatch = inner.match(/<h2\b[^>]*>([\s\S]*?)<\/h2>/i);
+        const title = titleMatch ? stripTags(titleMatch[1]) : id;
 
-      // Remove header/revision checkbox/chips before extracting clean body prose & code
-      const cleanedInner = inner
-        .replace(/<div\b[^>]*class="head"[^>]*>[\s\S]*?<\/div>/i, ' ')
-        .replace(/<div\b[^>]*class="chips"[^>]*>[\s\S]*?<\/div>/i, ' ')
-        .replace(/<label\b[^>]*class="rev"[^>]*>[\s\S]*?<\/label>/gi, ' ');
+        const chips = extractMatches(inner, /<span\b[^>]*class="[^"]*\bchip\b[^"]*"[^>]*>([\s\S]*?)<\/span>/gi);
 
-      const body = stripTags(cleanedInner);
+        const subheadings = [
+          ...extractMatches(inner, /<h[34]\b[^>]*>([\s\S]*?)<\/h[34]>/gi),
+          ...extractMatches(inner, /<summary\b[^>]*>([\s\S]*?)<\/summary>/gi),
+        ].join(' · ');
 
-      index.push({
-        id,
-        title,
-        badge,
-        url: `/notes/${slug}/#${id}`,
-        chips,
-        subheadings,
-        body,
-      });
+        // Remove header/revision checkbox/chips before extracting clean body prose & code
+        const cleanedInner = inner
+          .replace(/<div\b[^>]*class="head"[^>]*>[\s\S]*?<\/div>/i, ' ')
+          .replace(/<div\b[^>]*class="chips"[^>]*>[\s\S]*?<\/div>/i, ' ')
+          .replace(/<label\b[^>]*class="rev"[^>]*>[\s\S]*?<\/label>/gi, ' ');
+
+        const body = stripTags(cleanedInner);
+
+        index.push({
+          id,
+          title,
+          badge,
+          url: `${canonicalUrl}#${id}`,
+          chips,
+          subheadings,
+          body,
+        });
+      }
     }
   }
 }

@@ -131,7 +131,7 @@ test.describe('BetterKTUNotes E2E Suite', () => {
 
     // Verify modal closes and page navigates to target topic
     await expect(page.locator('.search-modal-backdrop')).not.toBeVisible();
-    await expect(page).toHaveURL(/notes\/ds-module-1\/#t-asym/);
+    await expect(page).toHaveURL(/\/s3\/ds\/module-1\/#t-asym/);
     await expect(page.locator('#t-asym')).toBeVisible();
 
     // Now test in-page search navigation (within same note page)
@@ -156,19 +156,22 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(bodyMatchResult).toContainText('Seven-segment display decoder');
     await expect(bodyMatchResult.locator('.result-snippet')).toContainText('common-cathode');
     await bodyMatchResult.click();
-    await expect(page).toHaveURL(/notes\/deld-module-3\//);
+    await expect(page).toHaveURL(/\/s3\/deld\/module-3\//);
   });
 
   test('4. DS Module 1 Notes & SVG Graph Integrity', async ({ page }) => {
-    await page.goto('/notes/ds-module-1/');
+    await page.goto('/s3/ds/module-1/');
 
-    // Check title and TOC
+    // Check title, TOC, breadcrumbs & note metadata bar
     await expect(page).toHaveTitle(/DS Module 1: Introduction to Data Structures, Arrays & Stacks \| KTU 2024 Scheme Notes/);
     await expect(page.locator('.toc')).toBeVisible();
+    await expect(page.locator('.breadcrumbs')).toContainText('S3');
+    await expect(page.locator('.breadcrumbs')).toContainText('DS');
+    await expect(page.locator('.note-meta-bar')).toContainText('KTU 2024 Scheme');
 
     // Check SEO canonical link and JSON-LD BreadcrumbList
     const canonical = page.locator('link[rel="canonical"]');
-    await expect(canonical).toHaveAttribute('href', 'https://ratherpixelate.github.io/better-ktu-notes/notes/ds-module-1/');
+    await expect(canonical).toHaveAttribute('href', 'https://ratherpixelate.github.io/better-ktu-notes/s3/ds/module-1/');
 
     const ldJsonScripts = page.locator('script[type="application/ld+json"]');
     await expect(ldJsonScripts).toHaveCount(2);
@@ -183,7 +186,7 @@ test.describe('BetterKTUNotes E2E Suite', () => {
       return null;
     });
     expect(breadcrumbContent).not.toBeNull();
-    expect(breadcrumbContent?.itemListElement).toHaveLength(3);
+    expect(breadcrumbContent?.itemListElement).toHaveLength(4);
 
     // Verify the SVG Time Complexity Graph
     const graphSvg = page.locator('.fig svg').first();
@@ -218,7 +221,7 @@ test.describe('BetterKTUNotes E2E Suite', () => {
 
   test('5. COA & DBMS Notes and Question Accordions', async ({ page }) => {
     // COA Module 2
-    await page.goto('/notes/coa-module-2/');
+    await page.goto('/s3/coa/module-2/');
     await expect(page).toHaveTitle(/COA Module 2/);
     await expect(page.locator('.fig svg').first()).toBeVisible();
 
@@ -239,7 +242,7 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     const nextLink = page.locator('.notes-footer-nav a:has-text("Next: COA Module 3")');
     await expect(nextLink).toBeVisible();
     await nextLink.click();
-    await expect(page).toHaveURL(/localhost:3000\/notes\/coa-module-3\/?$/);
+    await expect(page).toHaveURL(/localhost:3000\/s3\/coa\/module-3\/?$/);
     await expect(page).toHaveTitle(/COA Module 3/);
 
     // Verify COA Module 3 TOC, Checkboxes & SVG Diagrams
@@ -254,7 +257,7 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     const nextToM4Link = page.locator('.notes-footer-nav a:has-text("Next: COA Module 4")');
     await expect(nextToM4Link).toBeVisible();
     await nextToM4Link.click();
-    await expect(page).toHaveURL(/localhost:3000\/notes\/coa-module-4\/?$/);
+    await expect(page).toHaveURL(/localhost:3000\/s3\/coa\/module-4\/?$/);
     await expect(page).toHaveTitle(/COA Module 4/);
 
     // Verify COA Module 4 TOC, Checkboxes & Multithreading Diagrams
@@ -269,18 +272,18 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     const prevToM3Link = page.locator('.notes-footer-nav a:has-text("Previous: COA Module 3")');
     await expect(prevToM3Link).toBeVisible();
     await prevToM3Link.click();
-    await expect(page).toHaveURL(/localhost:3000\/notes\/coa-module-3\/?$/);
+    await expect(page).toHaveURL(/localhost:3000\/s3\/coa\/module-3\/?$/);
 
     // Navigate back to COA Module 2
     const prevToM2Link = page.locator('.notes-footer-nav a:has-text("Previous: COA Module 2")');
     await expect(prevToM2Link).toBeVisible();
     await prevToM2Link.click();
-    await expect(page).toHaveURL(/localhost:3000\/notes\/coa-module-2\/?$/);
+    await expect(page).toHaveURL(/localhost:3000\/s3\/coa\/module-2\/?$/);
 
     const prevLink = page.locator('.notes-footer-nav a:has-text("Previous: COA Module 1")');
     await expect(prevLink).toBeVisible();
     await prevLink.click();
-    await expect(page).toHaveURL(/localhost:3000\/notes\/coa-module-1\/?$/);
+    await expect(page).toHaveURL(/localhost:3000\/s3\/coa\/module-1\/?$/);
     await expect(page).toHaveTitle(/COA Module 1/);
 
     // Test All Subjects link in COA Module 1 footer
@@ -290,45 +293,45 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page).toHaveURL(/localhost:3000\/?$/);
 
     // DBMS Module 1
-    await page.goto('/notes/dbms-module-1/');
+    await page.goto('/s3/dbms/module-1/');
     await expect(page).toHaveTitle(/DBMS Module 1/);
     await expect(page.locator('.toc')).toBeVisible();
 
     // DBMS Module 2
-    await page.goto('/notes/dbms-module-2/');
+    await page.goto('/s3/dbms/module-2/');
     await expect(page).toHaveTitle(/DBMS Module 2/);
     await expect(page.locator('.toc')).toBeVisible();
     await expect(page.locator('.toc a')).toHaveCount(12);
     await expect(page.locator('.fig svg').first()).toBeVisible();
 
     // DBMS Module 3
-    await page.goto('/notes/dbms-module-3/');
+    await page.goto('/s3/dbms/module-3/');
     await expect(page).toHaveTitle(/DBMS Module 3/);
     await expect(page.locator('.toc')).toBeVisible();
     await expect(page.locator('.toc a')).toHaveCount(13);
 
     // DBMS Module 4
-    await page.goto('/notes/dbms-module-4/');
+    await page.goto('/s3/dbms/module-4/');
     await expect(page).toHaveTitle(/DBMS Module 4/);
     await expect(page.locator('.toc')).toBeVisible();
     await expect(page.locator('.toc a')).toHaveCount(9);
 
     // DELD Module 1
-    await page.goto('/notes/deld-module-1/');
+    await page.goto('/s3/deld/module-1/');
     await expect(page).toHaveTitle(/DELD Module 1/);
     await expect(page.locator('.toc')).toBeVisible();
     await expect(page.locator('.toc a')).toHaveCount(13);
     await expect(page.locator('.fig svg').first()).toBeVisible();
 
     // DELD Module 2
-    await page.goto('/notes/deld-module-2/');
+    await page.goto('/s3/deld/module-2/');
     await expect(page).toHaveTitle(/DELD Module 2/);
     await expect(page.locator('.toc')).toBeVisible();
     await expect(page.locator('.toc a')).toHaveCount(12);
     await expect(page.locator('.fig svg').first()).toBeVisible();
 
     // DELD Module 3
-    await page.goto('/notes/deld-module-3/');
+    await page.goto('/s3/deld/module-3/');
     await expect(page).toHaveTitle(/DELD Module 3/);
     await expect(page.locator('.toc')).toBeVisible();
     await expect(page.locator('.toc a')).toHaveCount(13);
@@ -336,34 +339,34 @@ test.describe('BetterKTUNotes E2E Suite', () => {
 
     // DELD Module 4
     await page.locator('.notes-footer-nav a:has-text("Next: DELD Module 4")').click();
-    await expect(page).toHaveURL(/notes\/deld-module-4\//);
+    await expect(page).toHaveURL(/\/s3\/deld\/module-4\//);
     await expect(page).toHaveTitle(/DELD Module 4/);
     await expect(page.locator('.toc')).toBeVisible();
     await expect(page.locator('.toc a')).toHaveCount(21);
     await expect(page.locator('.fig svg').first()).toBeVisible();
 
     // Ethics Module 1..4
-    await page.goto('/notes/ethics-module-1/');
+    await page.goto('/s3/ethics/module-1/');
     await expect(page).toHaveTitle(/Ethics Module 1/);
     await expect(page.locator('.toc')).toBeVisible();
     await expect(page.locator('.toc a')).toHaveCount(21);
     await page.locator('.notes-footer-nav a:has-text("Next: Ethics Module 2")').click();
-    await expect(page).toHaveURL(/notes\/ethics-module-2\//);
+    await expect(page).toHaveURL(/\/s3\/ethics\/module-2\//);
     await expect(page).toHaveTitle(/Ethics Module 2/);
     await expect(page.locator('.toc a')).toHaveCount(16);
     await page.locator('.notes-footer-nav a:has-text("Next: Ethics Module 3")').click();
-    await expect(page).toHaveURL(/notes\/ethics-module-3\//);
+    await expect(page).toHaveURL(/\/s3\/ethics\/module-3\//);
     await expect(page).toHaveTitle(/Ethics Module 3/);
     await expect(page.locator('.toc a')).toHaveCount(17);
     await expect(page.locator('.fig svg').first()).toBeVisible();
     await page.locator('.notes-footer-nav a:has-text("Next: Ethics Module 4")').click();
-    await expect(page).toHaveURL(/notes\/ethics-module-4\//);
+    await expect(page).toHaveURL(/\/s3\/ethics\/module-4\//);
     await expect(page).toHaveTitle(/Ethics Module 4/);
     await expect(page.locator('.toc a')).toHaveCount(12);
     await expect(page.locator('.fig svg').first()).toBeVisible();
 
-    // Click All Modules back link
-    await page.locator('.nav-back-link').click();
+    // Click Home breadcrumb back link
+    await page.locator('.breadcrumbs a:has-text("Home")').click();
     await expect(page).toHaveURL(/localhost:3000\/?$/);
   });
 
@@ -555,11 +558,11 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     const prevLink = page.locator('.notes-footer-nav a:has-text("Previous: DS Module 1")');
     await expect(prevLink).toBeVisible();
     await prevLink.click();
-    await expect(page).toHaveURL(/notes\/ds-module-1\/?$/);
+    await expect(page).toHaveURL(/\/s3\/ds\/module-1\/?$/);
   });
 
   test('12. DS Module 3 & Module 4 Notes, SVGs & Inter-Module Navigation', async ({ page }) => {
-    await page.goto('/notes/ds-module-3/');
+    await page.goto('/s3/ds/module-3/');
     await expect(page).toHaveTitle(/DS Module 3: Linked Lists/);
     await expect(page.locator('.toc a')).toHaveCount(14);
     await expect(page.locator('.fig svg')).toHaveCount(8);
@@ -571,7 +574,7 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     const nextLink = page.locator('.notes-footer-nav a:has-text("Next: DS Module 4")');
     await expect(nextLink).toBeVisible();
     await nextLink.click();
-    await expect(page).toHaveURL(/notes\/ds-module-4\/?$/);
+    await expect(page).toHaveURL(/\/s3\/ds\/module-4\/?$/);
 
     await expect(page).toHaveTitle(/DS Module 4: Trees and Graphs/);
     await expect(page.locator('.toc a')).toHaveCount(16);
@@ -579,6 +582,24 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page.locator('input.rev')).toHaveCount(14);
     await expect(page.locator('#t-sheet .rev')).not.toBeAttached();
     await expect(page.locator('#t-qa .rev')).not.toBeAttached();
+  });
+
+  test('13. Hierarchical Routes (/s3/, /s3/dbms/) & Legacy Redirect Hash Preservation', async ({ page }) => {
+    // Semester Hub /s3/
+    await page.goto('/s3/');
+    await expect(page.locator('.breadcrumbs')).toContainText('S3');
+    await expect(page.locator('.subject-block')).toHaveCount(5);
+
+    // Subject Hub /s3/dbms/
+    await page.goto('/s3/dbms/');
+    await expect(page).toHaveTitle(/KTU DBMS Notes S3 \(2024 Scheme\)/);
+    await expect(page.locator('.breadcrumbs')).toContainText('DBMS');
+    await expect(page.locator('.coverage-list li')).toHaveCount(4);
+
+    // Legacy /notes/ URL redirect preserves section #hash
+    await page.goto('/notes/ds-module-1/#t-asym');
+    await expect(page).toHaveURL(/\/s3\/ds\/module-1\/#t-asym$/);
+    await expect(page.locator('#t-asym')).toBeVisible();
   });
 
 });

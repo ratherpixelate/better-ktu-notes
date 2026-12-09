@@ -1,8 +1,11 @@
-import curriculum from '@/../content/curriculum.json';
+import { getSemester } from '@/lib/curriculum';
 import { ProgressOverview } from '@/components/home/ProgressOverview';
 import { SubjectSection } from '@/components/home/SubjectSection';
 
 export default function HomePage() {
+  const s3 = getSemester('s3');
+  const subjects = s3?.subjects ?? [];
+
   return (
     <main className="main-content">
       {/* Hero Header */}
@@ -21,13 +24,15 @@ export default function HomePage() {
 
       {/* Subjects & Module Grid */}
       <section className="subjects-container" aria-label="Subjects and Modules">
-        {curriculum.subjects.map((sub) => (
+        {subjects.map((sub) => (
           <SubjectSection
             key={sub.code}
+            semSlug="s3"
             code={sub.code}
             slug={sub.slug}
             name={sub.name}
             credits={sub.credits}
+            branches={sub.branches}
             modules={sub.modules}
           />
         ))}

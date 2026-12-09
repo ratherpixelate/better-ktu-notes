@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect, useCallback, useRef } from 'react';
-import curriculum from '@/../content/curriculum.json';
+import { getSemester } from '@/lib/curriculum';
 
 export type RevisionMap = Record<string, boolean>;
 
@@ -93,13 +93,15 @@ export interface SubjectStats {
   totalTopics: number;
 }
 
-const defaultTotalModules = curriculum.subjects.reduce((acc, sub) => acc + sub.modules.length, 0);
-const defaultTotalTopics = curriculum.subjects.reduce(
-  (acc, sub) => acc + sub.modules.reduce((mAcc, m) => mAcc + m.totalTopics, 0),
-  0
-);
+export function useCourseStats(semSlug = 's3') {
+  const semester = getSemester(semSlug);
+  const subjects = semester?.subjects ?? [];
+  const defaultTotalModules = subjects.reduce((acc, sub) => acc + sub.modules.length, 0);
+  const defaultTotalTopics = subjects.reduce(
+    (acc, sub) => acc + sub.modules.reduce((mAcc, m) => mAcc + m.totalTopics, 0),
+    0
+  );
 
-export function useCourseStats() {
   const [stats, setStats] = useState<{
     totalModulesCompleted: number;
     totalModules: number;
@@ -116,12 +118,13 @@ export function useCourseStats() {
   const [mounted, setMounted] = useState(false);
 
   const calculateStats = useCallback(() => {
+    const semSubjects = getSemester(semSlug)?.subjects ?? [];
     let allCompletedModules = 0;
     let allTotalModules = 0;
     let allCompletedTopics = 0;
     let allTotalTopics = 0;
 
-    const subjectsSummary: SubjectStats[] = curriculum.subjects.map((sub) => {
+    const subjectsSummary: SubjectStats[] = semSubjects.map((sub) => {
       let subCompletedModules = 0;
       let subCompletedTopics = 0;
       let subTotalTopics = 0;
@@ -166,7 +169,7 @@ export function useCourseStats() {
       totalTopics: allTotalTopics,
       subjects: subjectsSummary,
     });
-  }, []);
+  }, [semSlug]);
 
   useEffect(() => {
     setMounted(true);

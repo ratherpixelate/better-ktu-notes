@@ -2,8 +2,13 @@
 
 import { useCourseStats } from '@/hooks/useRevisionProgress';
 
-export function ProgressOverview() {
-  const { totalModulesCompleted, totalModules, subjects, mounted } = useCourseStats();
+interface ProgressOverviewProps {
+  semSlug?: string;
+}
+
+export function ProgressOverview({ semSlug = 's3' }: ProgressOverviewProps) {
+  const { totalModulesCompleted, totalModules, subjects, mounted } =
+    useCourseStats(semSlug);
 
   const percentage = totalModules > 0 ? Math.round((totalModulesCompleted / totalModules) * 100) : 0;
 
