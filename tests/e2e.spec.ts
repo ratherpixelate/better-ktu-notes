@@ -29,18 +29,23 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     const twitterCard = page.locator('meta[name="twitter:card"]');
     await expect(twitterCard).toHaveAttribute('content', 'summary_large_image');
 
-    // Check Semester Picker (S3 featured card + S1-S8 directory + Recently Updated)
-    await expect(page.locator('.sem-featured-card')).toBeVisible();
-    await expect(page.locator('.sem-featured-title')).toHaveText('Semester 3');
-    await expect(page.locator('.sem-subject-link')).toHaveCount(5);
+    // Check Semester Directory (no featured S3 spotlight card) + Recently Updated
+    await expect(page.locator('.sem-featured-card')).not.toBeAttached();
     await expect(page.locator('.sem-dir-item')).toHaveCount(8);
+    await expect(page.locator('.sem-dir-item.is-live')).toHaveCount(1);
+    await expect(page.locator('.sem-dir-item.is-live')).toContainText('Semester 3');
     await expect(page.locator('.recent-row')).toHaveCount(4);
 
-    // Check Navbar Semester Dropdown
+    // Check Footer has 3 columns and no Semester 3 note links column
+    await expect(page.locator('.site-footer .footer-col')).toHaveCount(3);
+    await expect(page.locator('.site-footer')).not.toContainText('All Semester 3 Subjects');
+
+    // Check Navbar Semester Dropdown (no Live/Soon tags)
     const semDropdownBtn = page.locator('.sem-switcher-btn');
     await expect(semDropdownBtn).toBeVisible();
     await semDropdownBtn.click();
     await expect(page.locator('.sem-dropdown-item')).toHaveCount(8);
+    await expect(page.locator('.sem-dropdown-status')).not.toBeAttached();
     await page.locator('.sem-dropdown-item:has-text("S3")').click();
     await expect(page).toHaveURL(/\/s3\/?$/);
     await page.goto('/');

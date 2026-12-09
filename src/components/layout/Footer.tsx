@@ -31,43 +31,6 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Subjects & Semesters Column */}
-        <div className="footer-col">
-          <h4 className="footer-heading">Semester 3</h4>
-          <ul className="footer-nav-list">
-            <li>
-              <Link href="/s3/">
-                <span className="footer-code">S3</span>All Semester 3 Subjects
-              </Link>
-            </li>
-            <li>
-              <Link href="/s3/ethics/">
-                <span className="footer-code">UCHUT347</span>Engineering Ethics
-              </Link>
-            </li>
-            <li>
-              <Link href="/s3/deld/">
-                <span className="footer-code">GAEST305</span>Digital Electronics
-              </Link>
-            </li>
-            <li>
-              <Link href="/s3/coa/">
-                <span className="footer-code">PCITT302</span>Computer Organisation
-              </Link>
-            </li>
-            <li>
-              <Link href="/s3/ds/">
-                <span className="footer-code">PCITT303</span>Data Structures
-              </Link>
-            </li>
-            <li>
-              <Link href="/s3/dbms/">
-                <span className="footer-code">PBITT304</span>Database Management
-              </Link>
-            </li>
-          </ul>
-        </div>
-
         {/* Resources & Utilities Column */}
         <div className="footer-col">
           <h4 className="footer-heading">Resources</h4>

@@ -75,7 +75,6 @@ export function SemesterDropdown() {
         <div className="sem-dropdown" role="menu" aria-label="Select semester">
           {semesters.map((sem) => {
             const isActiveSem = sem.slug === activeSem?.slug;
-            const isLive = sem.status === 'active' && sem.subjects.length > 0;
             return (
               <Link
                 key={sem.slug}
@@ -87,9 +86,6 @@ export function SemesterDropdown() {
                 <span className="sem-dropdown-label">
                   <strong>{sem.shortLabel}</strong>
                   <span>{sem.label}</span>
-                </span>
-                <span className={`sem-dropdown-status ${isLive ? 'live' : ''}`}>
-                  {isLive ? 'Live' : 'Soon'}
                 </span>
               </Link>
             );
