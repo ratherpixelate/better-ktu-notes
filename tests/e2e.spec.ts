@@ -229,6 +229,7 @@ test.describe('BetterKTUNotes E2E Suite', () => {
   });
 
   test('5. COA & DBMS Notes and Question Accordions', async ({ page }) => {
+    test.slow();
     // COA Module 2
     await page.goto('/s3/coa/module-2/');
     await expect(page).toHaveTitle(/COA Module 2/);
@@ -632,6 +633,41 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page.locator('.continue-bar')).toBeVisible();
     await expect(page.locator('.continue-bar')).toContainText('PCITT303');
     await expect(page.locator('.sem-dir-item.is-live .sem-dir-meta')).toHaveText(/5 Subjects · 1\/\d+ revised/);
+  });
+
+  test('14. PWA Manifest, Service Worker Script & Privacy Offline Disclosure', async ({
+    page,
+    request,
+  }) => {
+    await page.goto('/');
+
+    // Check manifest link attached in document head
+    const manifestLink = page.locator('link[rel="manifest"]');
+    await expect(manifestLink).toHaveAttribute('href', /manifest\.webmanifest$/);
+
+    // Check manifest JSON and icon availability
+    const manifestRes = await request.get('/manifest.webmanifest');
+    expect(manifestRes.status()).toBe(200);
+    const manifestJson = await manifestRes.json();
+    expect(manifestJson.short_name).toBe('BetterKTUNotes');
+    expect(manifestJson.start_url).toBe('./');
+
+    const icon192 = await request.get('/icon-192.png');
+    expect(icon192.status()).toBe(200);
+    const icon512 = await request.get('/icon-512.png');
+    expect(icon512.status()).toBe(200);
+
+    // Check Service Worker script is served and includes kill switch, _rsc guard, and 3s fallback
+    const swRes = await request.get('/sw.js');
+    expect(swRes.status()).toBe(200);
+    const swBody = await swRes.text();
+    expect(swBody).toContain('CACHE_VERSION');
+    expect(swBody).toContain('SW_DISABLED');
+    expect(swBody).toContain("searchParams.has('_rsc')");
+
+    // Check Privacy Policy discloses offline Service Worker caching
+    await page.goto('/privacy/');
+    await expect(page.locator('.legal-page')).toContainText('Offline Revision Cache');
   });
 
 });

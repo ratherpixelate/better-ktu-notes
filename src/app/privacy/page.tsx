@@ -64,6 +64,11 @@ export default function PrivacyPage() {
             <strong>Revision Progress (<code>*-revised</code>):</strong> Stores which syllabus
             topics you have checked off per module (for example, <code>coa-m1-revised</code>).
           </li>
+          <li>
+            <strong>Offline Revision Cache (Service Worker):</strong> Previously visited study
+            pages and static stylesheets/scripts are cached strictly on your own device so opened
+            notes remain readable offline. Zero data is transmitted to external servers.
+          </li>
         </ul>
         <p>
           This data never leaves your device and is never transmitted to our servers. You can clear

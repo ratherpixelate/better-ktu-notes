@@ -4,6 +4,7 @@ import { Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google';
 import '@/styles/globals.css';
 import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
+import { ServiceWorkerRegister } from '@/components/layout/ServiceWorkerRegister';
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ['latin'],
@@ -67,6 +68,7 @@ export const metadata: Metadata = {
       { url: `${basePath}/apple-touch-icon.png`, sizes: '180x180', type: 'image/png' },
     ],
   },
+  manifest: `${basePath}/manifest.webmanifest`,
   other: {
     copyright: '© 2026 BetterKTUNotes. All Rights Reserved.',
   },
@@ -114,6 +116,7 @@ export default function RootLayout({
         />
       </head>
       <body>
+        <ServiceWorkerRegister />
         <Navbar />
         {children}
         <Footer />
