@@ -1,0 +1,33 @@
+name: Report Missing Syllabus Topic
+description: Report a topic from the official KTU 2024 Scheme syllabus that is missing from a module.
+title: "[Missing Topic] "
+labels: ["syllabus-gap"]
+body:
+  - type: input
+    id: semester-subject
+    attributes:
+      label: Semester & Subject Code
+      placeholder: "S3 · GAEST305 Digital Electronics and Logic Design"
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: Module Number
+      placeholder: "Module 3"
+    validations:
+      required: true
+  - type: textarea
+    id: syllabus-topic
+    attributes:
+      label: Missing KTU Syllabus Line(s)
+      description: Paste the exact topic text from the official KTU 2024 Scheme syllabus PDF.
+    validations:
+      required: true
+  - type: textarea
+    id: reference-details
+    attributes:
+      label: PYQ / Reference Details
+      description: Optional — mention relevant exam questions or lecture note references.
+    validations:
+      required: false

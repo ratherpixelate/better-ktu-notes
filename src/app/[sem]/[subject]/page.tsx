@@ -117,7 +117,7 @@ export default async function SubjectPage({ params }: SubjectPageProps) {
           <p className="subject-report-note">
             Found an error or missing syllabus item?{' '}
             <a
-              href={`https://github.com/ratherpixelate/better-ktu-notes/issues/new?title=${encodeURIComponent(
+              href={`https://github.com/ratherpixelate/better-ktu-notes/issues/new?template=wrong-content.yml&title=${encodeURIComponent(
                 `[${semester.shortLabel} ${sub.code}] Content Feedback: `
               )}`}
               target="_blank"

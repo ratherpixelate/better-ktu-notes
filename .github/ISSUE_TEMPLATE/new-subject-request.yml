@@ -1,0 +1,49 @@
+name: Request New Semester or Subject
+description: Request notes for an upcoming KTU 2024 Scheme semester or branch subject.
+title: "[Subject Request] "
+labels: ["subject-request"]
+body:
+  - type: dropdown
+    id: semester
+    attributes:
+      label: Semester
+      options:
+        - S1
+        - S2
+        - S3
+        - S4
+        - S5
+        - S6
+        - S7
+        - S8
+    validations:
+      required: true
+  - type: dropdown
+    id: branch
+    attributes:
+      label: Branch
+      options:
+        - Common
+        - CSE
+        - IT
+        - ECE
+        - EEE
+        - ME
+        - CE
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: subject-info
+    attributes:
+      label: Subject Code & Full Name
+      placeholder: "e.g. PCCST402 Computer Networks"
+    validations:
+      required: true
+  - type: input
+    id: syllabus-link
+    attributes:
+      label: Official KTU Syllabus Link / Details
+      description: Optional — link to the official KTU 2024 Scheme syllabus or attach module overview.
+    validations:
+      required: false

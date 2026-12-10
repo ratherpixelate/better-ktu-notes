@@ -74,7 +74,7 @@ export default async function SemesterPage({ params }: SemesterPageProps) {
           </p>
           <div className="semester-empty-actions">
             <a
-              href={`https://github.com/ratherpixelate/better-ktu-notes/issues/new?title=${encodeURIComponent(
+              href={`https://github.com/ratherpixelate/better-ktu-notes/issues/new?template=new-subject-request.yml&title=${encodeURIComponent(
                 `[${semester.shortLabel}] Subject Request: `
               )}`}
               target="_blank"

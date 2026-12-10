@@ -174,6 +174,9 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page.locator('.breadcrumbs')).toContainText('S3');
     await expect(page.locator('.breadcrumbs')).toContainText('DS');
     await expect(page.locator('.note-meta-bar')).toContainText('KTU 2024 Scheme');
+    await expect(
+      page.locator('.note-meta-bar a:has-text("Report an Error")')
+    ).toHaveAttribute('href', /template=wrong-content\.yml/);
 
     // Check SEO canonical link and JSON-LD BreadcrumbList
     const canonical = page.locator('link[rel="canonical"]');
@@ -611,6 +614,9 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page).toHaveTitle(/KTU DBMS Notes S3 \(2024 Scheme\)/);
     await expect(page.locator('.breadcrumbs')).toContainText('DBMS');
     await expect(page.locator('.coverage-list li')).toHaveCount(4);
+    await expect(
+      page.locator('.subject-report-note a:has-text("Report an Error")')
+    ).toHaveAttribute('href', /template=wrong-content\.yml/);
 
     // Legacy /notes/ URL redirect preserves section #hash and records Continue Studying
     await page.goto('/notes/ds-module-1/#t-asym');

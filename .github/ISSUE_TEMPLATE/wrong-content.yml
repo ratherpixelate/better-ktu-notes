@@ -1,0 +1,42 @@
+name: Report Wrong Content / Typo
+description: Flag an OCR typo, incorrect formula, broken diagram, or syllabus mismatch in existing notes.
+title: "[Feedback] "
+labels: ["content-fix"]
+body:
+  - type: input
+    id: semester-subject
+    attributes:
+      label: Semester & Subject
+      description: Example - S3 · PCITT303 Data Structures
+      placeholder: "S3 · "
+    validations:
+      required: true
+  - type: input
+    id: module-section
+    attributes:
+      label: Module & Section Heading
+      description: Which module and heading has the issue?
+      placeholder: "Module 1 · Asymptotic notations"
+    validations:
+      required: true
+  - type: input
+    id: page-url
+    attributes:
+      label: Page URL or Path
+      placeholder: "https://ratherpixelate.github.io/better-ktu-notes/s3/ds/module-1/"
+    validations:
+      required: false
+  - type: textarea
+    id: issue-description
+    attributes:
+      label: What is incorrect?
+      description: Describe the typo, error, or broken element clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: suggested-fix
+    attributes:
+      label: Suggested Correction / Reference
+      description: Optional — include the corrected step/value or textbook/KTU PYQ reference.
+    validations:
+      required: false

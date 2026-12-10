@@ -150,7 +150,7 @@ export function NoteShell({
     };
   }, [router]);
 
-  const issueHref = `https://github.com/ratherpixelate/better-ktu-notes/issues/new?title=${encodeURIComponent(
+  const issueHref = `https://github.com/ratherpixelate/better-ktu-notes/issues/new?template=wrong-content.yml&title=${encodeURIComponent(
     reportTitle || `[${moduleCode}] Error / Feedback: `
   )}`;
 
