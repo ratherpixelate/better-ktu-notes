@@ -85,7 +85,7 @@ export default function TermsPage() {
         <h2>3. Academic Disclaimer</h2>
         <p>
           BetterKTUNotes is an <strong>unofficial, student-curated study aid</strong> referencing the
-          KTU 2024 Scheme Semester 3 syllabus and past university question papers. It is not
+          KTU 2024 Scheme syllabus and past university question papers. It is not
           affiliated with, endorsed by, or officially connected to APJ Abdul Kalam Technological
           University (KTU).
         </p>

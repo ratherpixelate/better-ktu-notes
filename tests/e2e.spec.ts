@@ -21,13 +21,20 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page.locator('.hero-keyword')).toHaveText('KTU 2024 Scheme Notes');
     await expect(page.locator('.hero-lead')).toBeVisible();
 
-    // Check SEO metadata tags
+    // Check SEO metadata tags (semester-neutral, Google verification preserved, v2 OG image)
     const canonicalLink = page.locator('link[rel="canonical"]');
     await expect(canonicalLink).toHaveAttribute('href', 'https://ratherpixelate.github.io/better-ktu-notes/');
+    const googleVerify = page.locator('meta[name="google-site-verification"]');
+    await expect(googleVerify).toHaveAttribute('content', '62Y6TgvDOe7kKQfXWwdYuYnzZxeAMZkjKqErKv4UWQk');
     const ogImage = page.locator('meta[property="og:image"]');
-    await expect(ogImage).toHaveAttribute('content', 'https://ratherpixelate.github.io/better-ktu-notes/og-image.png');
+    await expect(ogImage).toHaveAttribute('content', 'https://ratherpixelate.github.io/better-ktu-notes/og-image-v2.png');
+    const twitterImage = page.locator('meta[name="twitter:image"]');
+    await expect(twitterImage).toHaveAttribute('content', 'https://ratherpixelate.github.io/better-ktu-notes/og-image-v2.png');
     const twitterCard = page.locator('meta[name="twitter:card"]');
     await expect(twitterCard).toHaveAttribute('content', 'summary_large_image');
+    const metaDesc = await page.locator('meta[name="description"]').getAttribute('content');
+    expect(metaDesc).toContain('KTU 2024 Scheme');
+    expect(metaDesc).not.toContain('Semester 3');
 
     // Check Semester Directory (no featured S3 spotlight card) + Recently Updated
     await expect(page.locator('.sem-featured-card')).not.toBeAttached();
@@ -595,14 +602,22 @@ test.describe('BetterKTUNotes E2E Suite', () => {
   });
 
   test('13. Hierarchical Routes (/s3/, /s3/dbms/), Branch Filter & Legacy Redirect Hash Preservation', async ({ page }) => {
-    // Semester Hub /s3/ with Progress Tracker, 5 subjects, 20 cards & Branch Filter
+    // Semester Hub /s3/ (indexable) with Progress Tracker, 5 subjects, 20 cards & Branch Filter
     await page.goto('/s3/');
+    await expect(page).toHaveTitle(/KTU S3 Notes \(2024 Scheme\)/);
+    await expect(page.locator('meta[name="robots"][content*="noindex"]')).not.toBeAttached();
     await expect(page.locator('.breadcrumbs')).toContainText('S3');
     await expect(page.locator('.progress-card')).toBeVisible();
     await expect(page.locator('.subject-block').first()).toHaveAttribute('id', 'uchut347');
     await expect(page.locator('.subject-block')).toHaveCount(5);
     await expect(page.locator('.module-card:not(.locked)')).toHaveCount(20);
     await expect(page.locator('.module-card:not(.locked)').first().locator('.card-status')).toHaveText('0/21 completed');
+
+    // Planned Semester Hub /s1/ (noindex, follow until active)
+    await page.goto('/s1/');
+    await expect(page).toHaveTitle(/KTU S1 Notes \(2024 Scheme\)/);
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+    await page.goto('/s3/');
 
     // Test Branch Filter: Common Only shows UCHUT347 & GAEST305 (2 subjects); IT + Common restores 5
     await page.locator('.branch-filter-btn:has-text("Common Only")').click();
@@ -612,7 +627,7 @@ test.describe('BetterKTUNotes E2E Suite', () => {
 
     // Subject Hub /s3/dbms/
     await page.goto('/s3/dbms/');
-    await expect(page).toHaveTitle(/KTU DBMS Notes S3 \(2024 Scheme\)/);
+    await expect(page).toHaveTitle(/KTU DBMS Notes \(S3, 2024 Scheme\)/);
     await expect(page.locator('.breadcrumbs')).toContainText('DBMS');
     await expect(page.locator('.coverage-list li')).toHaveCount(4);
     await expect(

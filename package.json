@@ -2,7 +2,7 @@
   "name": "better-ktu-notes",
   "version": "1.0.0",
   "license": "UNLICENSED",
-  "description": "A syllabus-aligned, Swiss-minimalist academic revision studio for APJ Abdul Kalam Technological University (KTU) 2024 Scheme (Semester 3).",
+  "description": "A syllabus-aligned, Swiss-minimalist study notes platform for APJ Abdul Kalam Technological University (KTU) 2024 Scheme.",
   "main": "index.js",
   "scripts": {
     "dev": "next dev",

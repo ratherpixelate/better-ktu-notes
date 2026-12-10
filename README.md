@@ -1,28 +1,28 @@
 # BetterKTUNotes
 
-Exam-focused study notes for the **KTU 2024 Scheme, Semester 3**. Every page is built from the official syllabus, past question papers, and standard textbook references — written to be read on a phone the night before the exam.
+Syllabus-aligned study notes for the **KTU 2024 Scheme**. Every page is built from official university syllabi, past question papers, and standard textbook references — designed for year-round study as well as quick phone revision before exams.
 
 **[→ Open the site](https://ratherpixelate.github.io/better-ktu-notes/)**
 
 ---
 
-## What's covered
+## Currently Live (Semester 3)
 
-| Subject | Code | Modules live | Topics |
-| :--- | :--- | :---: | :---: |
-| Engineering Ethics & Sustainable Dev | UCHUT347 | 4 / 4 | 66 |
-| Computer Organisation & Architecture | PCITT302 | 4 / 4 | 48 |
-| Data Structures | PCITT303 | 4 / 4 | 56 |
-| Database Management Systems | PBITT304 | 4 / 4 | 41 |
-| Digital Electronics & Logic Design | GAEST305 | 4 / 4 | 53 |
-| **Total** | | **20 / 20** | **264** |
+| Subject | Code | Branch | Status |
+| :--- | :--- | :--- | :--- |
+| Engineering Ethics & Sustainable Development | `UCHUT347` | Common | Live |
+| Digital Electronics & Logic Design | `GAEST305` | Common | Live |
+| Computer Organisation & Architecture | `PCITT302` | IT | Live |
+| Data Structures | `PCITT303` | IT | Live |
+| Database Management Systems | `PBITT304` | IT | Live |
 
 Each module page includes:
 
-- Syllabus-aligned topic sections with revision checkboxes
+- Syllabus-aligned topic sections with browser-saved revision checkboxes
 - Past paper questions mapped to the sections they test
 - Worked numericals, algorithm traces, and comparison tables
 - Expandable Q&A for likely exam questions with model answers
+- Offline availability for opened pages via Service Worker cache
 
 ## How it's built
 
@@ -30,42 +30,51 @@ Each module page includes:
 | :--- | :--- |
 | Framework | Next.js 16 (App Router, static export) |
 | Language | TypeScript, React 19 |
-| Search | Hybrid (Fuse.js + full-text) — 293 indexed topics, `Ctrl+K` / `⌘K` |
+| Search | Hybrid (Fuse.js + full-text) with semester & subject filters, `Ctrl+K` / `⌘K` |
+| Offline PWA | Service Worker (`public/sw.js`) & Web App Manifest (`public/manifest.webmanifest`) |
 | Styling | Hand-written CSS, no component library |
-| Testing | Playwright, 12 E2E tests |
+| Testing | Playwright E2E suite & static-export offline PWA check (`npm run test:pwa`) |
 | Hosting | GitHub Pages via GitHub Actions CI/CD |
 | Analytics | Cloudflare Web Analytics (cookie-free) |
 
-The site is fully static — no server, no database, no login. `npm run build` outputs plain HTML into `out/` and the deploy workflow pushes it to Pages on every commit to `main`.
+The site is fully static — no server, no database, no login. `npm run build` runs `prebuild` (`build-search-index.mjs` + `build-sitemap.mjs`), outputs static HTML into `out/`, and GitHub Actions publishes to Pages on pushes to `main`.
 
 ## Project structure
 
-```
+```text
 better-ktu-notes/
 ├── content/
-│   ├── curriculum.json          # Syllabus metadata for all modules
-│   ├── search-index.json        # Fuse.js search corpus
-│   ├── toc-data.json            # Table of contents per module
+│   ├── semesters/               # Per-semester manifests (s1.json – s8.json)
+│   ├── search-index.json        # Generated full-text search corpus
+│   ├── toc-data.json            # Grouped table of contents per module
 │   └── notes-html/              # Static HTML content for each module
 ├── src/
 │   ├── app/
-│   │   ├── layout.tsx           # Root layout, metadata, fonts
-│   │   ├── page.tsx             # Home — progress dashboard
+│   │   ├── layout.tsx           # Root layout, metadata, fonts, SW registration
+│   │   ├── page.tsx             # Semester directory & recently updated ledger
+│   │   ├── [sem]/               # Semester hub, [subject]/ hub, and [module]/ pages
+│   │   ├── notes/[slug]/        # Hash-preserving redirects from legacy URLs
 │   │   ├── privacy/             # Privacy Policy
-│   │   ├── terms/               # Terms of Use & Academic Disclaimer
-│   │   └── notes/[slug]/page.tsx
+│   │   └── terms/               # Terms of Use & Academic Disclaimer
 │   ├── components/
-│   │   ├── home/                # ModuleCard, ProgressOverview, SubjectSection
-│   │   ├── layout/              # Navbar, Footer
-│   │   ├── notes/               # NoteShell, TableOfContents, RevisionCheckbox
+│   │   ├── home/                # SemesterPicker, BranchFilter, ModuleCard, ProgressOverview
+│   │   ├── layout/              # Navbar, SemesterDropdown, Breadcrumbs, Footer, SW hook
+│   │   ├── notes/               # NoteShell, TableOfContents
 │   │   └── search/              # SearchModal
 │   ├── hooks/                   # useRevisionProgress, useTheme
-│   └── styles/globals.css       # All styles — tokens, layout, typography
+│   ├── lib/curriculum.ts        # Manifest lookup, legacy redirects, storage key helper
+│   └── styles/globals.css       # Design tokens, layout, typography, print styles
 ├── scripts/
-│   └── build-search-index.mjs   # Prebuild full-text search index generator
-├── tests/e2e.spec.ts            # Playwright end-to-end suite
-├── public/                      # Static assets, site-map.xml, redirects
-└── .github/workflows/deploy.yml # CI/CD pipeline
+│   ├── build-search-index.mjs   # Prebuild full-text search index generator
+│   ├── build-sitemap.mjs        # Prebuild deterministic site-map.xml generator
+│   └── serve-export.mjs         # Local static server for ./out under /better-ktu-notes/
+├── tests/
+│   ├── e2e.spec.ts              # Playwright E2E suite (dev server)
+│   └── pwa-offline.spec.ts      # Offline reload verification (production export)
+├── public/                      # Static icons, manifest, sw.js, site-map.xml
+└── .github/
+    ├── ISSUE_TEMPLATE/          # Wrong content, missing topic, and subject requests
+    └── workflows/deploy.yml     # CI/CD pipeline
 ```
 
 ## Getting started
@@ -82,11 +91,14 @@ npm run build
 
 # Run the E2E test suite
 npx playwright test
+
+# Verify offline PWA reload against ./out
+npm run test:pwa
 ```
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on reporting errors and suggesting improvements.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on reporting errors, requesting new subjects, and formatting notes.
 
 ## License
 

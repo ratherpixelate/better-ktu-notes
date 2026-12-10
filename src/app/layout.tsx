@@ -21,6 +21,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const basePath = process.env.NODE_ENV === 'production' ? '/better-ktu-notes' : '';
+const OG_IMAGE_URL = 'https://ratherpixelate.github.io/better-ktu-notes/og-image-v2.png';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://ratherpixelate.github.io/better-ktu-notes/'),
@@ -28,36 +29,36 @@ export const metadata: Metadata = {
     canonical: 'https://ratherpixelate.github.io/better-ktu-notes/',
   },
   title: {
-    default: 'BetterKTUNotes · KTU 2024 Scheme',
+    default: 'BetterKTUNotes · KTU 2024 Scheme Notes',
     template: '%s · BetterKTUNotes',
   },
   description:
-    'Syllabus-aligned revision notes, hardware architectures, and university PYQ patterns for KTU 2024 Scheme Semester 3 IT & CSE.',
+    'Syllabus-aligned lecture & revision notes, worked derivations, and exam-focused guides for the KTU 2024 Scheme.',
   verification: {
     google: '62Y6TgvDOe7kKQfXWwdYuYnzZxeAMZkjKqErKv4UWQk',
   },
   openGraph: {
-    title: 'BetterKTUNotes · KTU 2024 Scheme',
+    title: 'BetterKTUNotes · KTU 2024 Scheme Notes',
     description:
-      'Direct syllabus revision notes without textbook fluff for APJ Abdul Kalam Technological University (KTU) 2024 Scheme S3.',
+      'Direct syllabus study notes without textbook fluff for APJ Abdul Kalam Technological University (KTU) 2024 Scheme.',
     url: 'https://ratherpixelate.github.io/better-ktu-notes/',
     siteName: 'BetterKTUNotes',
     type: 'website',
     images: [
       {
-        url: `${basePath}/og-image.png`,
+        url: OG_IMAGE_URL,
         width: 1200,
         height: 630,
-        alt: 'BetterKTUNotes · KTU 2024 Scheme S3 Revision Notes',
+        alt: 'BetterKTUNotes · KTU 2024 Scheme Notes',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'BetterKTUNotes · KTU 2024 Scheme',
+    title: 'BetterKTUNotes · KTU 2024 Scheme Notes',
     description:
-      'Direct syllabus revision notes without textbook fluff for APJ Abdul Kalam Technological University (KTU) 2024 Scheme S3.',
-    images: [`${basePath}/og-image.png`],
+      'Direct syllabus study notes without textbook fluff for APJ Abdul Kalam Technological University (KTU) 2024 Scheme.',
+    images: [OG_IMAGE_URL],
   },
   icons: {
     icon: [
@@ -101,7 +102,7 @@ export default function RootLayout({
               name: 'BetterKTUNotes',
               url: 'https://ratherpixelate.github.io/better-ktu-notes/',
               description:
-                'Syllabus-aligned revision notes and exam study material for APJ Abdul Kalam Technological University (KTU) 2024 Scheme Semester 3.',
+                'Syllabus-aligned study notes, derivations, and exam guides for APJ Abdul Kalam Technological University (KTU) 2024 Scheme.',
               publisher: {
                 '@type': 'Organization',
                 name: 'BetterKTUNotes',

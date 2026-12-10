@@ -24,15 +24,38 @@ export async function generateMetadata({
   const sub = getSubject(sem, subject);
   if (!semester || !sub) return {};
 
-  const fullTitle = `KTU ${sub.slug.toUpperCase()} Notes ${semester.shortLabel} (2024 Scheme) · ${sub.name}`;
+  const fullTitle = `KTU ${sub.slug.toUpperCase()} Notes (${semester.shortLabel}, 2024 Scheme) · ${sub.name}`;
+  const description = `${sub.code} ${sub.name} module notes, derivations, and exam-aligned study guides for KTU 2024 Scheme ${semester.shortLabel}.`;
+  const canonicalUrl = `https://ratherpixelate.github.io/better-ktu-notes/${sem}/${subject}/`;
+  const ogImageUrl = 'https://ratherpixelate.github.io/better-ktu-notes/og-image-v2.png';
 
   return {
     title: {
       absolute: fullTitle,
     },
-    description: `${sub.code} ${sub.name} module notes, derivations, and exam-aligned study guides for KTU 2024 Scheme ${semester.label}.`,
+    description,
     alternates: {
-      canonical: `https://ratherpixelate.github.io/better-ktu-notes/${sem}/${subject}/`,
+      canonical: canonicalUrl,
+    },
+    openGraph: {
+      title: fullTitle,
+      description,
+      url: canonicalUrl,
+      type: 'website',
+      images: [
+        {
+          url: ogImageUrl,
+          width: 1200,
+          height: 630,
+          alt: fullTitle,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: fullTitle,
+      description,
+      images: [ogImageUrl],
     },
   };
 }

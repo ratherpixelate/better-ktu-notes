@@ -23,11 +23,43 @@ export async function generateMetadata({
   const semester = getSemester(sem);
   if (!semester) return {};
 
+  const isActive = semester.status === 'active' && semester.subjects.length > 0;
+  const fullTitle = `KTU ${semester.shortLabel} Notes (2024 Scheme) · BetterKTUNotes`;
+  const subjectCodes = semester.subjects.map((s) => s.code).join(', ');
+  const description = isActive
+    ? `KTU 2024 Scheme ${semester.label} (${semester.shortLabel}) syllabus-aligned notes for ${subjectCodes}.`
+    : `KTU 2024 Scheme ${semester.label} (${semester.shortLabel}) study notes are currently planned.`;
+  const canonicalUrl = `https://ratherpixelate.github.io/better-ktu-notes/${sem}/`;
+  const ogImageUrl = 'https://ratherpixelate.github.io/better-ktu-notes/og-image-v2.png';
+
   return {
-    title: `${semester.label} (${semester.shortLabel}) · KTU 2024 Scheme`,
-    description: `Syllabus-aligned lecture & revision notes for KTU 2024 Scheme ${semester.label} (${semester.shortLabel}).`,
+    title: {
+      absolute: fullTitle,
+    },
+    description,
+    robots: isActive ? undefined : { index: false, follow: true },
     alternates: {
-      canonical: `https://ratherpixelate.github.io/better-ktu-notes/${sem}/`,
+      canonical: canonicalUrl,
+    },
+    openGraph: {
+      title: fullTitle,
+      description,
+      url: canonicalUrl,
+      type: 'website',
+      images: [
+        {
+          url: ogImageUrl,
+          width: 1200,
+          height: 630,
+          alt: fullTitle,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: fullTitle,
+      description,
+      images: [ogImageUrl],
     },
   };
 }

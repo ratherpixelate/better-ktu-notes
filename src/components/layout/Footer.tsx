@@ -26,7 +26,7 @@ export function Footer() {
           </p>
           <div className="footer-meta-tags">
             <span className="footer-pill">KTU 2024 Scheme</span>
-            <span className="footer-pill">S1–S8 B.Tech</span>
+            <span className="footer-pill">B.Tech Notes</span>
             <span className="footer-pill">Zero Tracking</span>
           </div>
         </div>
