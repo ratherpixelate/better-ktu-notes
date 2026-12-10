@@ -668,6 +668,15 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     // Check Privacy Policy discloses offline Service Worker caching
     await page.goto('/privacy/');
     await expect(page.locator('.legal-page')).toContainText('Offline Revision Cache');
+
+    // Check auto-generated sitemap exposes active routes and excludes legacy stubs & planned stubs
+    const sitemapRes = await request.get('/site-map.xml');
+    expect(sitemapRes.status()).toBe(200);
+    const sitemapXml = await sitemapRes.text();
+    expect(sitemapXml).toContain('https://ratherpixelate.github.io/better-ktu-notes/s3/dbms/module-1/');
+    expect(sitemapXml).toContain('https://ratherpixelate.github.io/better-ktu-notes/s3/ethics/');
+    expect(sitemapXml).not.toContain('/notes/');
+    expect(sitemapXml).not.toContain('/better-ktu-notes/s1/');
   });
 
 });

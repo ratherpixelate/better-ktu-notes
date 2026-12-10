@@ -6,7 +6,7 @@
   "main": "index.js",
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/build-search-index.mjs",
+    "prebuild": "node scripts/build-search-index.mjs && node scripts/build-sitemap.mjs",
     "build": "next build",
     "start": "next start",
     "test:pwa": "playwright test --config=playwright.prod.config.ts"
