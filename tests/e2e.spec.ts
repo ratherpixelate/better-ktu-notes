@@ -117,9 +117,16 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     const searchInput = page.locator('.search-input');
     await searchInput.fill('asymptotic');
 
-    // Verify search results appear
+    // Verify search results appear with semester-prefixed badge
     const results = page.locator('.search-result-item');
     await expect(results.first()).toBeVisible();
+    await expect(results.first()).toContainText('Asymptotic notations');
+    await expect(results.first().locator('.result-badge')).toContainText('S3 · DS M1');
+
+    // Test subject filter pill scoping + empty recovery inside modal
+    await page.locator('.search-filter-pill:has-text("DBMS")').click();
+    await expect(page.locator('.search-empty')).toBeVisible();
+    await page.locator('.search-empty-reset').click();
     await expect(results.first()).toContainText('Asymptotic notations');
 
     // Capture screenshot of search modal
@@ -610,10 +617,15 @@ test.describe('BetterKTUNotes E2E Suite', () => {
     await expect(page).toHaveURL(/\/s3\/ds\/module-1\/#t-asym$/);
     await expect(page.locator('#t-asym')).toBeVisible();
 
-    // Homepage should now display Continue Studying bar for DS Module 1
+    // Mark a topic revised to verify cross-semester progress on Homepage Directory
+    await page.locator('#t-asym input.rev').click();
+    await page.waitForTimeout(60);
+
+    // Homepage should now display Continue Studying bar and updated S3 revision counter
     await page.goto('/');
     await expect(page.locator('.continue-bar')).toBeVisible();
     await expect(page.locator('.continue-bar')).toContainText('PCITT303');
+    await expect(page.locator('.sem-dir-item.is-live .sem-dir-meta')).toHaveText(/5 Subjects · 1\/\d+ revised/);
   });
 
 });

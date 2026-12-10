@@ -2,7 +2,14 @@
   {
     "id": "t-pp",
     "title": "What past papers asked",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-pp",
     "chips": [
       "Likely exam"
@@ -13,7 +20,14 @@
   {
     "id": "t-eth",
     "title": "Ethics, personal ethics and professional ethics",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-eth",
     "chips": [
       "Define",
@@ -26,7 +40,14 @@
   {
     "id": "t-prof",
     "title": "Profession, professionalism and integrity",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-prof",
     "chips": [
       "Define",
@@ -39,7 +60,14 @@
   {
     "id": "t-dik",
     "title": "Data, information and knowledge",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-dik",
     "chips": [
       "Define",
@@ -52,7 +80,14 @@
   {
     "id": "t-cyber",
     "title": "Cybertrust, cybersecurity and data collection",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-cyber",
     "chips": [
       "Define",
@@ -65,7 +100,14 @@
   {
     "id": "t-hightech",
     "title": "High technologies: connecting people and places",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-hightech",
     "chips": [
       "Explain",
@@ -77,7 +119,14 @@
   {
     "id": "t-conflict",
     "title": "Managing conflict and collective bargaining",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-conflict",
     "chips": [
       "Define",
@@ -90,7 +139,14 @@
   {
     "id": "t-conf",
     "title": "Confidentiality",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-conf",
     "chips": [
       "Define",
@@ -103,7 +159,14 @@
   {
     "id": "t-codes",
     "title": "Codes of ethics",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-codes",
     "chips": [
       "Define",
@@ -116,7 +179,14 @@
   {
     "id": "t-g1",
     "title": "Basic concepts in gender studies",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-g1",
     "chips": [
       "Define",
@@ -129,7 +199,14 @@
   {
     "id": "t-g2",
     "title": "Gender stereotypes, disparity and discrimination",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-g2",
     "chips": [
       "Explain",
@@ -141,7 +218,14 @@
   {
     "id": "t-g3",
     "title": "History of women in science and technology",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-g3",
     "chips": [
       "Explain",
@@ -153,7 +237,14 @@
   {
     "id": "t-g4",
     "title": "Gendered technologies and innovations",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-g4",
     "chips": [
       "Define",
@@ -166,7 +257,14 @@
   {
     "id": "t-g5",
     "title": "Ethical values and practices: equity, diversity, gender justice",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-g5",
     "chips": [
       "Differentiate",
@@ -178,7 +276,14 @@
   {
     "id": "t-g6",
     "title": "Gender policy and empowerment initiatives",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-g6",
     "chips": [
       "Explain",
@@ -190,7 +295,14 @@
   {
     "id": "t-ed",
     "title": "Gender disparity in education: causes and solutions",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-ed",
     "chips": [
       "Explain",
@@ -202,7 +314,14 @@
   {
     "id": "t-aibias",
     "title": "Bias in technology: algorithms, AI and medical devices",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-aibias",
     "chips": [
       "Explain",
@@ -214,7 +333,14 @@
   {
     "id": "t-gx",
     "title": "Gender equity practices and empowerment initiatives",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-gx",
     "chips": [
       "Explain",
@@ -226,7 +352,14 @@
   {
     "id": "t-tech2",
     "title": "Extra points: cybertrust, high technology and conflict",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-tech2",
     "chips": [
       "Explain",
@@ -238,7 +371,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -249,7 +389,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "ETHICS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M1",
     "url": "/s3/ethics/module-1/#t-qa",
     "chips": [
       "Likely exam"
@@ -260,7 +407,14 @@
   {
     "id": "t-pp",
     "title": "What past papers asked",
-    "badge": "ETHICS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M2",
     "url": "/s3/ethics/module-2/#t-pp",
     "chips": [
       "Likely exam"
@@ -271,7 +425,14 @@
   {
     "id": "t-ee",
     "title": "Environmental ethics: definition, importance, history",
-    "badge": "ETHICS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M2",
     "url": "/s3/ethics/module-2/#t-ee",
     "chips": [
       "Define",
@@ -284,7 +445,14 @@
   {
     "id": "t-theory",
     "title": "Key philosophical theories: anthropocentrism, biocentrism, ecocentrism",
-    "badge": "ETHICS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M2",
     "url": "/s3/ethics/module-2/#t-theory",
     "chips": [
       "Differentiate",
@@ -296,7 +464,14 @@
   {
     "id": "t-wet",
     "title": "Case: industrial project near a wetland (three lenses)",
-    "badge": "ETHICS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M2",
     "url": "/s3/ethics/module-2/#t-wet",
     "chips": [
       "Apply",
@@ -308,7 +483,14 @@
   {
     "id": "t-se",
     "title": "Sustainable engineering: definition, scope, principles",
-    "badge": "ETHICS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M2",
     "url": "/s3/ethics/module-2/#t-se",
     "chips": [
       "Define",
@@ -321,7 +503,14 @@
   {
     "id": "t-tbl",
     "title": "Triple bottom line and sustainability metrics",
-    "badge": "ETHICS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M2",
     "url": "/s3/ethics/module-2/#t-tbl",
     "chips": [
       "Define",
@@ -334,7 +523,14 @@
   {
     "id": "t-lca",
     "title": "Life cycle analysis (LCA)",
-    "badge": "ETHICS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M2",
     "url": "/s3/ethics/module-2/#t-lca",
     "chips": [
       "Define",
@@ -347,7 +543,14 @@
   {
     "id": "t-eco",
     "title": "Ecosystem: structure and functions",
-    "badge": "ETHICS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M2",
     "url": "/s3/ethics/module-2/#t-eco",
     "chips": [
       "Define",
@@ -360,7 +563,14 @@
   {
     "id": "t-bio",
     "title": "Biodiversity: importance and human impact",
-    "badge": "ETHICS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M2",
     "url": "/s3/ethics/module-2/#t-bio",
     "chips": [
       "Define",
@@ -373,7 +583,14 @@
   {
     "id": "t-ker",
     "title": "Ecosystems of Kerala and India",
-    "badge": "ETHICS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M2",
     "url": "/s3/ethics/module-2/#t-ker",
     "chips": [
       "Explain",
@@ -385,7 +602,14 @@
   {
     "id": "t-land",
     "title": "Landscape ecology and urbanisation",
-    "badge": "ETHICS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M2",
     "url": "/s3/ethics/module-2/#t-land",
     "chips": [
       "Explain",
@@ -397,7 +621,14 @@
   {
     "id": "t-urb",
     "title": "Sustainable urban planning and green infrastructure",
-    "badge": "ETHICS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M2",
     "url": "/s3/ethics/module-2/#t-urb",
     "chips": [
       "Explain",
@@ -409,7 +640,14 @@
   {
     "id": "t-tblx",
     "title": "Examples and metrics to quote",
-    "badge": "ETHICS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M2",
     "url": "/s3/ethics/module-2/#t-tblx",
     "chips": [
       "Examples",
@@ -421,7 +659,14 @@
   {
     "id": "t-ecox",
     "title": "Extra points: ecosystems, biodiversity and landscape",
-    "badge": "ETHICS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M2",
     "url": "/s3/ethics/module-2/#t-ecox",
     "chips": [
       "Explain",
@@ -433,7 +678,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "ETHICS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M2",
     "url": "/s3/ethics/module-2/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -444,7 +696,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "ETHICS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M2",
     "url": "/s3/ethics/module-2/#t-qa",
     "chips": [
       "Likely exam"
@@ -455,7 +714,14 @@
   {
     "id": "t-pp",
     "title": "What past papers asked",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-pp",
     "chips": [
       "Likely exam"
@@ -466,7 +732,14 @@
   {
     "id": "t-hyd",
     "title": "Hydrology and the water cycle",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-hyd",
     "chips": [
       "Define",
@@ -479,7 +752,14 @@
   {
     "id": "t-scar",
     "title": "Water scarcity and pollution",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-scar",
     "chips": [
       "Explain",
@@ -491,7 +771,14 @@
   {
     "id": "t-wm",
     "title": "Sustainable water management practices",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-wm",
     "chips": [
       "List",
@@ -504,7 +791,14 @@
   {
     "id": "t-ef",
     "title": "Environmental flow, disruptions and disasters",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-ef",
     "chips": [
       "Define",
@@ -516,7 +810,14 @@
   {
     "id": "t-zw",
     "title": "Zero waste: definition, principles, strategies",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-zw",
     "chips": [
       "Define",
@@ -529,7 +830,14 @@
   {
     "id": "t-zwcase",
     "title": "Zero-waste case studies and campus plan",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-zwcase",
     "chips": [
       "Case studies",
@@ -542,7 +850,14 @@
   {
     "id": "t-ce",
     "title": "Circular economy",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-ce",
     "chips": [
       "Define",
@@ -555,7 +870,14 @@
   {
     "id": "t-dg",
     "title": "Degrowth principles",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-dg",
     "chips": [
       "Define",
@@ -568,7 +890,14 @@
   {
     "id": "t-mob",
     "title": "Impacts of transportation on environment and climate",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-mob",
     "chips": [
       "Explain",
@@ -580,7 +909,14 @@
   {
     "id": "t-smob",
     "title": "Sustainable transport: tenets and solutions",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-smob",
     "chips": [
       "Define",
@@ -593,7 +929,14 @@
   {
     "id": "t-kmob",
     "title": "Mobility plan for a medium-sized Kerala town",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-kmob",
     "chips": [
       "Plan",
@@ -605,7 +948,14 @@
   {
     "id": "t-wx1",
     "title": "Water: pollution types, treatment, irrigation and drought",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-wx1",
     "chips": [
       "Explain",
@@ -617,7 +967,14 @@
   {
     "id": "t-zwx",
     "title": "Zero waste and circular economy: extra points",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-zwx",
     "chips": [
       "Explain",
@@ -629,7 +986,14 @@
   {
     "id": "t-mobx",
     "title": "Mobility: extra points",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-mobx",
     "chips": [
       "Explain",
@@ -641,7 +1005,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -652,7 +1023,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "ETHICS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M3",
     "url": "/s3/ethics/module-3/#t-qa",
     "chips": [
       "Likely exam"
@@ -663,7 +1041,14 @@
   {
     "id": "t-pp",
     "title": "What past papers asked",
-    "badge": "ETHICS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M4",
     "url": "/s3/ethics/module-4/#t-pp",
     "chips": [
       "Likely exam"
@@ -674,7 +1059,14 @@
   {
     "id": "t-re",
     "title": "Renewable energy sources: solar, wind, hydro, biomass",
-    "badge": "ETHICS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M4",
     "url": "/s3/ethics/module-4/#t-re",
     "chips": [
       "Compare",
@@ -687,7 +1079,14 @@
   {
     "id": "t-rein",
     "title": "Renewable energy in India: challenges and opportunities",
-    "badge": "ETHICS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M4",
     "url": "/s3/ethics/module-4/#t-rein",
     "chips": [
       "Explain",
@@ -699,7 +1098,14 @@
   {
     "id": "t-rek",
     "title": "Scaling up renewable energy in Kerala",
-    "badge": "ETHICS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M4",
     "url": "/s3/ethics/module-4/#t-rek",
     "chips": [
       "Explain",
@@ -711,7 +1117,14 @@
   {
     "id": "t-cc",
     "title": "Climate change: causes, greenhouse gases and evidence",
-    "badge": "ETHICS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M4",
     "url": "/s3/ethics/module-4/#t-cc",
     "chips": [
       "Define",
@@ -724,7 +1137,14 @@
   {
     "id": "t-cci",
     "title": "Impacts of climate change",
-    "badge": "ETHICS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M4",
     "url": "/s3/ethics/module-4/#t-cci",
     "chips": [
       "Explain",
@@ -736,7 +1156,14 @@
   {
     "id": "t-eng",
     "title": "Engineering solutions: mitigate, adapt, build resilience",
-    "badge": "ETHICS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M4",
     "url": "/s3/ethics/module-4/#t-eng",
     "chips": [
       "Explain",
@@ -748,7 +1175,14 @@
   {
     "id": "t-pol",
     "title": "Environmental policies, laws and agreements",
-    "badge": "ETHICS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M4",
     "url": "/s3/ethics/module-4/#t-pol",
     "chips": [
       "List",
@@ -761,7 +1195,14 @@
   {
     "id": "t-role",
     "title": "Role of engineers and ethics in policy",
-    "badge": "ETHICS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M4",
     "url": "/s3/ethics/module-4/#t-role",
     "chips": [
       "Explain",
@@ -773,7 +1214,14 @@
   {
     "id": "t-case",
     "title": "Case studies and future directions",
-    "badge": "ETHICS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M4",
     "url": "/s3/ethics/module-4/#t-case",
     "chips": [
       "Case studies",
@@ -786,7 +1234,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "ETHICS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M4",
     "url": "/s3/ethics/module-4/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -797,7 +1252,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "ETHICS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ethics",
+    "subjectCode": "UCHUT347",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · ETHICS M4",
     "url": "/s3/ethics/module-4/#t-qa",
     "chips": [
       "Likely exam"
@@ -808,7 +1270,14 @@
   {
     "id": "t-abs",
     "title": "Digital abstraction",
-    "badge": "DELD M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M1",
     "url": "/s3/deld/module-1/#t-abs",
     "chips": [
       "Define",
@@ -820,7 +1289,14 @@
   {
     "id": "t-num",
     "title": "Number systems and conversion",
-    "badge": "DELD M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M1",
     "url": "/s3/deld/module-1/#t-num",
     "chips": [
       "Define",
@@ -833,7 +1309,14 @@
   {
     "id": "t-arith",
     "title": "Binary addition and subtraction",
-    "badge": "DELD M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M1",
     "url": "/s3/deld/module-1/#t-arith",
     "chips": [
       "Numerical",
@@ -846,7 +1329,14 @@
   {
     "id": "t-signed",
     "title": "Signed numbers",
-    "badge": "DELD M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M1",
     "url": "/s3/deld/module-1/#t-signed",
     "chips": [
       "Define",
@@ -860,7 +1350,14 @@
   {
     "id": "t-fixed",
     "title": "Fixed-point numbers",
-    "badge": "DELD M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M1",
     "url": "/s3/deld/module-1/#t-fixed",
     "chips": [
       "Define",
@@ -872,7 +1369,14 @@
   {
     "id": "t-float",
     "title": "Floating-point numbers",
-    "badge": "DELD M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M1",
     "url": "/s3/deld/module-1/#t-float",
     "chips": [
       "Define",
@@ -886,7 +1390,14 @@
   {
     "id": "t-gates",
     "title": "Logic circuits and gates",
-    "badge": "DELD M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M1",
     "url": "/s3/deld/module-1/#t-gates",
     "chips": [
       "Define",
@@ -900,7 +1411,14 @@
   {
     "id": "t-levels",
     "title": "Logic levels, DC specifications and noise margins",
-    "badge": "DELD M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M1",
     "url": "/s3/deld/module-1/#t-levels",
     "chips": [
       "Define",
@@ -914,7 +1432,14 @@
   {
     "id": "t-loads",
     "title": "Driving loads",
-    "badge": "DELD M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M1",
     "url": "/s3/deld/module-1/#t-loads",
     "chips": [
       "Define",
@@ -928,7 +1453,14 @@
   {
     "id": "t-hdl",
     "title": "HDL abstraction and the design flow",
-    "badge": "DELD M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M1",
     "url": "/s3/deld/module-1/#t-hdl",
     "chips": [
       "Define",
@@ -942,7 +1474,14 @@
   {
     "id": "t-vlog",
     "title": "Verilog constructs: module, data types, operators",
-    "badge": "DELD M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M1",
     "url": "/s3/deld/module-1/#t-vlog",
     "chips": [
       "Define",
@@ -956,7 +1495,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "DELD M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M1",
     "url": "/s3/deld/module-1/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -967,7 +1513,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "DELD M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M1",
     "url": "/s3/deld/module-1/#t-qa",
     "chips": [
       "Revise the night before"
@@ -978,7 +1531,14 @@
   {
     "id": "t-alg",
     "title": "Boolean algebra: operations, axioms, theorems",
-    "badge": "DELD M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M2",
     "url": "/s3/deld/module-2/#t-alg",
     "chips": [
       "Define",
@@ -991,7 +1551,14 @@
   {
     "id": "t-can",
     "title": "Combinational logic analysis: canonical SOP and POS",
-    "badge": "DELD M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M2",
     "url": "/s3/deld/module-2/#t-can",
     "chips": [
       "Define",
@@ -1004,7 +1571,14 @@
   {
     "id": "t-min",
     "title": "Logic minimization: algebraic method",
-    "badge": "DELD M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M2",
     "url": "/s3/deld/module-2/#t-min",
     "chips": [
       "Define",
@@ -1017,7 +1591,14 @@
   {
     "id": "t-kmap",
     "title": "K-map (Karnaugh map) minimization",
-    "badge": "DELD M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M2",
     "url": "/s3/deld/module-2/#t-kmap",
     "chips": [
       "Define",
@@ -1031,7 +1612,14 @@
   {
     "id": "t-dc",
     "title": "Don't care conditions",
-    "badge": "DELD M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M2",
     "url": "/s3/deld/module-2/#t-dc",
     "chips": [
       "Define",
@@ -1044,7 +1632,14 @@
   {
     "id": "t-conv",
     "title": "Code converters",
-    "badge": "DELD M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M2",
     "url": "/s3/deld/module-2/#t-conv",
     "chips": [
       "Define",
@@ -1058,7 +1653,14 @@
   {
     "id": "t-bcd",
     "title": "BCD code addition",
-    "badge": "DELD M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M2",
     "url": "/s3/deld/module-2/#t-bcd",
     "chips": [
       "Numerical",
@@ -1071,7 +1673,14 @@
   {
     "id": "t-vca",
     "title": "Modeling concurrent functionality: continuous assignment",
-    "badge": "DELD M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M2",
     "url": "/s3/deld/module-2/#t-vca",
     "chips": [
       "Define",
@@ -1084,7 +1693,14 @@
   {
     "id": "t-vcond",
     "title": "Continuous assignment with the conditional operator",
-    "badge": "DELD M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M2",
     "url": "/s3/deld/module-2/#t-vcond",
     "chips": [
       "Define",
@@ -1098,7 +1714,14 @@
   {
     "id": "t-vdel",
     "title": "Continuous assignment with delay",
-    "badge": "DELD M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M2",
     "url": "/s3/deld/module-2/#t-vdel",
     "chips": [
       "Define",
@@ -1112,7 +1735,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "DELD M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M2",
     "url": "/s3/deld/module-2/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -1123,7 +1753,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "DELD M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M2",
     "url": "/s3/deld/module-2/#t-qa",
     "chips": [
       "Revise the night before"
@@ -1134,7 +1771,14 @@
   {
     "id": "t-dec",
     "title": "Decoders and the one-hot decoder",
-    "badge": "DELD M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M3",
     "url": "/s3/deld/module-3/#t-dec",
     "chips": [
       "Define",
@@ -1147,7 +1791,14 @@
   {
     "id": "t-seg",
     "title": "Seven-segment display decoder (BCD to seven-segment)",
-    "badge": "DELD M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M3",
     "url": "/s3/deld/module-3/#t-seg",
     "chips": [
       "Define",
@@ -1161,7 +1812,14 @@
   {
     "id": "t-enc",
     "title": "Encoders and the priority encoder",
-    "badge": "DELD M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M3",
     "url": "/s3/deld/module-3/#t-enc",
     "chips": [
       "Define",
@@ -1175,7 +1833,14 @@
   {
     "id": "t-mux",
     "title": "Multiplexers (MUX)",
-    "badge": "DELD M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M3",
     "url": "/s3/deld/module-3/#t-mux",
     "chips": [
       "Define",
@@ -1189,7 +1854,14 @@
   {
     "id": "t-demux",
     "title": "Demultiplexers (DEMUX)",
-    "badge": "DELD M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M3",
     "url": "/s3/deld/module-3/#t-demux",
     "chips": [
       "Define",
@@ -1203,7 +1875,14 @@
   {
     "id": "t-add",
     "title": "Arithmetic circuits: adders and subtractors",
-    "badge": "DELD M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M3",
     "url": "/s3/deld/module-3/#t-add",
     "chips": [
       "Define",
@@ -1217,7 +1896,14 @@
   {
     "id": "t-comp",
     "title": "Comparators",
-    "badge": "DELD M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M3",
     "url": "/s3/deld/module-3/#t-comp",
     "chips": [
       "Define",
@@ -1231,7 +1917,14 @@
   {
     "id": "t-hier",
     "title": "Structural design and hierarchy: module instantiation",
-    "badge": "DELD M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M3",
     "url": "/s3/deld/module-3/#t-hier",
     "chips": [
       "Define",
@@ -1244,7 +1937,14 @@
   {
     "id": "t-prim",
     "title": "Gate-level primitives",
-    "badge": "DELD M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M3",
     "url": "/s3/deld/module-3/#t-prim",
     "chips": [
       "Define",
@@ -1257,7 +1957,14 @@
   {
     "id": "t-udp",
     "title": "User defined primitives (UDP)",
-    "badge": "DELD M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M3",
     "url": "/s3/deld/module-3/#t-udp",
     "chips": [
       "Define",
@@ -1271,7 +1978,14 @@
   {
     "id": "t-pdel",
     "title": "Adding delay to primitives",
-    "badge": "DELD M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M3",
     "url": "/s3/deld/module-3/#t-pdel",
     "chips": [
       "Define",
@@ -1284,7 +1998,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "DELD M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M3",
     "url": "/s3/deld/module-3/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -1295,7 +2016,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "DELD M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M3",
     "url": "/s3/deld/module-3/#t-qa",
     "chips": [
       "Revise the night before"
@@ -1306,7 +2034,14 @@
   {
     "id": "t-seq",
     "title": "Sequential logic, latch and flip-flop",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-seq",
     "chips": [
       "Define",
@@ -1319,7 +2054,14 @@
   {
     "id": "t-sr",
     "title": "SR latch",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-sr",
     "chips": [
       "Define",
@@ -1333,7 +2075,14 @@
   {
     "id": "t-srE",
     "title": "SR latch with enable",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-srE",
     "chips": [
       "Define",
@@ -1347,7 +2096,14 @@
   {
     "id": "t-jk",
     "title": "JK flip-flop",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-jk",
     "chips": [
       "Define",
@@ -1362,7 +2118,14 @@
   {
     "id": "t-d",
     "title": "D flip-flop",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-d",
     "chips": [
       "Define",
@@ -1376,7 +2139,14 @@
   {
     "id": "t-en",
     "title": "Register enabled flip-flop",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-en",
     "chips": [
       "Define",
@@ -1389,7 +2159,14 @@
   {
     "id": "t-rst",
     "title": "Resettable flip-flop",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-rst",
     "chips": [
       "Define",
@@ -1403,7 +2180,14 @@
   {
     "id": "t-time",
     "title": "Sequential logic timing considerations",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-time",
     "chips": [
       "Define",
@@ -1417,7 +2201,14 @@
   {
     "id": "t-div",
     "title": "Toggle flop clock divider",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-div",
     "chips": [
       "Define",
@@ -1431,7 +2222,14 @@
   {
     "id": "t-rip",
     "title": "Asynchronous (ripple) counter",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-rip",
     "chips": [
       "Define",
@@ -1445,7 +2243,14 @@
   {
     "id": "t-sh",
     "title": "Shift registers",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-sh",
     "chips": [
       "Define",
@@ -1459,7 +2264,14 @@
   {
     "id": "t-fsm",
     "title": "Finite state machines: Moore and Mealy",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-fsm",
     "chips": [
       "Define",
@@ -1473,7 +2285,14 @@
   {
     "id": "t-des",
     "title": "FSM design process and logic synthesis",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-des",
     "chips": [
       "Algorithm",
@@ -1487,7 +2306,14 @@
   {
     "id": "t-cnt",
     "title": "Synchronous counters",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-cnt",
     "chips": [
       "Define",
@@ -1501,7 +2327,14 @@
   {
     "id": "t-proc",
     "title": "Procedural assignment",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-proc",
     "chips": [
       "Define",
@@ -1514,7 +2347,14 @@
   {
     "id": "t-cond",
     "title": "Conditional programming constructs",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-cond",
     "chips": [
       "Define",
@@ -1527,7 +2367,14 @@
   {
     "id": "t-tb",
     "title": "Test benches",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-tb",
     "chips": [
       "Define",
@@ -1540,7 +2387,14 @@
   {
     "id": "t-vdff",
     "title": "Modeling a D flip-flop in Verilog",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-vdff",
     "chips": [
       "Likely exam",
@@ -1552,7 +2406,14 @@
   {
     "id": "t-vfsm",
     "title": "Modeling an FSM in Verilog",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-vfsm",
     "chips": [
       "Likely exam",
@@ -1564,7 +2425,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -1575,7 +2443,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "DELD M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "deld",
+    "subjectCode": "GAEST305",
+    "branches": [
+      "Common"
+    ],
+    "badge": "S3 · DELD M4",
     "url": "/s3/deld/module-4/#t-qa",
     "chips": [
       "Revise the night before"
@@ -1586,7 +2461,14 @@
   {
     "id": "t-orgarch",
     "title": "Organization vs architecture",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-orgarch",
     "chips": [
       "Differentiate",
@@ -1598,7 +2480,14 @@
   {
     "id": "t-units",
     "title": "Functional units of a computer",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-units",
     "chips": [
       "Draw",
@@ -1610,7 +2499,14 @@
   {
     "id": "t-ops",
     "title": "Basic operational concepts",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-ops",
     "chips": [
       "Explain steps",
@@ -1622,7 +2518,14 @@
   {
     "id": "t-interrupt",
     "title": "Interrupts",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-interrupt",
     "chips": [
       "Define",
@@ -1634,7 +2537,14 @@
   {
     "id": "t-bus",
     "title": "Bus structures",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-bus",
     "chips": [
       "Draw",
@@ -1646,7 +2556,14 @@
   {
     "id": "t-software",
     "title": "System software",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-software",
     "chips": [
       "Short note"
@@ -1657,7 +2574,14 @@
   {
     "id": "t-memory",
     "title": "Memory locations and addresses",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-memory",
     "chips": [
       "Numerical",
@@ -1669,7 +2593,14 @@
   {
     "id": "t-signed",
     "title": "Signed integer representations",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-signed",
     "chips": [
       "Numerical",
@@ -1681,7 +2612,14 @@
   {
     "id": "t-float",
     "title": "IEEE 754 floating point",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-float",
     "chips": [
       "Numerical"
@@ -1692,7 +2630,14 @@
   {
     "id": "t-formats",
     "title": "Instruction types and formats",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-formats",
     "chips": [
       "Numerical",
@@ -1704,7 +2649,14 @@
   {
     "id": "t-seq",
     "title": "Instruction sequencing and branching",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-seq",
     "chips": [
       "Explain",
@@ -1716,7 +2668,14 @@
   {
     "id": "t-shifts",
     "title": "Logical and arithmetic shifts",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-shifts",
     "chips": [
       "Numerical",
@@ -1728,7 +2687,14 @@
   {
     "id": "t-modes",
     "title": "Addressing modes",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-modes",
     "chips": [
       "Numerical",
@@ -1741,7 +2707,14 @@
   {
     "id": "t-isa",
     "title": "Instruction set architecture principles",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-isa",
     "chips": [
       "Define",
@@ -1753,7 +2726,14 @@
   {
     "id": "t-encoding",
     "title": "Encoding of instructions",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-encoding",
     "chips": [
       "Numerical",
@@ -1765,7 +2745,14 @@
   {
     "id": "t-risc",
     "title": "RISC architecture",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-risc",
     "chips": [
       "Explain",
@@ -1777,7 +2764,14 @@
   {
     "id": "t-riscvscisc",
     "title": "RISC vs CISC",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-riscvscisc",
     "chips": [
       "Differentiate",
@@ -1789,7 +2783,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "COA M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M1",
     "url": "/s3/coa/module-1/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -1800,7 +2801,14 @@
   {
     "id": "t-single",
     "title": "Single-cycle processor",
-    "badge": "COA M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M2",
     "url": "/s3/coa/module-2/#t-single",
     "chips": [
       "Define",
@@ -1812,7 +2820,14 @@
   {
     "id": "t-multi",
     "title": "Multi-cycle processor",
-    "badge": "COA M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M2",
     "url": "/s3/coa/module-2/#t-multi",
     "chips": [
       "Differentiate",
@@ -1824,7 +2839,14 @@
   {
     "id": "t-intro",
     "title": "Introduction to pipelining",
-    "badge": "COA M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M2",
     "url": "/s3/coa/module-2/#t-intro",
     "chips": [
       "Define",
@@ -1837,7 +2859,14 @@
   {
     "id": "t-stages",
     "title": "The five-stage RISC pipeline",
-    "badge": "COA M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M2",
     "url": "/s3/coa/module-2/#t-stages",
     "chips": [
       "Draw",
@@ -1850,7 +2879,14 @@
   {
     "id": "t-perf",
     "title": "Pipeline performance",
-    "badge": "COA M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M2",
     "url": "/s3/coa/module-2/#t-perf",
     "chips": [
       "Numerical",
@@ -1862,7 +2898,14 @@
   {
     "id": "t-struct",
     "title": "Pipeline hazards and structural hazards",
-    "badge": "COA M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M2",
     "url": "/s3/coa/module-2/#t-struct",
     "chips": [
       "Define",
@@ -1874,7 +2917,14 @@
   {
     "id": "t-data",
     "title": "Data hazards",
-    "badge": "COA M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M2",
     "url": "/s3/coa/module-2/#t-data",
     "chips": [
       "Numerical",
@@ -1887,7 +2937,14 @@
   {
     "id": "t-control",
     "title": "Control hazards",
-    "badge": "COA M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M2",
     "url": "/s3/coa/module-2/#t-control",
     "chips": [
       "Numerical",
@@ -1900,7 +2957,14 @@
   {
     "id": "t-impl",
     "title": "Pipelining implementation",
-    "badge": "COA M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M2",
     "url": "/s3/coa/module-2/#t-impl",
     "chips": [
       "Explain",
@@ -1912,7 +2976,14 @@
   {
     "id": "t-multicycle",
     "title": "RISC-V integer pipeline with multicycle operations",
-    "badge": "COA M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M2",
     "url": "/s3/coa/module-2/#t-multicycle",
     "chips": [
       "Define",
@@ -1925,7 +2996,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "COA M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M2",
     "url": "/s3/coa/module-2/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -1936,7 +3014,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "COA M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M2",
     "url": "/s3/coa/module-2/#t-qa",
     "chips": [
       "Covers every syllabus line"
@@ -1947,7 +3032,14 @@
   {
     "id": "t-hier",
     "title": "Memory hierarchy and locality",
-    "badge": "COA M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M3",
     "url": "/s3/coa/module-3/#t-hier",
     "chips": [
       "Define",
@@ -1959,7 +3051,14 @@
   {
     "id": "t-basic",
     "title": "Cache basics and addressing",
-    "badge": "COA M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M3",
     "url": "/s3/coa/module-3/#t-basic",
     "chips": [
       "Define",
@@ -1972,7 +3071,14 @@
   {
     "id": "t-map",
     "title": "Cache mapping and block identification",
-    "badge": "COA M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M3",
     "url": "/s3/coa/module-3/#t-map",
     "chips": [
       "Differentiate",
@@ -1985,7 +3091,14 @@
   {
     "id": "t-repl",
     "title": "Block replacement",
-    "badge": "COA M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M3",
     "url": "/s3/coa/module-3/#t-repl",
     "chips": [
       "Differentiate",
@@ -1997,7 +3110,14 @@
   {
     "id": "t-write",
     "title": "Write strategy and cache types",
-    "badge": "COA M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M3",
     "url": "/s3/coa/module-3/#t-write",
     "chips": [
       "Differentiate",
@@ -2009,7 +3129,14 @@
   {
     "id": "t-miss",
     "title": "Types of cache misses",
-    "badge": "COA M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M3",
     "url": "/s3/coa/module-3/#t-miss",
     "chips": [
       "Define",
@@ -2021,7 +3148,14 @@
   {
     "id": "t-perf",
     "title": "Cache performance: AMAT",
-    "badge": "COA M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M3",
     "url": "/s3/coa/module-3/#t-perf",
     "chips": [
       "Numerical"
@@ -2032,7 +3166,14 @@
   {
     "id": "t-opt",
     "title": "Six basic cache optimizations",
-    "badge": "COA M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M3",
     "url": "/s3/coa/module-3/#t-opt",
     "chips": [
       "Explain"
@@ -2043,7 +3184,14 @@
   {
     "id": "t-dram",
     "title": "DRAM, SRAM and DRAM organization",
-    "badge": "COA M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M3",
     "url": "/s3/coa/module-3/#t-dram",
     "chips": [
       "Differentiate",
@@ -2056,7 +3204,14 @@
   {
     "id": "t-mod",
     "title": "Memory modules, banks and interleaving",
-    "badge": "COA M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M3",
     "url": "/s3/coa/module-3/#t-mod",
     "chips": [
       "Explain",
@@ -2069,7 +3224,14 @@
   {
     "id": "t-proto",
     "title": "DRAM access protocol and commands",
-    "badge": "COA M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M3",
     "url": "/s3/coa/module-3/#t-proto",
     "chips": [
       "Explain",
@@ -2082,7 +3244,14 @@
   {
     "id": "t-ctrl",
     "title": "DRAM controller architecture",
-    "badge": "COA M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M3",
     "url": "/s3/coa/module-3/#t-ctrl",
     "chips": [
       "Draw",
@@ -2094,7 +3263,14 @@
   {
     "id": "t-amap",
     "title": "DRAM address mapping",
-    "badge": "COA M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M3",
     "url": "/s3/coa/module-3/#t-amap",
     "chips": [
       "Numerical",
@@ -2107,7 +3283,14 @@
   {
     "id": "t-rbm",
     "title": "Row buffer management policies",
-    "badge": "COA M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M3",
     "url": "/s3/coa/module-3/#t-rbm",
     "chips": [
       "Differentiate",
@@ -2119,7 +3302,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "COA M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M3",
     "url": "/s3/coa/module-3/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -2130,7 +3320,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "COA M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M3",
     "url": "/s3/coa/module-3/#t-qa",
     "chips": [
       "Open each one after you try it"
@@ -2141,7 +3338,14 @@
   {
     "id": "t-why",
     "title": "Why multiprocessors, and why parallel programs are hard",
-    "badge": "COA M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M4",
     "url": "/s3/coa/module-4/#t-why",
     "chips": [
       "Define",
@@ -2153,7 +3357,14 @@
   {
     "id": "t-flynn",
     "title": "SISD, MIMD, SIMD, SPMD (and MISD)",
-    "badge": "COA M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M4",
     "url": "/s3/coa/module-4/#t-flynn",
     "chips": [
       "Likely exam",
@@ -2167,7 +3378,14 @@
   {
     "id": "t-simd",
     "title": "SIMD in detail",
-    "badge": "COA M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M4",
     "url": "/s3/coa/module-4/#t-simd",
     "chips": [
       "Likely exam",
@@ -2180,7 +3398,14 @@
   {
     "id": "t-vec",
     "title": "Vector architecture",
-    "badge": "COA M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M4",
     "url": "/s3/coa/module-4/#t-vec",
     "chips": [
       "Explain",
@@ -2193,7 +3418,14 @@
   {
     "id": "t-mt",
     "title": "Hardware multithreading",
-    "badge": "COA M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M4",
     "url": "/s3/coa/module-4/#t-mt",
     "chips": [
       "Differentiate",
@@ -2205,7 +3437,14 @@
   {
     "id": "t-smp",
     "title": "Multicore and other shared memory multiprocessors",
-    "badge": "COA M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M4",
     "url": "/s3/coa/module-4/#t-smp",
     "chips": [
       "Define",
@@ -2218,7 +3457,14 @@
   {
     "id": "t-i7",
     "title": "Case study: Intel Core i7",
-    "badge": "COA M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M4",
     "url": "/s3/coa/module-4/#t-i7",
     "chips": [
       "Explain",
@@ -2230,7 +3476,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "COA M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M4",
     "url": "/s3/coa/module-4/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -2241,7 +3494,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "COA M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "coa",
+    "subjectCode": "PCITT302",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · COA M4",
     "url": "/s3/coa/module-4/#t-qa",
     "chips": [
       "The first five are the likely ones"
@@ -2252,7 +3512,14 @@
   {
     "id": "t-basics",
     "title": "Data, information and data structures",
-    "badge": "DS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M1",
     "url": "/s3/ds/module-1/#t-basics",
     "chips": [
       "Define",
@@ -2264,7 +3531,14 @@
   {
     "id": "t-classes",
     "title": "Classification of data structures",
-    "badge": "DS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M1",
     "url": "/s3/ds/module-1/#t-classes",
     "chips": [
       "Differentiate",
@@ -2277,7 +3551,14 @@
   {
     "id": "t-space",
     "title": "Algorithm analysis: space complexity",
-    "badge": "DS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M1",
     "url": "/s3/ds/module-1/#t-space",
     "chips": [
       "Define",
@@ -2289,7 +3570,14 @@
   {
     "id": "t-time",
     "title": "Time complexity and growth functions",
-    "badge": "DS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M1",
     "url": "/s3/ds/module-1/#t-time",
     "chips": [
       "Draw graph",
@@ -2302,7 +3590,14 @@
   {
     "id": "t-asym",
     "title": "Asymptotic notations: best, worst, average case",
-    "badge": "DS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M1",
     "url": "/s3/ds/module-1/#t-asym",
     "chips": [
       "Define",
@@ -2315,7 +3610,14 @@
   {
     "id": "t-arrays",
     "title": "Arrays and address calculation",
-    "badge": "DS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M1",
     "url": "/s3/ds/module-1/#t-arrays",
     "chips": [
       "Numerical",
@@ -2328,7 +3630,14 @@
   {
     "id": "t-sparse",
     "title": "Sparse matrix",
-    "badge": "DS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M1",
     "url": "/s3/ds/module-1/#t-sparse",
     "chips": [
       "Define",
@@ -2341,7 +3650,14 @@
   {
     "id": "t-poly",
     "title": "Polynomial representation and addition",
-    "badge": "DS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M1",
     "url": "/s3/ds/module-1/#t-poly",
     "chips": [
       "Algorithm",
@@ -2354,7 +3670,14 @@
   {
     "id": "t-stack",
     "title": "Stack using an array",
-    "badge": "DS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M1",
     "url": "/s3/ds/module-1/#t-stack",
     "chips": [
       "Algorithm",
@@ -2367,7 +3690,14 @@
   {
     "id": "t-queue",
     "title": "Queue using an array",
-    "badge": "DS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M1",
     "url": "/s3/ds/module-1/#t-queue",
     "chips": [
       "Algorithm",
@@ -2380,7 +3710,14 @@
   {
     "id": "t-cqueue",
     "title": "Circular queue",
-    "badge": "DS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M1",
     "url": "/s3/ds/module-1/#t-cqueue",
     "chips": [
       "Algorithm",
@@ -2393,7 +3730,14 @@
   {
     "id": "t-deque",
     "title": "Other queues: deque and priority queue",
-    "badge": "DS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M1",
     "url": "/s3/ds/module-1/#t-deque",
     "chips": [
       "Define",
@@ -2406,7 +3750,14 @@
   {
     "id": "t-postfix",
     "title": "Infix to postfix conversion using a stack",
-    "badge": "DS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M1",
     "url": "/s3/ds/module-1/#t-postfix",
     "chips": [
       "Numerical",
@@ -2419,7 +3770,14 @@
   {
     "id": "t-eval",
     "title": "Postfix evaluation using a stack",
-    "badge": "DS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M1",
     "url": "/s3/ds/module-1/#t-eval",
     "chips": [
       "Numerical",
@@ -2432,7 +3790,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "DS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M1",
     "url": "/s3/ds/module-1/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -2443,7 +3808,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "DS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M1",
     "url": "/s3/ds/module-1/#t-qa",
     "chips": [
       "Covers every syllabus line"
@@ -2454,7 +3826,14 @@
   {
     "id": "t-pyq",
     "title": "What the past papers asked",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-pyq",
     "chips": [
       "Past paper",
@@ -2466,7 +3845,14 @@
   {
     "id": "t-ls",
     "title": "Linear search",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-ls",
     "chips": [
       "Define",
@@ -2480,7 +3866,14 @@
   {
     "id": "t-bs",
     "title": "Binary search",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-bs",
     "chips": [
       "Define",
@@ -2494,7 +3887,14 @@
   {
     "id": "t-bub",
     "title": "Bubble sort",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-bub",
     "chips": [
       "Define",
@@ -2508,7 +3908,14 @@
   {
     "id": "t-sel",
     "title": "Selection sort",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-sel",
     "chips": [
       "Define",
@@ -2522,7 +3929,14 @@
   {
     "id": "t-ins",
     "title": "Insertion sort",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-ins",
     "chips": [
       "Define",
@@ -2536,7 +3950,14 @@
   {
     "id": "t-qs",
     "title": "Quick sort (recursive)",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-qs",
     "chips": [
       "Define",
@@ -2550,7 +3971,14 @@
   {
     "id": "t-ms",
     "title": "Merge sort (recursive)",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-ms",
     "chips": [
       "Define",
@@ -2564,7 +3992,14 @@
   {
     "id": "t-hs",
     "title": "Heap sort",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-hs",
     "chips": [
       "Define",
@@ -2578,7 +4013,14 @@
   {
     "id": "t-cmp",
     "title": "Comparing the sorting algorithms",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-cmp",
     "chips": [
       "Differentiate",
@@ -2590,7 +4032,14 @@
   {
     "id": "t-hash",
     "title": "Hashing and hash tables",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-hash",
     "chips": [
       "Define",
@@ -2603,7 +4052,14 @@
   {
     "id": "t-hf",
     "title": "Hash functions",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-hf",
     "chips": [
       "Define",
@@ -2617,7 +4073,14 @@
   {
     "id": "t-lp",
     "title": "Closed hashing and linear probing",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-lp",
     "chips": [
       "Define",
@@ -2632,7 +4095,14 @@
   {
     "id": "t-chain",
     "title": "Open hashing: separate chaining",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-chain",
     "chips": [
       "Define",
@@ -2646,7 +4116,14 @@
   {
     "id": "t-rem",
     "title": "Remedies for clustering: random, quadratic and double hashing",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-rem",
     "chips": [
       "Define",
@@ -2660,7 +4137,14 @@
   {
     "id": "t-lf",
     "title": "Load factor and rehashing",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-lf",
     "chips": [
       "Define",
@@ -2673,7 +4157,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -2684,7 +4175,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "DS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M2",
     "url": "/s3/ds/module-2/#t-qa",
     "chips": [
       "Revise the night before",
@@ -2707,7 +4205,14 @@
   {
     "id": "t-pyq",
     "title": "What the past papers asked",
-    "badge": "DS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M3",
     "url": "/s3/ds/module-3/#t-pyq",
     "chips": [
       "Past paper",
@@ -2719,7 +4224,14 @@
   {
     "id": "t-ll",
     "title": "Linked list, array vs linked list",
-    "badge": "DS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M3",
     "url": "/s3/ds/module-3/#t-ll",
     "chips": [
       "Define",
@@ -2732,7 +4244,14 @@
   {
     "id": "t-dma",
     "title": "Dynamic memory management",
-    "badge": "DS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M3",
     "url": "/s3/ds/module-3/#t-dma",
     "chips": [
       "Define",
@@ -2744,7 +4263,14 @@
   {
     "id": "t-types",
     "title": "Representation and classification",
-    "badge": "DS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M3",
     "url": "/s3/ds/module-3/#t-types",
     "chips": [
       "Define",
@@ -2758,7 +4284,14 @@
   {
     "id": "t-trav",
     "title": "Traversal, search and count",
-    "badge": "DS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M3",
     "url": "/s3/ds/module-3/#t-trav",
     "chips": [
       "Algorithm",
@@ -2771,7 +4304,14 @@
   {
     "id": "t-ins",
     "title": "Insertion in a singly linked list",
-    "badge": "DS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M3",
     "url": "/s3/ds/module-3/#t-ins",
     "chips": [
       "Algorithm",
@@ -2784,7 +4324,14 @@
   {
     "id": "t-del",
     "title": "Deletion in a singly linked list",
-    "badge": "DS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M3",
     "url": "/s3/ds/module-3/#t-del",
     "chips": [
       "Algorithm",
@@ -2797,7 +4344,14 @@
   {
     "id": "t-poly",
     "title": "Application: polynomial addition",
-    "badge": "DS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M3",
     "url": "/s3/ds/module-3/#t-poly",
     "chips": [
       "Algorithm",
@@ -2810,7 +4364,14 @@
   {
     "id": "t-dll",
     "title": "Doubly linked list",
-    "badge": "DS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M3",
     "url": "/s3/ds/module-3/#t-dll",
     "chips": [
       "Define",
@@ -2825,7 +4386,14 @@
   {
     "id": "t-circ",
     "title": "Circular linked list",
-    "badge": "DS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M3",
     "url": "/s3/ds/module-3/#t-circ",
     "chips": [
       "Define",
@@ -2840,7 +4408,14 @@
   {
     "id": "t-stk",
     "title": "Stack using a linked list",
-    "badge": "DS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M3",
     "url": "/s3/ds/module-3/#t-stk",
     "chips": [
       "Define",
@@ -2854,7 +4429,14 @@
   {
     "id": "t-que",
     "title": "Queue using a linked list",
-    "badge": "DS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M3",
     "url": "/s3/ds/module-3/#t-que",
     "chips": [
       "Define",
@@ -2868,7 +4450,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "DS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M3",
     "url": "/s3/ds/module-3/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -2879,7 +4468,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "DS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M3",
     "url": "/s3/ds/module-3/#t-qa",
     "chips": [
       "Revise the night before",
@@ -2902,7 +4498,14 @@
   {
     "id": "t-pyq",
     "title": "What the past papers asked",
-    "badge": "DS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M4",
     "url": "/s3/ds/module-4/#t-pyq",
     "chips": [
       "Past paper",
@@ -2914,7 +4517,14 @@
   {
     "id": "t-tt",
     "title": "Tree terminology",
-    "badge": "DS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M4",
     "url": "/s3/ds/module-4/#t-tt",
     "chips": [
       "Define",
@@ -2926,7 +4536,14 @@
   {
     "id": "t-bt",
     "title": "Binary trees: properties and types",
-    "badge": "DS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M4",
     "url": "/s3/ds/module-4/#t-bt",
     "chips": [
       "Define",
@@ -2940,7 +4557,14 @@
   {
     "id": "t-rep",
     "title": "Representation of binary trees",
-    "badge": "DS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M4",
     "url": "/s3/ds/module-4/#t-rep",
     "chips": [
       "Define",
@@ -2953,7 +4577,14 @@
   {
     "id": "t-trav",
     "title": "Tree traversals (recursive)",
-    "badge": "DS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M4",
     "url": "/s3/ds/module-4/#t-trav",
     "chips": [
       "Algorithm",
@@ -2967,7 +4598,14 @@
   {
     "id": "t-expr",
     "title": "Expression tree",
-    "badge": "DS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M4",
     "url": "/s3/ds/module-4/#t-expr",
     "chips": [
       "Define",
@@ -2981,7 +4619,14 @@
   {
     "id": "t-bst",
     "title": "Binary search tree",
-    "badge": "DS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M4",
     "url": "/s3/ds/module-4/#t-bst",
     "chips": [
       "Define",
@@ -2994,7 +4639,14 @@
   {
     "id": "t-bstops",
     "title": "BST operations: creation, insertion, deletion, search",
-    "badge": "DS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M4",
     "url": "/s3/ds/module-4/#t-bstops",
     "chips": [
       "Algorithm",
@@ -3009,7 +4661,14 @@
   {
     "id": "t-heap",
     "title": "Heap and heap creation",
-    "badge": "DS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M4",
     "url": "/s3/ds/module-4/#t-heap",
     "chips": [
       "Define",
@@ -3024,7 +4683,14 @@
   {
     "id": "t-gdef",
     "title": "Graphs: definitions and set representation",
-    "badge": "DS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M4",
     "url": "/s3/ds/module-4/#t-gdef",
     "chips": [
       "Define",
@@ -3037,7 +4703,14 @@
   {
     "id": "t-grep",
     "title": "Adjacency matrix and adjacency list",
-    "badge": "DS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M4",
     "url": "/s3/ds/module-4/#t-grep",
     "chips": [
       "Define",
@@ -3052,7 +4725,14 @@
   {
     "id": "t-bfs",
     "title": "Breadth first search (BFS)",
-    "badge": "DS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M4",
     "url": "/s3/ds/module-4/#t-bfs",
     "chips": [
       "Define",
@@ -3067,7 +4747,14 @@
   {
     "id": "t-dfs",
     "title": "Depth first search (DFS)",
-    "badge": "DS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M4",
     "url": "/s3/ds/module-4/#t-dfs",
     "chips": [
       "Define",
@@ -3082,7 +4769,14 @@
   {
     "id": "t-dij",
     "title": "Dijkstra: single source shortest path",
-    "badge": "DS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M4",
     "url": "/s3/ds/module-4/#t-dij",
     "chips": [
       "Define",
@@ -3098,7 +4792,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "DS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M4",
     "url": "/s3/ds/module-4/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -3109,7 +4810,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "DS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "ds",
+    "subjectCode": "PCITT303",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DS M4",
     "url": "/s3/ds/module-4/#t-qa",
     "chips": [
       "Revise the night before",
@@ -3132,7 +4840,14 @@
   {
     "id": "t-intro",
     "title": "Databases and DBMS",
-    "badge": "DBMS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M1",
     "url": "/s3/dbms/module-1/#t-intro",
     "chips": [
       "Define"
@@ -3143,7 +4858,14 @@
   {
     "id": "t-approach",
     "title": "Database approach: characteristics and advantages",
-    "badge": "DBMS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M1",
     "url": "/s3/dbms/module-1/#t-approach",
     "chips": [
       "List",
@@ -3155,7 +4877,14 @@
   {
     "id": "t-users",
     "title": "Database users",
-    "badge": "DBMS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M1",
     "url": "/s3/dbms/module-1/#t-users",
     "chips": [
       "List",
@@ -3167,7 +4896,14 @@
   {
     "id": "t-models",
     "title": "Data models, schemas and the three-schema architecture",
-    "badge": "DBMS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M1",
     "url": "/s3/dbms/module-1/#t-models",
     "chips": [
       "Define",
@@ -3180,7 +4916,14 @@
   {
     "id": "t-lang",
     "title": "DBMS languages, interfaces and system structure",
-    "badge": "DBMS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M1",
     "url": "/s3/dbms/module-1/#t-lang",
     "chips": [
       "Differentiate",
@@ -3192,7 +4935,14 @@
   {
     "id": "t-process",
     "title": "Database design process",
-    "badge": "DBMS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M1",
     "url": "/s3/dbms/module-1/#t-process",
     "chips": [
       "List",
@@ -3204,7 +4954,14 @@
   {
     "id": "t-er",
     "title": "ER model: entities, attributes and keys",
-    "badge": "DBMS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M1",
     "url": "/s3/dbms/module-1/#t-er",
     "chips": [
       "Define",
@@ -3216,7 +4973,14 @@
   {
     "id": "t-relship",
     "title": "Relationships, constraints and weak entities",
-    "badge": "DBMS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M1",
     "url": "/s3/dbms/module-1/#t-relship",
     "chips": [
       "Define",
@@ -3229,7 +4993,14 @@
   {
     "id": "t-example",
     "title": "Building an ERD from requirements",
-    "badge": "DBMS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M1",
     "url": "/s3/dbms/module-1/#t-example",
     "chips": [
       "Draw",
@@ -3241,7 +5012,14 @@
   {
     "id": "t-relmodel",
     "title": "Relational model and its constraints",
-    "badge": "DBMS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M1",
     "url": "/s3/dbms/module-1/#t-relmodel",
     "chips": [
       "Define",
@@ -3254,7 +5032,14 @@
   {
     "id": "t-mapping",
     "title": "ER to relational mapping",
-    "badge": "DBMS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M1",
     "url": "/s3/dbms/module-1/#t-mapping",
     "chips": [
       "Algorithm",
@@ -3267,7 +5052,14 @@
   {
     "id": "t-ddl",
     "title": "Creating the database: tables in SQL",
-    "badge": "DBMS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M1",
     "url": "/s3/dbms/module-1/#t-ddl",
     "chips": [
       "Write SQL"
@@ -3278,7 +5070,14 @@
   {
     "id": "t-fk",
     "title": "Tables, relationships and foreign keys in action",
-    "badge": "DBMS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M1",
     "url": "/s3/dbms/module-1/#t-fk",
     "chips": [
       "Write SQL",
@@ -3290,7 +5089,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "DBMS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M1",
     "url": "/s3/dbms/module-1/#t-sheet",
     "chips": [],
     "subheadings": "DBMS basics · Users · Three schemas · Design phases · ER symbols · Constraints · Relational constraints · Keys · Mapping steps",
@@ -3299,7 +5105,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "DBMS M1",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M1",
     "url": "/s3/dbms/module-1/#t-qa",
     "chips": [
       "Covers every syllabus line"
@@ -3310,7 +5123,14 @@
   {
     "id": "t-why",
     "title": "Why normalise: design guidelines and anomalies",
-    "badge": "DBMS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M2",
     "url": "/s3/dbms/module-2/#t-why",
     "chips": [
       "Explain",
@@ -3322,7 +5142,14 @@
   {
     "id": "t-fd",
     "title": "Functional dependencies",
-    "badge": "DBMS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M2",
     "url": "/s3/dbms/module-2/#t-fd",
     "chips": [
       "Define",
@@ -3334,7 +5161,14 @@
   {
     "id": "t-nf",
     "title": "Normal forms: 1NF, 2NF, 3NF, BCNF",
-    "badge": "DBMS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M2",
     "url": "/s3/dbms/module-2/#t-nf",
     "chips": [
       "Define",
@@ -3347,7 +5181,14 @@
   {
     "id": "t-decomp",
     "title": "Decomposition: lossless join, dependency preservation, algorithms",
-    "badge": "DBMS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M2",
     "url": "/s3/dbms/module-2/#t-decomp",
     "chips": [
       "Define",
@@ -3359,7 +5200,14 @@
   {
     "id": "t-mvd",
     "title": "Multivalued dependencies, 4NF, join dependencies, 5NF",
-    "badge": "DBMS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M2",
     "url": "/s3/dbms/module-2/#t-mvd",
     "chips": [
       "Define"
@@ -3370,7 +5218,14 @@
   {
     "id": "t-ddl2",
     "title": "SQL: defining tables and constraints",
-    "badge": "DBMS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M2",
     "url": "/s3/dbms/module-2/#t-ddl2",
     "chips": [
       "Write SQL"
@@ -3381,7 +5236,14 @@
   {
     "id": "t-select",
     "title": "SELECT: basic queries",
-    "badge": "DBMS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M2",
     "url": "/s3/dbms/module-2/#t-select",
     "chips": [
       "Write SQL",
@@ -3393,7 +5255,14 @@
   {
     "id": "t-join",
     "title": "Joins and nested queries",
-    "badge": "DBMS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M2",
     "url": "/s3/dbms/module-2/#t-join",
     "chips": [
       "Write SQL",
@@ -3405,7 +5274,14 @@
   {
     "id": "t-agg",
     "title": "Aggregates, GROUP BY and HAVING",
-    "badge": "DBMS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M2",
     "url": "/s3/dbms/module-2/#t-agg",
     "chips": [
       "Write SQL",
@@ -3417,7 +5293,14 @@
   {
     "id": "t-crud",
     "title": "INSERT, UPDATE, DELETE and views",
-    "badge": "DBMS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M2",
     "url": "/s3/dbms/module-2/#t-crud",
     "chips": [
       "Write SQL"
@@ -3428,7 +5311,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "DBMS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M2",
     "url": "/s3/dbms/module-2/#t-sheet",
     "chips": [],
     "subheadings": "FD rules · Closure X⁺ · Candidate keys · Minimal cover · Normal forms · Decomposition · SQL clause order · Nested queries · Joins and updates",
@@ -3437,7 +5327,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "DBMS M2",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M2",
     "url": "/s3/dbms/module-2/#t-qa",
     "chips": [
       "Covers every syllabus line"
@@ -3448,7 +5345,14 @@
   {
     "id": "t-con",
     "title": "Integrity constraints",
-    "badge": "DBMS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M3",
     "url": "/s3/dbms/module-3/#t-con",
     "chips": [
       "Define",
@@ -3460,7 +5364,14 @@
   {
     "id": "t-txn",
     "title": "Transactions and why they fail",
-    "badge": "DBMS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M3",
     "url": "/s3/dbms/module-3/#t-txn",
     "chips": [
       "Define",
@@ -3473,7 +5384,14 @@
   {
     "id": "t-state",
     "title": "States, log and SQL transaction control",
-    "badge": "DBMS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M3",
     "url": "/s3/dbms/module-3/#t-state",
     "chips": [
       "Draw",
@@ -3485,7 +5403,14 @@
   {
     "id": "t-acid",
     "title": "ACID and isolation levels",
-    "badge": "DBMS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M3",
     "url": "/s3/dbms/module-3/#t-acid",
     "chips": [
       "Define",
@@ -3498,7 +5423,14 @@
   {
     "id": "t-rec",
     "title": "Schedules and recoverability",
-    "badge": "DBMS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M3",
     "url": "/s3/dbms/module-3/#t-rec",
     "chips": [
       "Define",
@@ -3511,7 +5443,14 @@
   {
     "id": "t-ser",
     "title": "Serializability",
-    "badge": "DBMS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M3",
     "url": "/s3/dbms/module-3/#t-ser",
     "chips": [
       "Define",
@@ -3526,7 +5465,14 @@
   {
     "id": "t-lock",
     "title": "Two-phase locking",
-    "badge": "DBMS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M3",
     "url": "/s3/dbms/module-3/#t-lock",
     "chips": [
       "Define",
@@ -3540,7 +5486,14 @@
   {
     "id": "t-dead",
     "title": "Deadlock and starvation",
-    "badge": "DBMS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M3",
     "url": "/s3/dbms/module-3/#t-dead",
     "chips": [
       "Define",
@@ -3554,7 +5507,14 @@
   {
     "id": "t-to",
     "title": "Timestamp ordering",
-    "badge": "DBMS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M3",
     "url": "/s3/dbms/module-3/#t-to",
     "chips": [
       "Define",
@@ -3567,7 +5527,14 @@
   {
     "id": "t-rcv",
     "title": "Recovery techniques",
-    "badge": "DBMS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M3",
     "url": "/s3/dbms/module-3/#t-rcv",
     "chips": [
       "Define",
@@ -3582,7 +5549,14 @@
   {
     "id": "t-bkp",
     "title": "Backup strategies",
-    "badge": "DBMS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M3",
     "url": "/s3/dbms/module-3/#t-bkp",
     "chips": [
       "Define",
@@ -3594,7 +5568,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "DBMS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M3",
     "url": "/s3/dbms/module-3/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -3605,7 +5586,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "DBMS M3",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M3",
     "url": "/s3/dbms/module-3/#t-qa",
     "chips": [
       "Revise the night before"
@@ -3616,7 +5604,14 @@
   {
     "id": "t-need",
     "title": "Why test, and types of testing",
-    "badge": "DBMS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M4",
     "url": "/s3/dbms/module-4/#t-need",
     "chips": [
       "Define",
@@ -3629,7 +5624,14 @@
   {
     "id": "t-schema",
     "title": "Schema and constraint testing",
-    "badge": "DBMS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M4",
     "url": "/s3/dbms/module-4/#t-schema",
     "chips": [
       "Numerical",
@@ -3642,7 +5644,14 @@
   {
     "id": "t-query",
     "title": "Sample query testing",
-    "badge": "DBMS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M4",
     "url": "/s3/dbms/module-4/#t-query",
     "chips": [
       "Numerical",
@@ -3654,7 +5663,14 @@
   {
     "id": "t-txn",
     "title": "Transaction, concurrency, error and security testing",
-    "badge": "DBMS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M4",
     "url": "/s3/dbms/module-4/#t-txn",
     "chips": [
       "Define",
@@ -3666,7 +5682,14 @@
   {
     "id": "t-py",
     "title": "Python and MySQL: connecting",
-    "badge": "DBMS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M4",
     "url": "/s3/dbms/module-4/#t-py",
     "chips": [
       "Define",
@@ -3679,7 +5702,14 @@
   {
     "id": "t-crud",
     "title": "CRUD from Python",
-    "badge": "DBMS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M4",
     "url": "/s3/dbms/module-4/#t-crud",
     "chips": [
       "Numerical",
@@ -3692,7 +5722,14 @@
   {
     "id": "t-safe",
     "title": "Safe code: SQL injection, commit, errors",
-    "badge": "DBMS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M4",
     "url": "/s3/dbms/module-4/#t-safe",
     "chips": [
       "Define",
@@ -3706,7 +5743,14 @@
   {
     "id": "t-sheet",
     "title": "One-page cheat sheet",
-    "badge": "DBMS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M4",
     "url": "/s3/dbms/module-4/#t-sheet",
     "chips": [
       "Revise the night before"
@@ -3717,7 +5761,14 @@
   {
     "id": "t-qa",
     "title": "Likely questions with answer outlines",
-    "badge": "DBMS M4",
+    "sem": "s3",
+    "semLabel": "S3",
+    "subject": "dbms",
+    "subjectCode": "PBITT304",
+    "branches": [
+      "IT"
+    ],
+    "badge": "S3 · DBMS M4",
     "url": "/s3/dbms/module-4/#t-qa",
     "chips": [
       "Revise the night before"

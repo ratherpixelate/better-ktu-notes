@@ -44,7 +44,12 @@ export function SubjectSection({
 
       <div className="modules-grid">
         {modules.map((mod) => (
-          <ModuleCard key={mod.num} module={mod} />
+          <ModuleCard
+            key={mod.num}
+            semSlug={semSlug}
+            subjectSlug={slug}
+            module={mod}
+          />
         ))}
       </div>
     </article>

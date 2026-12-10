@@ -76,7 +76,12 @@ export default async function SubjectPage({ params }: SubjectPageProps) {
       <section aria-label={`${sub.name} Modules`}>
         <div className="modules-grid">
           {sub.modules.map((mod) => (
-            <ModuleCard key={mod.num} module={mod} />
+            <ModuleCard
+              key={mod.num}
+              semSlug={sem}
+              subjectSlug={subject}
+              module={mod}
+            />
           ))}
         </div>
       </section>

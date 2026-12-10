@@ -180,6 +180,15 @@ export function getAllModuleParams(): {
   return params;
 }
 
+/** Resolve storage key for a module, preserving legacy keys and namespacing new semesters. */
+export function getModuleStorageKey(
+  semSlug: string,
+  subjectSlug: string,
+  mod: Pick<ModuleEntry, 'num' | 'storageKey'>
+): string {
+  return mod.storageKey || `bkn:${semSlug}:${subjectSlug}-m${mod.num}-revised`;
+}
+
 /** Return the most recently updated active modules across all semesters. */
 export function getRecentModules(limit = 4): ResolvedModule[] {
   const active: ResolvedModule[] = [];

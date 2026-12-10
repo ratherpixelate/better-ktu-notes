@@ -7,6 +7,7 @@ import {
   getAllModuleParams,
   getLegacyPathMap,
   getModule,
+  getModuleStorageKey,
 } from '@/lib/curriculum';
 import tocData from '@/../content/toc-data.json';
 
@@ -122,7 +123,7 @@ export default async function ModuleNotePage({ params }: ModuleNotePageProps) {
       <NoteShell
         moduleCode={mod.moduleCode}
         tocItems={items}
-        storageKey={mod.storageKey ?? ''}
+        storageKey={getModuleStorageKey(sem, subject, mod)}
         totalTopics={mod.totalTopics}
         breadcrumbs={[
           { label: 'Home', href: '/' },

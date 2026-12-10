@@ -5,10 +5,16 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import Fuse from 'fuse.js';
 import searchData from '@/../content/search-index.json';
+import { getAllSemesters } from '@/lib/curriculum';
 
 interface SearchItem {
   id: string;
   title: string;
+  sem: string;
+  semLabel: string;
+  subject: string;
+  subjectCode: string;
+  branches: string[];
   badge: string;
   url: string;
   chips: string[];
@@ -82,10 +88,42 @@ function HighlightedText({ text, query }: { text: string; query: string }) {
 export function SearchModal({ isOpen, onClose }: SearchModalProps) {
   const router = useRouter();
   const [query, setQuery] = useState('');
+  const [selectedSem, setSelectedSem] = useState('all');
+  const [selectedSubject, setSelectedSubject] = useState('all');
   const [selectedIndex, setSelectedIndex] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
 
   const items = searchData as SearchItem[];
+
+  const activeSemesters = useMemo(
+    () =>
+      getAllSemesters().filter(
+        (s) => s.status === 'active' && s.subjects.length > 0
+      ),
+    []
+  );
+
+  const availableSubjects = useMemo(() => {
+    const sourceSemesters =
+      selectedSem === 'all'
+        ? activeSemesters
+        : activeSemesters.filter((s) => s.slug === selectedSem);
+    const seen = new Set<string>();
+    const list: { slug: string; label: string; name: string }[] = [];
+    for (const sem of sourceSemesters) {
+      for (const sub of sem.subjects) {
+        if (!seen.has(sub.slug)) {
+          seen.add(sub.slug);
+          list.push({
+            slug: sub.slug,
+            label: sub.slug.toUpperCase(),
+            name: sub.name,
+          });
+        }
+      }
+    }
+    return list;
+  }, [activeSemesters, selectedSem]);
 
   // Fuse runs only on short, high-signal fields for fast typo tolerance
   const fuse = useMemo(() => {
@@ -101,10 +139,21 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
     });
   }, [items]);
 
+  const matchesScope = useCallback(
+    (item: SearchItem) => {
+      if (selectedSem !== 'all' && item.sem !== selectedSem) return false;
+      if (selectedSubject !== 'all' && item.subject !== selectedSubject) return false;
+      return true;
+    },
+    [selectedSem, selectedSubject]
+  );
+
   const results = useMemo<SearchResult[]>(() => {
     const trimmed = query.trim();
+    const scopedItems = items.filter(matchesScope);
+
     if (!trimmed) {
-      return items.slice(0, 8).map((item) => ({ item, snippet: null }));
+      return scopedItems.slice(0, 8).map((item) => ({ item, snippet: null }));
     }
 
     const qLower = trimmed.toLowerCase();
@@ -113,13 +162,14 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
 
     // 1. Fuse fuzzy matches on title / subheadings / chips
     for (const res of fuse.search(trimmed)) {
-      const key = `${res.item.badge}-${res.item.id}`;
+      if (!matchesScope(res.item)) continue;
+      const key = `${res.item.sem}-${res.item.badge}-${res.item.id}`;
       // Lower rank = better (0..1 from Fuse)
       scored.set(key, { item: res.item, rank: res.score ?? 0.5 });
     }
 
     // 2. Fast exact multi-token scan across full section body (< 1ms)
-    for (const item of items) {
+    for (const item of scopedItems) {
       const titleLower = item.title.toLowerCase();
       const subLower = item.subheadings.toLowerCase();
       const bodyLower = item.body.toLowerCase();
@@ -132,7 +182,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
       else if (subLower.includes(qLower)) exactRank = 0.15;
       else if (bodyLower.includes(qLower)) exactRank = 0.35;
 
-      const key = `${item.badge}-${item.id}`;
+      const key = `${item.sem}-${item.badge}-${item.id}`;
       const existing = scored.get(key);
       if (!existing || exactRank < existing.rank) {
         scored.set(key, { item, rank: exactRank });
@@ -146,7 +196,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
         item,
         snippet: extractSnippet(item, trimmed),
       }));
-  }, [query, fuse, items]);
+  }, [query, fuse, items, matchesScope]);
 
   const handleSelect = useCallback(
     (targetUrl: string) => {
@@ -178,6 +228,8 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
   useEffect(() => {
     if (isOpen) {
       setQuery('');
+      setSelectedSem('all');
+      setSelectedSubject('all');
       setSelectedIndex(0);
       setTimeout(() => inputRef.current?.focus(), 50);
     }
@@ -185,7 +237,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
 
   useEffect(() => {
     setSelectedIndex(0);
-  }, [query]);
+  }, [query, selectedSem, selectedSubject]);
 
   // Keyboard navigation inside modal
   useEffect(() => {
@@ -257,15 +309,92 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
           />
         </div>
 
+        <div className="search-filters" role="region" aria-label="Filter search scope">
+          {activeSemesters.length > 1 && (
+            <div className="search-filter-group" role="group" aria-label="Filter by semester">
+              <button
+                type="button"
+                className={`search-filter-pill ${selectedSem === 'all' ? 'active' : ''}`}
+                aria-pressed={selectedSem === 'all'}
+                onClick={() => {
+                  setSelectedSem('all');
+                  setSelectedSubject('all');
+                }}
+              >
+                All Semesters
+              </button>
+              {activeSemesters.map((sem) => (
+                <button
+                  key={sem.slug}
+                  type="button"
+                  className={`search-filter-pill ${selectedSem === sem.slug ? 'active' : ''}`}
+                  aria-pressed={selectedSem === sem.slug}
+                  onClick={() => {
+                    setSelectedSem(sem.slug);
+                    setSelectedSubject('all');
+                  }}
+                >
+                  {sem.shortLabel}
+                </button>
+              ))}
+            </div>
+          )}
+
+          {availableSubjects.length > 0 && (
+            <div className="search-filter-group" role="group" aria-label="Filter by subject">
+              <button
+                type="button"
+                className={`search-filter-pill ${selectedSubject === 'all' ? 'active' : ''}`}
+                aria-pressed={selectedSubject === 'all'}
+                onClick={() => setSelectedSubject('all')}
+              >
+                All Subjects
+              </button>
+              {availableSubjects.map((sub) => (
+                <button
+                  key={sub.slug}
+                  type="button"
+                  className={`search-filter-pill ${selectedSubject === sub.slug ? 'active' : ''}`}
+                  aria-pressed={selectedSubject === sub.slug}
+                  title={sub.name}
+                  onClick={() => setSelectedSubject(sub.slug)}
+                >
+                  {sub.label}
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+
         <div className="search-results">
           {results.length === 0 ? (
             <div className="search-empty">
-              No topics or notes found matching &quot;<strong>{query}</strong>&quot;.
+              <p>
+                {query.trim() ? (
+                  <>
+                    No topics or notes found matching &quot;<strong>{query}</strong>&quot;.
+                  </>
+                ) : (
+                  'No topics available for the selected filters.'
+                )}
+              </p>
+              {(selectedSem !== 'all' || selectedSubject !== 'all') && (
+                <button
+                  type="button"
+                  className="search-empty-reset"
+                  onClick={() => {
+                    setSelectedSem('all');
+                    setSelectedSubject('all');
+                  }}
+                >
+                  Clear filters
+                </button>
+              )}
             </div>
           ) : (
             results.map(({ item, snippet }, idx) => (
               <Link
-                key={`${item.badge}-${item.id}`}
+                key={`${item.sem}-${item.badge}-${item.id}`}
                 href={item.url}
                 onClick={(e) => {
                   e.preventDefault();

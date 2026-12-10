@@ -1,7 +1,12 @@
 'use client';
 
 import { useState, useEffect, useCallback, useRef } from 'react';
-import { getSemester } from '@/lib/curriculum';
+import {
+  getAllSemesters,
+  getSemester,
+  getModuleStorageKey,
+  SubjectEntry,
+} from '@/lib/curriculum';
 
 export type RevisionMap = Record<string, boolean>;
 
@@ -93,6 +98,59 @@ export interface SubjectStats {
   totalTopics: number;
 }
 
+export interface SemesterProgressStats {
+  totalModulesCompleted: number;
+  totalModules: number;
+  totalTopicsCompleted: number;
+  totalTopics: number;
+}
+
+function summarizeSubjectStats(semSlug: string, sub: SubjectEntry): SubjectStats {
+  let completedModules = 0;
+  let completedTopics = 0;
+  let totalTopics = 0;
+
+  sub.modules.forEach((mod) => {
+    totalTopics += mod.totalTopics;
+    if (mod.status === 'active') {
+      const storageKey = getModuleStorageKey(semSlug, sub.slug, mod);
+      try {
+        const raw = localStorage.getItem(storageKey);
+        const parsed: RevisionMap = raw ? JSON.parse(raw) : {};
+        const done = Object.entries(parsed).filter(
+          ([k, v]) => Boolean(v) && k !== 't-sheet' && k !== 't-qa'
+        ).length;
+        completedTopics += done;
+        if (done >= mod.totalTopics && mod.totalTopics > 0) {
+          completedModules++;
+        }
+      } catch {}
+    }
+  });
+
+  return {
+    code: sub.code,
+    name: sub.name,
+    slug: sub.slug,
+    completedModules,
+    totalModules: sub.modules.length,
+    completedTopics,
+    totalTopics,
+  };
+}
+
+function summarizeSemesterTotals(subjects: SubjectStats[]): SemesterProgressStats {
+  return subjects.reduce<SemesterProgressStats>(
+    (acc, s) => ({
+      totalModulesCompleted: acc.totalModulesCompleted + s.completedModules,
+      totalModules: acc.totalModules + s.totalModules,
+      totalTopicsCompleted: acc.totalTopicsCompleted + s.completedTopics,
+      totalTopics: acc.totalTopics + s.totalTopics,
+    }),
+    { totalModulesCompleted: 0, totalModules: 0, totalTopicsCompleted: 0, totalTopics: 0 }
+  );
+}
+
 export function useCourseStats(semSlug = 's3') {
   const semester = getSemester(semSlug);
   const subjects = semester?.subjects ?? [];
@@ -119,54 +177,13 @@ export function useCourseStats(semSlug = 's3') {
 
   const calculateStats = useCallback(() => {
     const semSubjects = getSemester(semSlug)?.subjects ?? [];
-    let allCompletedModules = 0;
-    let allTotalModules = 0;
-    let allCompletedTopics = 0;
-    let allTotalTopics = 0;
-
-    const subjectsSummary: SubjectStats[] = semSubjects.map((sub) => {
-      let subCompletedModules = 0;
-      let subCompletedTopics = 0;
-      let subTotalTopics = 0;
-
-      sub.modules.forEach((mod) => {
-        subTotalTopics += mod.totalTopics;
-        if (mod.status === 'active' && mod.storageKey) {
-          try {
-            const raw = localStorage.getItem(mod.storageKey);
-            const parsed: RevisionMap = raw ? JSON.parse(raw) : {};
-            const done = Object.entries(parsed).filter(
-              ([k, v]) => Boolean(v) && k !== 't-sheet' && k !== 't-qa'
-            ).length;
-            subCompletedTopics += done;
-            if (done >= mod.totalTopics && mod.totalTopics > 0) {
-              subCompletedModules++;
-            }
-          } catch (e) {}
-        }
-      });
-
-      allCompletedModules += subCompletedModules;
-      allTotalModules += sub.modules.length;
-      allCompletedTopics += subCompletedTopics;
-      allTotalTopics += subTotalTopics;
-
-      return {
-        code: sub.code,
-        name: sub.name,
-        slug: sub.slug,
-        completedModules: subCompletedModules,
-        totalModules: sub.modules.length,
-        completedTopics: subCompletedTopics,
-        totalTopics: subTotalTopics,
-      };
-    });
+    const subjectsSummary = semSubjects.map((sub) =>
+      summarizeSubjectStats(semSlug, sub)
+    );
+    const totals = summarizeSemesterTotals(subjectsSummary);
 
     setStats({
-      totalModulesCompleted: allCompletedModules,
-      totalModules: allTotalModules,
-      totalTopicsCompleted: allCompletedTopics,
-      totalTopics: allTotalTopics,
+      ...totals,
       subjects: subjectsSummary,
     });
   }, [semSlug]);
@@ -186,4 +203,46 @@ export function useCourseStats(semSlug = 's3') {
   }, [calculateStats]);
 
   return { ...stats, mounted, refresh: calculateStats };
+}
+
+/** Aggregate revision progress across every active semester without cross-semester collisions. */
+export function useAllSemestersStats() {
+  const [bySemester, setBySemester] = useState<Record<string, SemesterProgressStats>>({});
+  const [mounted, setMounted] = useState(false);
+
+  const calculateAll = useCallback(() => {
+    const next: Record<string, SemesterProgressStats> = {};
+    for (const sem of getAllSemesters()) {
+      if (sem.status !== 'active' || sem.subjects.length === 0) continue;
+      const summary = sem.subjects.map((sub) => summarizeSubjectStats(sem.slug, sub));
+      next[sem.slug] = summarizeSemesterTotals(summary);
+    }
+    setBySemester(next);
+  }, []);
+
+  useEffect(() => {
+    setMounted(true);
+    calculateAll();
+
+    const handleUpdate = () => calculateAll();
+    window.addEventListener('storage', handleUpdate);
+    window.addEventListener('revision-updated', handleUpdate);
+
+    return () => {
+      window.removeEventListener('storage', handleUpdate);
+      window.removeEventListener('revision-updated', handleUpdate);
+    };
+  }, [calculateAll]);
+
+  const totals = Object.values(bySemester).reduce<SemesterProgressStats>(
+    (acc, sem) => ({
+      totalModulesCompleted: acc.totalModulesCompleted + sem.totalModulesCompleted,
+      totalModules: acc.totalModules + sem.totalModules,
+      totalTopicsCompleted: acc.totalTopicsCompleted + sem.totalTopicsCompleted,
+      totalTopics: acc.totalTopics + sem.totalTopics,
+    }),
+    { totalModulesCompleted: 0, totalModules: 0, totalTopicsCompleted: 0, totalTopics: 0 }
+  );
+
+  return { bySemester, ...totals, mounted, refresh: calculateAll };
 }

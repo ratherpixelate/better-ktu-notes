@@ -1,8 +1,12 @@
+'use client';
+
 import Link from 'next/link';
 import { getAllSemesters } from '@/lib/curriculum';
+import { useAllSemestersStats } from '@/hooks/useRevisionProgress';
 
 export function SemesterPicker() {
   const semesters = getAllSemesters();
+  const { bySemester, mounted } = useAllSemestersStats();
 
   return (
     <section className="semester-picker-section" aria-label="Semesters">
@@ -18,6 +22,9 @@ export function SemesterPicker() {
               (acc, sub) => acc + sub.modules.length,
               0
             );
+            const semStats = bySemester[sem.slug];
+            const hasProgress =
+              mounted && semStats && semStats.totalTopicsCompleted > 0;
 
             return (
               <Link
@@ -34,7 +41,9 @@ export function SemesterPicker() {
                 <span className="sem-dir-label">{sem.label}</span>
                 <span className="sem-dir-meta">
                   {isActive
-                    ? `${sem.subjects.length} Subjects · ${modCount} Modules`
+                    ? hasProgress
+                      ? `${sem.subjects.length} Subjects · ${semStats.totalTopicsCompleted}/${semStats.totalTopics} revised`
+                      : `${sem.subjects.length} Subjects · ${modCount} Modules`
                     : 'Syllabus planned'}
                 </span>
               </Link>

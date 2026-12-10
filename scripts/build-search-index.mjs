@@ -79,7 +79,7 @@ for (const file of semesterFiles) {
       if (!fs.existsSync(htmlPath)) continue;
 
       const html = fs.readFileSync(htmlPath, 'utf8');
-      const badge = `${subject.slug.toUpperCase()} M${mod.num}`;
+      const badge = `${sem.shortLabel} · ${subject.slug.toUpperCase()} M${mod.num}`;
 
       const canonicalUrl = `/${sem.slug}/${subject.slug}/${mod.slug}/`;
 
@@ -110,6 +110,11 @@ for (const file of semesterFiles) {
         index.push({
           id,
           title,
+          sem: sem.slug,
+          semLabel: sem.shortLabel,
+          subject: subject.slug,
+          subjectCode: subject.code,
+          branches: subject.branches || [],
           badge,
           url: `${canonicalUrl}#${id}`,
           chips,

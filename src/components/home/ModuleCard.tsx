@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { getModuleStorageKey } from '@/lib/curriculum';
 import { useRevisionProgress } from '@/hooks/useRevisionProgress';
 
 export interface ModuleData {
@@ -15,11 +16,17 @@ export interface ModuleData {
 }
 
 interface ModuleCardProps {
+  semSlug?: string;
+  subjectSlug?: string;
   module: ModuleData;
 }
 
-export function ModuleCard({ module }: ModuleCardProps) {
-  const { completedCount, mounted } = useRevisionProgress(module.storageKey);
+export function ModuleCard({ semSlug, subjectSlug, module }: ModuleCardProps) {
+  const storageKey =
+    semSlug && subjectSlug
+      ? getModuleStorageKey(semSlug, subjectSlug, module)
+      : module.storageKey;
+  const { completedCount, mounted } = useRevisionProgress(storageKey);
   const isComplete = mounted && completedCount >= module.totalTopics && module.totalTopics > 0;
 
   if (module.status !== 'active' || !module.href) {
