@@ -32,6 +32,8 @@ export async function generateMetadata({
 
   const { module: mod } = resolved;
   const fullTitle = `${mod.seoTitle} | KTU ${mod.syllabusVersion} Notes`;
+  const canonicalUrl = `https://ratherpixelate.github.io/better-ktu-notes/${sem}/${subject}/${moduleSlug}/`;
+  const ogImageUrl = 'https://ratherpixelate.github.io/better-ktu-notes/og-image-v2.png';
 
   return {
     title: {
@@ -39,13 +41,27 @@ export async function generateMetadata({
     },
     description: mod.desc,
     alternates: {
-      canonical: `https://ratherpixelate.github.io/better-ktu-notes/${sem}/${subject}/${moduleSlug}/`,
+      canonical: canonicalUrl,
     },
     openGraph: {
       title: fullTitle,
       description: mod.desc,
-      url: `https://ratherpixelate.github.io/better-ktu-notes/${sem}/${subject}/${moduleSlug}/`,
+      url: canonicalUrl,
       type: 'article',
+      images: [
+        {
+          url: ogImageUrl,
+          width: 1200,
+          height: 630,
+          alt: fullTitle,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: fullTitle,
+      description: mod.desc,
+      images: [ogImageUrl],
     },
   };
 }

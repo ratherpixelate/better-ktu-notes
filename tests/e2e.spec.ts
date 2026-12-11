@@ -185,9 +185,21 @@ test.describe('BetterKTUNotes E2E Suite', () => {
       page.locator('.note-meta-bar a:has-text("Report an Error")')
     ).toHaveAttribute('href', /template=wrong-content\.yml/);
 
-    // Check SEO canonical link and JSON-LD BreadcrumbList
+    // Check SEO canonical link, OG/Twitter preview tags, and JSON-LD BreadcrumbList
     const canonical = page.locator('link[rel="canonical"]');
     await expect(canonical).toHaveAttribute('href', 'https://ratherpixelate.github.io/better-ktu-notes/s3/ds/module-1/');
+    await expect(page.locator('meta[property="og:image"]')).toHaveAttribute(
+      'content',
+      'https://ratherpixelate.github.io/better-ktu-notes/og-image-v2.png'
+    );
+    await expect(page.locator('meta[name="twitter:image"]')).toHaveAttribute(
+      'content',
+      'https://ratherpixelate.github.io/better-ktu-notes/og-image-v2.png'
+    );
+    await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute(
+      'content',
+      'summary_large_image'
+    );
 
     const ldJsonScripts = page.locator('script[type="application/ld+json"]');
     await expect(ldJsonScripts).toHaveCount(2);
